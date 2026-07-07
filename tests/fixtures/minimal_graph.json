@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "created_at": "2026-01-01T00:00:00",
+    "version": "test",
+    "model_used": "test",
+    "stats": {
+      "ingredients": 5,
+      "effects": 5,
+      "side_effects": 2,
+      "skin_types": 3,
+      "review_products": 3,
+      "skin_conditions": 2,
+      "edges": 24
+    }
+  },
+  "nodes": {
+    "ingredients": [
+      {
+        "id": "ing_0", "name": "AHA", "mention_count": 1, "sources": ["test"],
+        "mechanisms": "keratolytic", "summary": "각질 제거 성분",
+        "effects": ["각질제거"], "side_effects": ["자극"],
+        "usage_tips_raw": ["주 1-2회"], "recommended_skin_types": ["정상"]
+      },
+      {
+        "id": "ing_1", "name": "나이아신아마이드", "mention_count": 1, "sources": ["test"],
+        "mechanisms": "barrier repair", "summary": "피부 장벽 강화",
+        "effects": ["보습", "미백"], "side_effects": [],
+        "usage_tips_raw": [], "recommended_skin_types": ["민감성"]
+      },
+      {
+        "id": "ing_2", "name": "레티놀", "mention_count": 1, "sources": ["test"],
+        "mechanisms": "cell turnover", "summary": "세포 재생 촉진",
+        "effects": ["주름개선"], "side_effects": ["자극", "건조"],
+        "usage_tips_raw": ["야간 사용"], "recommended_skin_types": []
+      },
+      {
+        "id": "ing_3", "name": "히알루론산", "mention_count": 1, "sources": ["test"],
+        "mechanisms": "hydration", "summary": "수분 보충",
+        "effects": ["보습"], "side_effects": [],
+        "usage_tips_raw": [], "recommended_skin_types": ["건성", "민감성"]
+      },
+      {
+        "id": "ing_4", "name": "비타민C", "mention_count": 1, "sources": ["test"],
+        "mechanisms": "antioxidant", "summary": "항산화 효과",
+        "effects": ["미백", "항산화"], "side_effects": ["자극"],
+        "usage_tips_raw": [], "recommended_skin_types": []
+      }
+    ],
+    "effects": [
+      {"id": "eff_0", "name": "각질제거", "mention_count": 1},
+      {"id": "eff_1", "name": "보습", "mention_count": 1},
+      {"id": "eff_2", "name": "미백", "mention_count": 1},
+      {"id": "eff_3", "name": "주름개선", "mention_count": 1},
+      {"id": "eff_4", "name": "항산화", "mention_count": 1}
+    ],
+    "side_effects": [
+      {"id": "se_0", "name": "자극", "mention_count": 1},
+      {"id": "se_1", "name": "건조", "mention_count": 1}
+    ],
+    "skin_types": [
+      {"id": "st_0", "name": "정상"},
+      {"id": "st_1", "name": "건성"},
+      {"id": "st_2", "name": "민감성"}
+    ],
+    "review_products": [
+      {
+        "id": "prod_0", "name": "테스트 세럼A", "brand": "TestBrand", "category": "세럼",
+        "description": "AHA+나이아신아마이드 세럼", "source_file": "test", "mention_count": 1
+      },
+      {
+        "id": "prod_1", "name": "테스트 크림B", "brand": "TestBrand", "category": "크림",
+        "description": "레티놀+히알루론산 크림", "source_file": "test", "mention_count": 1
+      },
+      {
+        "id": "prod_2", "name": "테스트 앰플C", "brand": "OtherBrand", "category": "앰플",
+        "description": "비타민C 앰플", "source_file": "test", "mention_count": 1
+      }
+    ],
+    "skin_conditions": [
+      {"id": "sc_0", "name": "여드름", "mapped_effects": ["여드름개선", "항염"]},
+      {"id": "sc_1", "name": "건조", "mapped_effects": ["보습", "피부장벽강화"]}
+    ],
+    "usage_tips": [
+      {"id": "tip_0", "ingredient": "AHA", "text": "주 1-2회 사용 권장"},
+      {"id": "tip_1", "ingredient": "레티놀", "text": "야간에만 사용하세요"}
+    ],
+    "videos": []
+  },
+  "edges": [
+    {"source": "ing_0", "target": "eff_0", "type": "HAS_EFFECT"},
+    {"source": "ing_1", "target": "eff_1", "type": "HAS_EFFECT"},
+    {"source": "ing_1", "target": "eff_2", "type": "HAS_EFFECT"},
+    {"source": "ing_2", "target": "eff_3", "type": "HAS_EFFECT"},
+    {"source": "ing_3", "target": "eff_1", "type": "HAS_EFFECT"},
+    {"source": "ing_4", "target": "eff_2", "type": "HAS_EFFECT"},
+    {"source": "ing_4", "target": "eff_4", "type": "HAS_EFFECT"},
+    {"source": "ing_0", "target": "se_0", "type": "HAS_SIDE_EFFECT"},
+    {"source": "ing_2", "target": "se_0", "type": "HAS_SIDE_EFFECT"},
+    {"source": "ing_2", "target": "se_1", "type": "HAS_SIDE_EFFECT"},
+    {"source": "ing_1", "target": "st_2", "type": "RECOMMENDED_FOR"},
+    {"source": "ing_3", "target": "st_1", "type": "RECOMMENDED_FOR"},
+    {"source": "ing_3", "target": "st_2", "type": "RECOMMENDED_FOR"},
+    {"source": "ing_0", "target": "st_2", "type": "NOT_RECOMMENDED_FOR"},
+    {"source": "prod_0", "target": "ing_0", "type": "CONTAINS_INGREDIENT"},
+    {"source": "prod_0", "target": "ing_1", "type": "CONTAINS_INGREDIENT"},
+    {"source": "prod_1", "target": "ing_2", "type": "CONTAINS_INGREDIENT"},
+    {"source": "prod_1", "target": "ing_3", "type": "CONTAINS_INGREDIENT"},
+    {"source": "prod_2", "target": "ing_4", "type": "CONTAINS_INGREDIENT"},
+    {"source": "prod_0", "target": "eff_1", "type": "PRODUCT_HAS_EFFECT"},
+    {"source": "prod_0", "target": "eff_2", "type": "PRODUCT_HAS_EFFECT"},
+    {"source": "prod_1", "target": "eff_3", "type": "PRODUCT_HAS_EFFECT"},
+    {"source": "ing_4", "target": "ing_2", "type": "BAD_COMBINATION", "reason": "고농도 사용 시 자극 유발", "tip": "시간차 사용 권장"},
+    {"source": "ing_1", "target": "ing_2", "type": "GOOD_COMBINATION", "reason": "장벽 개선 시너지", "tip": "나이아신아마이드 먼저 도포"},
+    {"source": "ing_0", "target": "tip_0", "type": "HAS_USAGE_TIP"},
+    {"source": "ing_2", "target": "tip_1", "type": "HAS_USAGE_TIP"}
+  ]
+}

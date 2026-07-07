@@ -1,0 +1,56 @@
+# 환경 변수 (실제 키 포함 — 절대 커밋 금지)
+.env
+
+# 사용자 업로드 이미지 (개인정보)
+uploads/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# 로그
+*.log
+gemma4_download.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code 내부 설정
+.claude/
+
+# Node.js (프론트엔드)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# 모델 파일 (용량 초과)
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+
+# 테스트 캐시
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
+
+# Docker 볼륨 데이터
+data/volumes/

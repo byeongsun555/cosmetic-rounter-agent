@@ -1,0 +1,5811 @@
+{
+  "metadata": {
+    "total": 185,
+    "sources": {
+      "checklist": 124,
+      "collection_targets_new": 64,
+      "1111_manual": 9
+    },
+    "created_at": "2026-04-17T20:42:40.887976",
+    "removed_no_ingredients": 12
+  },
+  "products": [
+    {
+      "id": 1,
+      "product_name": "나이아신아마이드 20% 징크 비타민B3 판테놀 백탁 밀림없는 모공앰플 세럼",
+      "brand": "",
+      "price": 6600,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9033818/90338184678.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12793673729",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/1.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산",
+          "나이아신아마이드",
+          "판테놀",
+          "알란토인"
+        ],
+        "skin_type": "지복합",
+        "features": [
+          "모공케어",
+          "유수분밸런스조절",
+          "피지진정",
+          "수분공급",
+          "트러블케어"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 2,
+      "product_name": "리포좀 100ML PDRN 펩타이드 앰플 에센스 세럼 히알루론산 수분 재생 리프팅 탄력",
+      "brand": "펠로디",
+      "price": 29900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9013151/90131511383.8.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12587000527",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/2.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "나이아신아마이드",
+          "글리세린",
+          "세라마이드",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "안티에이징",
+          "주름케어",
+          "모공케어",
+          "피부탄력",
+          "영양공급"
+        ],
+        "product_type": "앰플",
+        "volume": "100ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 3,
+      "product_name": "살림백서 제로 나이아신아마이드 21% 세럼 30ml 비타민B3 모공세럼 화이트닝 잡티",
+      "brand": "살림백서",
+      "price": 6200,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9010950/90109506110.4.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12564995257",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/3.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "글리세린",
+          "글라이콜",
+          "알란토인"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "피부탄력",
+          "피지케어",
+          "모공",
+          "브라이트닝",
+          "화이트닝"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 5,
+      "product_name": "리포좀 100ML 히알루론산 앰플 에센스 세럼 시카 수분 재생 보습 주름 미백 탄력 리프팅",
+      "brand": "펠로디",
+      "price": 27900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9015965/90159650317.4.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12615139461",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/5.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "펩타이드",
+          "PHA",
+          "AHA",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "안티에이징",
+          "부드러운 발림",
+          "피부강화",
+          "화이트닝",
+          "주름케어"
+        ],
+        "product_type": "앰플",
+        "volume": "100ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 8,
+      "product_name": "살림백서 제로 스네일 35% 레틴알 세럼 30ml, 1개",
+      "brand": "살림백서",
+      "price": 8800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5912887/59128877588.20260303153914.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/59128877588",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/8.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "레티날"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함",
+          "흡수력",
+          "저자극",
+          "안티에이징",
+          "피부탄력"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 9,
+      "product_name": "티히히 글루타치온 세럼 30ml 피부톤 개선 톤업 잡티 케어 나이아신 고함량",
+      "brand": "티히히",
+      "price": 12900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8898256/88982561276.12.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11438050911",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/9.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "글루타치온",
+          "나이아신아마이드",
+          "바쿠치올"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "브라이트닝",
+          "화이트닝",
+          "윤기부여",
+          "저자극",
+          "피부탄력"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 11,
+      "product_name": "토리든 다이브인 저분자 히알루론산 세럼 50ml, 1개",
+      "brand": "토리든",
+      "price": 12200,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192926/51929268310.20241213211004.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929268310",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/11.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "2019 화해 뷰티워드 1위 세럼",
+          "속보습 꽉잡아주는 3초세럼",
+          "속보습 개선 임상 시험 완료",
+          "피부 저자극 테스트 완료",
+          "촉촉함/수분공급"
+        ],
+        "product_type": "세럼",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 14,
+      "product_name": "살림백서 제로 세럼 30ml 트라넥사마이드 히알루론 13.5% 잡티 피부톤 개선 트라넥삼산",
+      "brand": "살림백서",
+      "price": 6700,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9019075/90190756841.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12646245935",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/14.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "세라마이드",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "화이트닝",
+          "피부톤",
+          "브라이트닝",
+          "모공케어",
+          "수분공급"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 15,
+      "product_name": "프랑스와즈 히알루론산 고분자 100ml, 1개",
+      "brand": "프랑스와즈",
+      "price": 11800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192918/51929181063.20241213204655.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929181063",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/15.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "트러블케어",
+          "흡수력",
+          "피부강화",
+          "피부진정"
+        ],
+        "product_type": "앰플",
+        "volume": "100ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 17,
+      "product_name": "리나스 앰플 세럼에센스 미백 모공 기미 잡티 수분 비타민c 화장품50ml",
+      "brand": "RINAS",
+      "price": 35000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8559501/85595019943.17.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/8050519583",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/17.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "아데노신",
+          "스쿠알란",
+          "티트리"
+        ],
+        "skin_type": "모든피부, 민감성",
+        "features": [
+          "화이트닝",
+          "모공케어",
+          "피부진정",
+          "주름케어",
+          "트러블케어"
+        ],
+        "product_type": "앰플",
+        "volume": "50ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 19,
+      "product_name": "살림백서 제로 PDRN 105 바쿠치올 세럼 30ml 블레미쉬 잡티 흔적 케어 주름개선",
+      "brand": "살림백서",
+      "price": 7500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9012571/90125713506.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12581202650",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/19.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "세라마이드",
+          "아데노신",
+          "바쿠치올",
+          "글리세린",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "화이트닝",
+          "피부진정",
+          "주름케어",
+          "피부탄력",
+          "안티에이징"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 22,
+      "product_name": "(병원입점) 1+1 메디셀온 PDRN 솔루션 모공앰플 모공 세럼 PDRN앰플 30ml, 2개",
+      "brand": "메디셀온",
+      "price": 36800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9058490/90584903522.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13040392430",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/22.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "모공케어",
+          "피부탄력"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 23,
+      "product_name": "아누아 피디알엔 히알루론산 캡슐 100 세럼 30ml, 2개",
+      "brand": "아누아",
+      "price": 32100,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5319129/53191296017.20250224153705.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/53191296017",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/23.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "피부탄력",
+          "브라이트닝"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 25,
+      "product_name": "토리든 다이브인 세럼 히알루론산 100ml+40ml 저분자 수분 앰플 코스트코",
+      "brand": "토리든",
+      "price": 31400,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8869479/88694798570.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11150288248",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/25.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "저자극",
+          "약산성",
+          "피부탄력",
+          "피부진정",
+          "수분공급"
+        ],
+        "product_type": "세럼",
+        "volume": "140ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 39,
+      "product_name": "메디퓨리 시카틱스 세럼 시즌2 20ml, 1개",
+      "brand": "메디퓨리",
+      "price": 19800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192928/51929282689.20241213210503.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929282689",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/39.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "알로에",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "트러블케어",
+          "흡수력",
+          "저자극",
+          "유수분밸런스조절"
+        ],
+        "product_type": "세럼",
+        "volume": "20ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 45,
+      "product_name": "AHC 쥬비네이션 리프트 4 인트라 세럼 40ml, 1개",
+      "brand": "AHC",
+      "price": 16420,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5253702/52537022835.20250117111410.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/52537022835",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/45.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "아데노신",
+          "판테놀",
+          "알란토인",
+          "글리세린",
+          "스쿠알란",
+          "시어버터"
+        ],
+        "skin_type": "",
+        "features": [
+          "흡수력",
+          "부드러운 발림",
+          "안티에이징",
+          "주름케어",
+          "모공케어"
+        ],
+        "product_type": "세럼",
+        "volume": "40ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 48,
+      "product_name": "센텔리안24 360도샷 피디알엔 액티브 세럼 50ml, 2개",
+      "brand": "센텔리안24",
+      "price": 37170,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192901/51929011738.20241213202331.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929011738",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/48.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "흡수력",
+          "안티에이징",
+          "피부탄력"
+        ],
+        "product_type": "세럼",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 50,
+      "product_name": "네클라 수분앰플 시카 모공 판테놀 마데가 센텔라 병풀 진정 붉은기 개선 세럼",
+      "brand": "네클라",
+      "price": 12900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8799757/87997579843.18.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/10453074666",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/50.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "티트리",
+          "마데카소사이드",
+          "판테놀",
+          "여성초"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "저자극",
+          "피부톤업",
+          "피부진정",
+          "트러블케어",
+          "수분공급"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 60,
+      "product_name": "라핀 깔라만시 비타민 C 100% 미백 주름 개선 앰플 세럼 50ml, 1개",
+      "brand": "솔안개",
+      "price": 22500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8920292/89202924612.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11658414145",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/60.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "아데노신"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "주름케어",
+          "화이트닝"
+        ],
+        "product_type": "세럼",
+        "volume": ""
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 65,
+      "product_name": "브이티코스메틱 VT 리들샷 700 30ml, 1개",
+      "brand": "브이티코스메틱",
+      "price": 22000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192917/51929172017.20250217161634.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929172017",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/65.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "트러블케어",
+          "흡수력",
+          "주름케어",
+          "각질케어"
+        ],
+        "product_type": "",
+        "volume": "30ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 70,
+      "product_name": "아이오페 레티놀 엑스퍼트 0.1% 링클 코렉터 30ml(신형), 1개",
+      "brand": "아이오페",
+      "price": 51000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192957/51929577693.20241213221316.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929577693",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/70.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함",
+          "수분공급",
+          "흡수력",
+          "안티에이징",
+          "주름케어"
+        ],
+        "product_type": "크림",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 71,
+      "product_name": "에스티로더 어드밴스드 나이트 리페어 싱크로나이즈드 멀티 리커버리 콤플렉스 50ml, 1개",
+      "brand": "에스티로더",
+      "price": 119000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192929/51929298489.20241213212239.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929298489",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/71.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "주름케어",
+          "피부탄력",
+          "모공케어"
+        ],
+        "product_type": "",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 76,
+      "product_name": "이니스프리 그린티 씨드 히알루론산 세럼 130ml, 1개",
+      "brand": "이니스프리",
+      "price": 26500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192925/51929259314.20241213210733.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929259314",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/76.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "",
+        "features": [
+          "촉촉함(수분공급)",
+          "트러블케어",
+          "흡수력",
+          "저자극",
+          "유수분밸런스조절"
+        ],
+        "product_type": "세럼",
+        "volume": "130ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 85,
+      "product_name": "이니스프리 그린티 씨드 히알루론산 세럼 80ml, 1개",
+      "brand": "이니스프리",
+      "price": 17300,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192954/51929544117.20241213221441.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929544117",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/85.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "흡수력",
+          "저자극",
+          "피부강화",
+          "유수분밸런스조절"
+        ],
+        "product_type": "세럼",
+        "volume": "80ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 87,
+      "product_name": "아이오페 레티놀 슈퍼 바운스 세럼 50ml, 1개",
+      "brand": "아이오페",
+      "price": 67230,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8593537/85935372488.36.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/8390872165",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/87.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "레티놀"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "저자극",
+          "모공케어",
+          "주름케어",
+          "피부탄력",
+          "수분공급"
+        ],
+        "product_type": "세럼",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 99,
+      "product_name": "더마팩토리 나이아신아마이드 20% 세럼 한글에디션 80ml, 1개",
+      "brand": "더마팩토리",
+      "price": 11200,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192957/51929574258.20241213221741.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929574258",
+      "category": "스킨케어",
+      "keyword": "세럼",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/99.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "저자극",
+          "부드러운 발림",
+          "피부강화",
+          "유수분밸런스조절",
+          "각질케어"
+        ],
+        "product_type": "세럼",
+        "volume": "80ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 102,
+      "product_name": "아르시코 EGF 시카 재생크림 120ml(g) 피부과 레이저 점뺀후 병풀 수분 보습 진정",
+      "brand": "",
+      "price": 26000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8131778/81317789219.36.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/3773271197",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/102.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "마데카소사이드",
+          "판테놀",
+          "세라마이드",
+          "스쿠알란"
+        ],
+        "skin_type": "모든피부용, 민감성, 복합",
+        "features": [
+          "피부진정",
+          "트러블케어",
+          "흡수력",
+          "유수분밸런스조절",
+          "피부보호"
+        ],
+        "product_type": "크림형",
+        "volume": "120g"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 112,
+      "product_name": "대용량 리포좀 300MG 수분 크림 재생 달팽이 보습 콜라겐 탄력 영양 시카 EGF 미백",
+      "brand": "펠로디",
+      "price": 33900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9012657/90126577567.12.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12582066711",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/112.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "나이아신아마이드",
+          "글리세린",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "유수분밸런스조절",
+          "고보습",
+          "윤기 부여",
+          "안티에이징",
+          "영양공급"
+        ],
+        "product_type": "로션형",
+        "volume": "300ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 115,
+      "product_name": "리포좀 대용량 300ML 수분 크림 재생 글루타치온 보습 레티놀 탄력 영양 미백 화이트닝",
+      "brand": "펠로디",
+      "price": 34900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9014686/90146863656.12.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12602352800",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/115.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "나이아신아마이드",
+          "글루타치온",
+          "레티놀",
+          "세라마이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "유수분밸런스조절",
+          "피부탄력",
+          "영양공급",
+          "보습",
+          "촉촉함(수분공급)"
+        ],
+        "product_type": "로션형",
+        "volume": "300ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 121,
+      "product_name": "코스워커 수분크림 미백 나이아신아마이드 스쿠알란 알로에 크림 50ml, 1개",
+      "brand": "코스워커",
+      "price": 23900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_1244786/12447861315.3.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/2224387219",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/121.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "알로에",
+          "나이아신아마이드",
+          "히알루론산",
+          "스쿠알란"
+        ],
+        "skin_type": "모든피부, 민감성",
+        "features": [
+          "유수분밸런스조절",
+          "모공케어",
+          "고보습",
+          "피부진정",
+          "안티에이징"
+        ],
+        "product_type": "크림",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 130,
+      "product_name": "샤블 힐링 시크 EGF 재생크림 시카 디 판테놀 리페어 히알루론산 스쿠알란 수분 고보습 150ml, 1개",
+      "brand": "샤블",
+      "price": 19900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8655679/86556799576.6.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9012299253",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/130.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "스쿠알란",
+          "히알루론산",
+          "판테놀",
+          "마데카소사이드",
+          "글리세린"
+        ],
+        "skin_type": "지복합, 모든피부, 건성",
+        "features": [
+          "유수분밸런스조절",
+          "안티에이징",
+          "고보습",
+          "영양공급",
+          "피부탄력"
+        ],
+        "product_type": "크림형",
+        "volume": "150ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 143,
+      "product_name": "시카 수분 재생 크림 피부과 레이저 점빼고 점뺀후 피부 미백 판테놀 egf 연고 형튜브",
+      "brand": "바르시오",
+      "price": 13900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_1192777/11927773976.18.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/2079955603",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/143.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부, 건성, 지복합",
+        "features": [
+          "화이트닝",
+          "피부탄력",
+          "피부진정",
+          "트러블케어",
+          "유수밸런스 조절"
+        ],
+        "product_type": "크림",
+        "volume": "20ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 145,
+      "product_name": "미라클뮤즈아하바하메디크림 재생보습 기미미백 멜라논멜라토닌멜라토닝 착색색소침착스티바a 연고X",
+      "brand": "미라클뮤즈",
+      "price": 28900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8600280/86002807704.26.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/8458307381",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/145.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "어성초",
+          "콜라겐",
+          "티트리",
+          "알로에"
+        ],
+        "skin_type": "모든피부, 건성, 지성",
+        "features": [
+          "트러블케어",
+          "피부탄력",
+          "모공케어",
+          "화이트닝",
+          "주름케어"
+        ],
+        "product_type": "크림",
+        "volume": "35ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 153,
+      "product_name": "리뉴51 EGF재생크림 피부과 세라마이드 디 판테놀 홍조 크림",
+      "brand": "엔텔로라",
+      "price": 26730,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8817912/88179123185.5.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/10634617375",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/153.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "세라마이드",
+          "판테놀",
+          "마데카소사이드"
+        ],
+        "skin_type": "건성, 민감성, 복합",
+        "features": [
+          "트러블케어",
+          "피부진정",
+          "화이트닝",
+          "고보습",
+          "저자극"
+        ],
+        "product_type": "크림",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 157,
+      "product_name": "EYELAB 멜라키 화이트닝 크림 50ml, 1개",
+      "brand": "EYELAB",
+      "price": 29300,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192943/51929436757.20250801152819.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929436757",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/157.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "아데노신",
+          "글리세린",
+          "글루타치온",
+          "시어버터"
+        ],
+        "skin_type": "모든피부용, 복합성, 민감성",
+        "features": [
+          "기미/잡티 개선",
+          "피부 색착 개선",
+          "수분공급",
+          "저자극 발림성",
+          "주름케어"
+        ],
+        "product_type": "크림",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 185,
+      "product_name": "더하르나이 시카이드 크림 100ml, 1개",
+      "brand": "더하르나이",
+      "price": 17980,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192928/51929287604.20241213211738.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929287604",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/185.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "티트리",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부, 민감성",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "부드러운 발림",
+          "트러블케어",
+          "피부진정"
+        ],
+        "product_type": "크림",
+        "volume": "100ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 188,
+      "product_name": "한율 빨간쌀 보습탄력 크림 55ml, 1개",
+      "brand": "한율",
+      "price": 26490,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192925/51929257618.20241213205858.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929257618",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/188.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함",
+          "수분공급",
+          "부드러운 발림",
+          "흡수력",
+          "피부탄력"
+        ],
+        "product_type": "크림",
+        "volume": "55ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 194,
+      "product_name": "더마올로지 8중 히알루론산 대용량 수분크림 1L 주름개선 미백 고보습 진정 영양 남자 여자",
+      "brand": "",
+      "price": 17900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9064291/90642912765.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13098401673",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/194.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "세라마이드",
+          "아데노신",
+          "카페인",
+          "히알루론산",
+          "마데카소사이드"
+        ],
+        "skin_type": "모든피부, 건성, 민감성",
+        "features": [
+          "유수분밸런스조절",
+          "윤기부여",
+          "화이트닝",
+          "영양공급",
+          "안티에이징"
+        ],
+        "product_type": "크림",
+        "volume": "1000ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 197,
+      "product_name": "유세린 하이알루론 3X 나이트 크림 50ml, 1개",
+      "brand": "유세린",
+      "price": 29480,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192950/51929501640.20241213220139.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929501640",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/197.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "흡수력",
+          "피부탄력",
+          "주름케어"
+        ],
+        "product_type": "크림형",
+        "volume": "50ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 199,
+      "product_name": "이니스프리 그린티 씨드 히알루론산 크림 50ml, 1개",
+      "brand": "이니스프리",
+      "price": 15120,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192929/51929291409.20241213211716.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929291409",
+      "category": "스킨케어",
+      "keyword": "크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/199.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "부드러운 발림",
+          "유수분밸런스조절",
+          "흡수력"
+        ],
+        "product_type": "크림형",
+        "volume": "50ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 208,
+      "product_name": "아누아 어성초 77% 토너 250ml, 1개",
+      "brand": "아누아",
+      "price": 8900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192952/51929524386.20250604153922.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929524386",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/208.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "어성초"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "트러블케어",
+          "저자극",
+          "각질케어",
+          "피부진정"
+        ],
+        "product_type": "액상형",
+        "volume": "250ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 214,
+      "product_name": "웰라쥬 리얼 히알루로닉 100 토너 200ml, 1개",
+      "brand": "웰라쥬",
+      "price": 10700,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192937/51929372624.20241213212401.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929372624",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/214.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "수분공급",
+          "저자극",
+          "각질케어",
+          "피지케어",
+          "모공탄력"
+        ],
+        "product_type": "액상형",
+        "volume": "200ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 224,
+      "product_name": "피지오겔 데일리 모이스쳐 테라피 에센스 인 토너 200ml, 1개",
+      "brand": "피지오겔",
+      "price": 19590,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192925/51929251074.20241213210419.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929251074",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/224.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "피부결정돈"
+        ],
+        "product_type": "액상형",
+        "volume": "200ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 228,
+      "product_name": "김정문알로에 워터 젤리 토너 500ml, 1개",
+      "brand": "김정문알로에",
+      "price": 14370,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192948/51929481565.20241213220532.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929481565",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/228.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "알로에"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "각질케어",
+          "흡수력"
+        ],
+        "product_type": "",
+        "volume": ""
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 233,
+      "product_name": "아비브 어성초 카밍 토너 스킨 부스터 200ml, 1개",
+      "brand": "아비브",
+      "price": 10820,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192950/51929501714.20241213220248.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929501714",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/233.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "어성초"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "상쾌함",
+          "흡수력",
+          "피부진정"
+        ],
+        "product_type": "액상형",
+        "volume": "200ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 235,
+      "product_name": "더랩바이블랑두 올리고 히알루론산 저분자 딥 토너 500ml, 1개",
+      "brand": "더랩바이블랑두",
+      "price": 22760,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192920/51929209899.20260306103058.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929209899",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/235.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "흡수력"
+        ],
+        "product_type": "액상형",
+        "volume": "500ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 239,
+      "product_name": "제주닮 히알루론산 제주 토너 약산성 수분스킨 진정 피부결개선 암반수 500ml, 1개",
+      "brand": "제주닮",
+      "price": 9900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9071570/90715701321.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13171190225",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/239.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "알란토인",
+          "판테놀",
+          "글리세린"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "피부진정",
+          "피부결정돈",
+          "유수분밸런스조절",
+          "브라이트닝",
+          "저자극"
+        ],
+        "product_type": "캡슐/정",
+        "volume": "500ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 240,
+      "product_name": "이니스프리 그린티 히알루론산 스킨 170ml(신형), 1개",
+      "brand": "이니스프리",
+      "price": 5290,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192931/51929313820.20241213211335.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929313820",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/240.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "각질케어",
+          "모공케어",
+          "유수분밸런스조절"
+        ],
+        "product_type": "액상형",
+        "volume": "170ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 249,
+      "product_name": "마몽드 로즈 워터 토너 500ml, 1개",
+      "brand": "마몽드",
+      "price": 16500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192952/51929526847.20241213220917.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929526847",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/249.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "각질케어",
+          "흡수력",
+          "피부진정",
+          "피부결정돈"
+        ],
+        "product_type": "액상형",
+        "volume": "500ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 258,
+      "product_name": "더랩바이블랑두 올리고 히알루론산 저분자 딥 토너 200ml, 1개",
+      "brand": "더랩바이블랑두",
+      "price": 13600,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192927/51929279134.20250901161829.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929279134",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/258.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함",
+          "수분공급",
+          "저자극",
+          "각질케어",
+          "피부진정"
+        ],
+        "product_type": "액상형",
+        "volume": "200ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 260,
+      "product_name": "유리아쥬 제모스 토너 500ml, 1개",
+      "brand": "유리아쥬",
+      "price": 23270,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192950/51929506223.20241213220843.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929506223",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/260.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부, 건성",
+        "features": [
+          "촉촉함",
+          "수분공급",
+          "피부진정"
+        ],
+        "product_type": "액상형",
+        "volume": "500ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 271,
+      "product_name": "살림백서 제로 시카 90% 더블 히알루론산 토너 200ml 스킨 진정 수분 병풀 약산성",
+      "brand": "살림백서",
+      "price": 8200,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9009996/90099964514.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12555453661",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/271.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론",
+          "판테놀",
+          "나이아신아마이드",
+          "아데노신",
+          "마데카소사이드"
+        ],
+        "skin_type": "모든피부, 지성, 민감성",
+        "features": [
+          "촉촉(수분공급)",
+          "트러블케어",
+          "저자극",
+          "상쾌함",
+          "피부진정"
+        ],
+        "product_type": "토너",
+        "volume": "200ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 274,
+      "product_name": "참존 탑클래스 리프팅 스킨 120ml, 1개",
+      "brand": "참존",
+      "price": 6160,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192936/51929360831.20241213211957.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929360831",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/274.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "수분공급",
+          "저자극",
+          "각질케어",
+          "피부탄력",
+          "안티에이징"
+        ],
+        "product_type": "젤형",
+        "volume": "120ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 276,
+      "product_name": "썸바이미 아하 바하 파하 30 데이즈 미라클 토너 150ml, 1개",
+      "brand": "썸바이미",
+      "price": 14980,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192921/51929216607.20241213210151.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929216607",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/276.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "티트리",
+          "어성초"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "트러블케어",
+          "저자극",
+          "각질케어",
+          "피지케어"
+        ],
+        "product_type": "액상형",
+        "volume": "150ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 277,
+      "product_name": "제로이드 핌프로브 토너 200ml, 1개",
+      "brand": "제로이드",
+      "price": 24750,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192959/51929594820.20241213221738.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929594820",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/277.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "지성",
+        "features": [
+          "촉촉함(수분공급)",
+          "트러블케어",
+          "저자극",
+          "각질케어",
+          "피부진정"
+        ],
+        "product_type": "",
+        "volume": "200ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 278,
+      "product_name": "프리메라 오가니언스 워터 180ml, 1개",
+      "brand": "프리메라",
+      "price": 28400,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192918/51929186131.20241213204820.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929186131",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/278.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "어성초"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "피부진정",
+          "피부결정돈"
+        ],
+        "product_type": "액상형",
+        "volume": "180ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 284,
+      "product_name": "아브카 히알루론산 모공 토너 1L, 1개",
+      "brand": "아브카",
+      "price": 8900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192955/51929552911.20250122091842.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929552911",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/284.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "각질케어",
+          "흡수력",
+          "모공케어",
+          "피부결정돈"
+        ],
+        "product_type": "액상형",
+        "volume": "1000ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 293,
+      "product_name": "설화수 자음생수 150ml(신형), 1개",
+      "brand": "설화수",
+      "price": 59290,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192954/51929541714.20250207131827.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929541714",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/293.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "피부탄력",
+          "안티에이징"
+        ],
+        "product_type": "액상형",
+        "volume": "150ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 295,
+      "product_name": "비욘드 엔젤아쿠아 보습장벽 토너 500ml, 1개",
+      "brand": "비욘드",
+      "price": 10800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192930/51929302694.20250716171222.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929302694",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/295.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "각질케어",
+          "흡수력",
+          "피부탄력"
+        ],
+        "product_type": "",
+        "volume": ""
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 297,
+      "product_name": "브링그린 티트리 시카 수딩 토너 250ml, 1개",
+      "brand": "브링그린",
+      "price": 7020,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192936/51929361060.20241213212537.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929361060",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/297.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "티트리"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "수분공급",
+          "저자극",
+          "각질케어",
+          "피지케어",
+          "모공케어"
+        ],
+        "product_type": "액상형",
+        "volume": "250ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 301,
+      "product_name": "PDRN 앰플 고함량 피디알엔 69% 히알루론산 모공 탄력 스킨부스터 30ml, 1개",
+      "brand": "",
+      "price": 22900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8968967/89689672859.6.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12145162154",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/301.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "세라마이드",
+          "스쿠알란"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "피부톤",
+          "윤기부력",
+          "모공케어",
+          "부드러운 발림",
+          "촉촉함(수분공급)"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 303,
+      "product_name": "글로와이즈 PDRN 트라넥삼산 앰플 히알루론산 나이아신아마이드 병풀 미백 모공 보습 진정",
+      "brand": "",
+      "price": 38700,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9025872/90258725833.13.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12714214909",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/303.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "글라이알로인"
+        ],
+        "skin_type": "모든피부, 민감성, 복합",
+        "features": [
+          "저자극",
+          "피지진정",
+          "피부탄력",
+          "피부강화",
+          "모공케어"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 312,
+      "product_name": "피부과 PDRN 앰플 82% 로얄젤리 EGF 시카 펩타이드 모공 리프팅 30ml, 1개",
+      "brand": "",
+      "price": 17900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8880778/88807784277.7.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11263273946",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/312.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "펩타이드",
+          "아데노신",
+          "나이아신아마이드"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "저자극",
+          "모공케어",
+          "주름케어",
+          "피부진정",
+          "피부탄력"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 315,
+      "product_name": "피부과 연어 PDRN 고순도 35% 350000ppm 고농도 원액 앰플 30ml",
+      "brand": "뤼산드",
+      "price": 15900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9069685/90696859307.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13152348215",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/315.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "콜라겐",
+          "히알루론산",
+          "세라마이드",
+          "판테놀"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "저자극",
+          "피부탄력",
+          "피부톤",
+          "피부강화",
+          "윤기 부여"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 316,
+      "product_name": "에스트라 아토베리어 365 세라 히알 속수분 앰플 30ml, 1개",
+      "brand": "에스트라",
+      "price": 16400,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192946/51929468333.20250213115523.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929468333",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/316.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 323,
+      "product_name": "PDRN 연어 DNA 앰플 재생 탄력 보습 수분 핵폭탄 시너지 세트 300ml+300ml",
+      "brand": "뤼산드",
+      "price": 55500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8396346/83963464630.16.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/6418964297",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/323.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부, 건성, 민감성",
+        "features": [
+          "저자극",
+          "피부탄력",
+          "윤기부여",
+          "화이트닝",
+          "주름케어"
+        ],
+        "product_type": "앰플",
+        "volume": "300ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 339,
+      "product_name": "성분에디터 실크 펩타이드 인텐시브 리프팅 앰플 60ml, 1개",
+      "brand": "성분에디터",
+      "price": 15890,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192951/51929513518.20241213221632.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929513518",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/339.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "흡수력",
+          "저자극",
+          "주름케어",
+          "피부탄력"
+        ],
+        "product_type": "앰플",
+        "volume": "60ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 360,
+      "product_name": "클레어스 미드나잇 블루 유스 액티베이팅 드롭 20ml, 1개",
+      "brand": "클레어스",
+      "price": 22170,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192930/51929303625.20241213210831.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929303625",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/360.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "아데노신"
+        ],
+        "skin_type": "모든피부, 민감성",
+        "features": [
+          "촉촉함",
+          "수분공급",
+          "흡수력",
+          "저자극",
+          "안티에이징"
+        ],
+        "product_type": "앰플",
+        "volume": "20ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 362,
+      "product_name": "디오디너리 히알루로닉 애시드 2% 플러스 비5 30ml, 2개",
+      "brand": "디오디너리",
+      "price": 23300,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192960/51929607862.20241213221955.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929607862",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/362.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "흡수력",
+          "피부강화",
+          "피부탄력"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 366,
+      "product_name": "샤블 리바이탈 컨센트레이트 앰플 히알루론산 탄력 EGF 리포좀 30ml, 3개",
+      "brand": "샤블",
+      "price": 71900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8944421/89444216985.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11899706369",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/366.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "히알루론산",
+          "아데노신"
+        ],
+        "skin_type": "모든피부, 건성, 지성",
+        "features": [
+          "안티에이징",
+          "화이트닝",
+          "피부탄력",
+          "수분공급",
+          "트러블케어"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 367,
+      "product_name": "듀이트리 AC 딥 모이스처 장벽 진정 앰플 60ml, 1개",
+      "brand": "듀이트리",
+      "price": 18380,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192903/51929031150.20241213202951.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929031150",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/367.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "흡수력",
+          "저자극",
+          "피부강화",
+          "피부탄력"
+        ],
+        "product_type": "앰플",
+        "volume": "60ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 370,
+      "product_name": "올데이잇 속건조 히알루론산 앰플 고함량 보습 탄력세럼 저자극 모공케어 50ml",
+      "brand": "",
+      "price": 33900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8856265/88562653938.7.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11018147801",
+      "category": "스킨케어",
+      "keyword": "앰플",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/370.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산",
+          "아데노신",
+          "마데카소사이드"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "저자극",
+          "주름케어",
+          "피부탄력",
+          "모공케어",
+          "피부진정"
+        ],
+        "product_type": "앰플",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 393,
+      "product_name": "한율 빨간쌀 보습탄력 에센스 150ml, 1개",
+      "brand": "한율",
+      "price": 21210,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192936/51929362653.20241213211549.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929362653",
+      "category": "스킨케어",
+      "keyword": "에센스",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/393.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "흡수력",
+          "피부강화",
+          "화이트닝",
+          "주름케어"
+        ],
+        "product_type": "",
+        "volume": "150ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 398,
+      "product_name": "나이아신아마이드 10% 100ml (기능성첨가물) 미백원료",
+      "brand": "",
+      "price": 3600,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8667498/86674980911.5.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9130480588",
+      "category": "스킨케어",
+      "keyword": "에센스",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/398.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "화이트닝",
+          "모공케어",
+          "피지조절",
+          "촉촉함(수분공급)",
+          "흡수력"
+        ],
+        "product_type": "액상",
+        "volume": "100ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 414,
+      "product_name": "닥터자르트 컨트롤에이 티트리먼트 수딩 스팟 15ml, 1개",
+      "brand": "닥터자르트",
+      "price": 12420,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192958/51929580994.20241213221720.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929580994",
+      "category": "스킨케어",
+      "keyword": "에센스",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/414.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "티트리"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "트러블케어",
+          "유수분밸런스조절",
+          "피부진정"
+        ],
+        "product_type": "스팟케어",
+        "volume": "15ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 416,
+      "product_name": "메디필 펩타이드9 볼륨 올인원 에센스 100ml, 3개",
+      "brand": "메디필",
+      "price": 50200,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192924/51929247162.20241213210107.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929247162",
+      "category": "스킨케어",
+      "keyword": "에센스",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/416.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "흡수력",
+          "안티에이징",
+          "화이트닝",
+          "주름케어"
+        ],
+        "product_type": "",
+        "volume": "100ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 425,
+      "product_name": "폴라초이스 10% 나이아신아마이드 부스터 20ml, 1개",
+      "brand": "폴라초이스",
+      "price": 50000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192954/51929542495.20250326123530.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929542495",
+      "category": "스킨케어",
+      "keyword": "에센스",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/425.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "흡수력",
+          "저자극",
+          "피부탄력",
+          "모공케어"
+        ],
+        "product_type": "앰플",
+        "volume": "20ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 426,
+      "product_name": "나노레시피 고분자 히알루론산 30ml, 1개",
+      "brand": "나노레시피",
+      "price": 5800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192930/51929308906.20241213211552.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929308906",
+      "category": "스킨케어",
+      "keyword": "에센스",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/426.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "촉촉함(수분공급)",
+          "흡수력",
+          "주름케어",
+          "피부탄력"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 445,
+      "product_name": "화잘먹 속건조 수분 크림 멜라논 egf pdrn 판테놀 시카 기미 미백 홍조 율무 재생",
+      "brand": "클래시엘리먼츠",
+      "price": 26600,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8301367/83013673473.55.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/5469178986",
+      "category": "스킨케어",
+      "keyword": "수분크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/445.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산",
+          "판테놀",
+          "펩타이드",
+          "바쿠치올"
+        ],
+        "skin_type": "모든피부용, 건성, 지복합성",
+        "features": [
+          "트러블케어",
+          "모공케어",
+          "피부진정",
+          "주름케어",
+          "화이트닝"
+        ],
+        "product_type": "크림형",
+        "volume": "100ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 448,
+      "product_name": "살림백서 제로 시카 55% 크림 70ml 더블 히알루론산 수분 피부 장벽 개선 병풀추출물",
+      "brand": "살림백서",
+      "price": 7500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9058160/90581601179.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13037090087",
+      "category": "스킨케어",
+      "keyword": "수분크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/448.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "알란토인",
+          "세라마이드",
+          "마데카소사이드",
+          "판테놀"
+        ],
+        "skin_type": "모든피부, 민감성",
+        "features": [
+          "촉촉(수분공급)",
+          "저자극",
+          "부드러운 발림",
+          "피부진정",
+          "고보습"
+        ],
+        "product_type": "크림",
+        "volume": "70ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 450,
+      "product_name": "토니모리 어성초 시카 쿨링 수분 크림 100ml, 1개",
+      "brand": "토니모리",
+      "price": 5400,
+      "image_url": "https://shopping-phinf.pstatic.net/main_5192950/51929503315.20241224121259.jpg",
+      "product_link": "https://search.shopping.naver.com/catalog/51929503315",
+      "category": "스킨케어",
+      "keyword": "수분크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/450.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "어성초"
+        ],
+        "skin_type": "모든피부용, 건성, 복합",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "유수분밸런스조절",
+          "흡수력",
+          "모공케어"
+        ],
+        "product_type": "크림형",
+        "volume": "100ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 451,
+      "product_name": "이지트라 EGF 재생크림 피부과 레이저 점뺀 재생 관리 후 착색 트라넥삼산 크림 50ml",
+      "brand": "",
+      "price": 36300,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9014130/90141300621.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12596789765",
+      "category": "스킨케어",
+      "keyword": "수분크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/451.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "판테놀",
+          "세라마이드",
+          "아데노신",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "피부탄력",
+          "화이트닝",
+          "피부진정",
+          "주름케어",
+          "피부보호"
+        ],
+        "product_type": "크림형",
+        "volume": "50ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 456,
+      "product_name": "메디필 수분 크림 물광 미백 보습 탄력 캡슐 겨울 판테놀 속건조 악건성 수부지 올리브영",
+      "brand": "메디필",
+      "price": 19300,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8270616/82706163869.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/5161642771",
+      "category": "스킨케어",
+      "keyword": "수분크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/456.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "콜라겐",
+          "티트리"
+        ],
+        "skin_type": "모든피부, 건성, 지성",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "부드러운 발림"
+        ],
+        "product_type": "크림",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 457,
+      "product_name": "[스킨톡] 수분크림 보습 탄력 영양 마녀 크림 ST01 100ml, 1개",
+      "brand": "스킨톡",
+      "price": 16800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8356727/83567273018.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/6022773530",
+      "category": "스킨케어",
+      "keyword": "수분크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/457.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드"
+        ],
+        "skin_type": "모든피부, 건성, 복합",
+        "features": [
+          "유수분밸런스조절",
+          "영양공급",
+          "피부진정",
+          "고보습",
+          "피부탄력"
+        ],
+        "product_type": "크림",
+        "volume": "100ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 461,
+      "product_name": "살림백서 제로 트라넥사마이드 6.5% 크림 30ml 트라넥삼산 히알루론산 잡티 피부톤 개선",
+      "brand": "살림백서",
+      "price": 7000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9021969/90219693686.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12675182780",
+      "category": "스킨케어",
+      "keyword": "수분크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/461.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "세라마이드",
+          "글루타치온",
+          "아데노신"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "화이트닝",
+          "안티에이징",
+          "브라이트닝",
+          "촉촉(수분공급)",
+          "저자극"
+        ],
+        "product_type": "크림",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 464,
+      "product_name": "오아닉 속건조수분 크림 연어 PDRN 재생 시카 엑소좀 70ml, 1개",
+      "brand": "",
+      "price": 28800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9026241/90262416028.6.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12717905104",
+      "category": "스킨케어",
+      "keyword": "수분크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/464.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "세라마이드",
+          "아데노신",
+          "판테놀"
+        ],
+        "skin_type": "건성, 중건성, 복합",
+        "features": [
+          "안티에이징",
+          "고보습",
+          "각질케어",
+          "피부진정",
+          "주름케어"
+        ],
+        "product_type": "로션형",
+        "volume": "70ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 466,
+      "product_name": "수분 재생 크림 속건조 고보습 미백 브라이트 아쿠아셀 피부과 레이저 점뺀후 장벽 강화",
+      "brand": "",
+      "price": 28800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9063942/90639428224.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13094917132",
+      "category": "스킨케어",
+      "keyword": "수분크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/466.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "글리세린"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "트러블케어",
+          "화이트닝",
+          "피부진정",
+          "영양공급",
+          "고보습"
+        ],
+        "product_type": "크림형",
+        "volume": "70ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 469,
+      "product_name": "수부지 수분크림 비타민E 5% 히알루론산 지성 라이트 속건조 보습크림 75ml, 1개",
+      "brand": "코써즐",
+      "price": 17940,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8708263/87082638137.3.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9538135868",
+      "category": "스킨케어",
+      "keyword": "수분크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/469.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "세라마이드",
+          "나이아신아마이드",
+          "아데노신",
+          "알란토인"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "영양공급",
+          "유수밸런스조절",
+          "고보습",
+          "피부보호",
+          "흡수력"
+        ],
+        "product_type": "크림",
+        "volume": "75ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 474,
+      "product_name": "동국제약 마데카크림 시즌6 50ml 센텔리안24 병풀",
+      "brand": "동국제약",
+      "price": 6390,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8790192/87901920436.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/10357415859",
+      "category": "스킨케어",
+      "keyword": "수분크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/474.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "글리세린",
+          "나이아신아마이드",
+          "세라마이드"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "안티에이징",
+          "주름케어",
+          "피부진정",
+          "고보습",
+          "저자극"
+        ],
+        "product_type": "크림",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 476,
+      "product_name": "연어 PDRN크림 재생 피디알엔 크림 저자극 환절기 에스테틱/율리 리패키징",
+      "brand": "에스떼리밋",
+      "price": 45000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8856520/88565202100.21.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11020695893",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/476.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "판테놀",
+          "아데노신",
+          "글리세린",
+          "알란토인"
+        ],
+        "skin_type": "모든피부용, 민감성",
+        "features": [
+          "피부탄력",
+          "주름케어",
+          "화이트닝",
+          "유수분밸런스조절",
+          "피부보호"
+        ],
+        "product_type": "",
+        "volume": "70ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 481,
+      "product_name": "EGF 재생크림 달팽이크림 이지에프 피부장벽 회복 탄력 영양 50ml, 1개",
+      "brand": "",
+      "price": 21000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8747227/87472272635.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9927770362",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/481.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "아데노신",
+          "펩타이드",
+          "글리세린"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "안티에이징",
+          "주름케어",
+          "영양공급",
+          "피부탄력",
+          "모공케어"
+        ],
+        "product_type": "크림형",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 486,
+      "product_name": "시카 재생크림 병풀 세라마이드 판테놀 트러블 진정 피부 장벽 회복 크림",
+      "brand": "",
+      "price": 17800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8730103/87301036478.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9756534205",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/486.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "판테놀",
+          "나이아신아마이드",
+          "마데카소사이드",
+          "세라마이드",
+          "아데노신"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "트러블케어",
+          "피부진정",
+          "주름케어",
+          "각질케어",
+          "피부보호"
+        ],
+        "product_type": "크림형",
+        "volume": "30ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 487,
+      "product_name": "PDRN 재생크림 수분 영양 피부과 미백 주름 탄력 보습 연어 올인 앰플 크림 300ml",
+      "brand": "뤼산드",
+      "price": 27790,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8324515/83245150641.18.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/5700652559",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/487.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산",
+          "펩타이드",
+          "세라마이드",
+          "나이아신아마이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "영양공급",
+          "화이트닝",
+          "안티에닝",
+          "피부탄력",
+          "촉촉함"
+        ],
+        "product_type": "크림형",
+        "volume": "300ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 489,
+      "product_name": "미라클뮤즈아하바하메디크림 재생보습 기미미백 멜라논멜라토닌멜라토닝 착색색소침착스티바a 연고X",
+      "brand": "미라클뮤즈",
+      "price": 28900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8999356/89993569578.jpg",
+      "product_link": "https://shopping.naver.com/outlink/itemdetail/12449058831",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/489.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "어성초",
+          "콜라겐",
+          "티트리",
+          "알로에"
+        ],
+        "skin_type": "모든피부, 건성, 지성",
+        "features": [
+          "트러블케어",
+          "피부탄력",
+          "모공케어",
+          "화이닝",
+          "주름케어"
+        ],
+        "product_type": "크림",
+        "volume": "35ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 490,
+      "product_name": "PDRN 재생크림 EGF 시카 보습 점뺀후 피부과 레이저 살렉스",
+      "brand": "",
+      "price": 28900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9059988/90599881954.3.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13055370862",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/490.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "세라마이드",
+          "마데카소사이드",
+          "펩타이드"
+        ],
+        "skin_type": "건성, 복합, 민감성",
+        "features": [
+          "피부탄력",
+          "고보습",
+          "피부진정",
+          "안티에이징",
+          "화이트닝"
+        ],
+        "product_type": "크림형",
+        "volume": "50ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 493,
+      "product_name": "그링드 어성초 시카 피부과 EGF 재생크림 80ml",
+      "brand": "",
+      "price": 19400,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8733461/87334617882.10.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9790115609",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/493.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "어성초",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "트러블케어",
+          "유수분밸런스조절",
+          "피부진정",
+          "고보습",
+          "저자극"
+        ],
+        "product_type": "크림형",
+        "volume": "80ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 495,
+      "product_name": "다니비 재생크림 EGF 피부과 레이저 병풀 시카 미백 스킨리젠솔 2개",
+      "brand": "",
+      "price": 71000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8969336/89693363018.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12148852313",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/495.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "판테놀",
+          "스쿠알란"
+        ],
+        "skin_type": "모든피부용, 건성, 민감성",
+        "features": [
+          "트러블케어",
+          "화이트닝",
+          "주름케어",
+          "저자극",
+          "촉습함(수분공급)"
+        ],
+        "product_type": "크림형",
+        "volume": "50ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 496,
+      "product_name": "네오메틱 EGF 리젠셀 재생크림 피부과 레이저 점뺀후 PDRN 세라마이드 크림 100ml",
+      "brand": "",
+      "price": 38000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8962555/89625556593.4.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12081045894",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/496.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "판테놀",
+          "나이아신아마이드",
+          "세라마이드",
+          "마데카소사이드"
+        ],
+        "skin_type": "모든피부, 민감성",
+        "features": [
+          "흡수력",
+          "피부진정",
+          "피부보호",
+          "고보습",
+          "트러블케어"
+        ],
+        "product_type": "크림",
+        "volume": ""
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 497,
+      "product_name": "블루미크 재생크림 보습크림 피부장벽 수분 페이스크림 모이스처라이징 50ml",
+      "brand": "",
+      "price": 37320,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8837690/88376904339.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/10832398326",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/497.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "세라마이드",
+          "나이아신아마이드",
+          "히알루론산",
+          "아데노신",
+          "판테놀"
+        ],
+        "skin_type": "중건성, 건성",
+        "features": [
+          "피부탄력",
+          "안티에이징",
+          "고보습",
+          "피부진정",
+          "피부보호"
+        ],
+        "product_type": "크림형",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 501,
+      "product_name": "바르바라 안면 얼굴 홍조 붉은기 피부과 재생 수분 보습 판테놀 세라마이드 크림",
+      "brand": "",
+      "price": 28000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8611533/86115338710.9.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/8570838387",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/501.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "세라마이드",
+          "판테놀"
+        ],
+        "skin_type": "모든피부, 건성, 민감성",
+        "features": [
+          "고보습",
+          "브라이트닝",
+          "피부보호",
+          "피부진정",
+          "영양공급"
+        ],
+        "product_type": "크림형",
+        "volume": "50ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 507,
+      "product_name": "시카밸리 EGF 재생 판테놀 크림 이지에프 병풀 크림",
+      "brand": "",
+      "price": 29000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8721995/87219952752.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9675450482",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/507.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "콜라겐",
+          "펩타이드",
+          "판테놀",
+          "티트리"
+        ],
+        "skin_type": "민감성, 복합, 지성",
+        "features": [
+          "피부진정",
+          "피부보호",
+          "트러블케어",
+          "유수밸런스 조절",
+          "저자극"
+        ],
+        "product_type": "크림",
+        "volume": "50ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 508,
+      "product_name": "오듀셀 리파인 크림 피부과 재생 관리후 보습 미백 색소침착 EGF 시카 세라마이드 판테놀",
+      "brand": "오듀셀",
+      "price": 27000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8219221/82192216492.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/4647696017",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/508.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "판테놀",
+          "마데카소사이드",
+          "세라마이드",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부, 민감성, 복합",
+        "features": [
+          "트러블케어",
+          "유수분밸런스조절",
+          "화이트닝",
+          "피부진정",
+          "영양공급"
+        ],
+        "product_type": "크림",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 510,
+      "product_name": "[닥터스터치]미백 탄력 주름개선 강화 크림 피부장벽 재생크림 안티에이징 50ml, 2개",
+      "brand": "닥터스터치",
+      "price": 108000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8940700/89407005845.7.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11862495251",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/510.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "펩타이드",
+          "아데노신"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "안티에이징",
+          "각질케어",
+          "브라이트닝",
+          "윤기부여",
+          "모공케어"
+        ],
+        "product_type": "크림",
+        "volume": "50ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 511,
+      "product_name": "디온세라 PDRN 연어 재생크림 고보습 탄력 수분크림 70ml",
+      "brand": "",
+      "price": 34900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9031904/90319046303.5.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12774535354",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/511.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "세라마이드",
+          "아데노신",
+          "판테놀"
+        ],
+        "skin_type": "모든피부, 건성, 민감성",
+        "features": [
+          "피부탄력",
+          "피부보호",
+          "영양공급",
+          "브라이트닝",
+          "흡수력"
+        ],
+        "product_type": "크림형",
+        "volume": "70ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 526,
+      "product_name": "시카크림 디판테놀 병풀크림 트러블 점뺀후 피부장벽 회복 재생 진정 관리 보습",
+      "brand": "블랑센",
+      "price": 16800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8706936/87069366821.6.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9524864551",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/526.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "판테놀",
+          "마데카사이드",
+          "나이아신아마이드",
+          "히알루론산",
+          "알란토인"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "피부진정",
+          "영양공급",
+          "보습",
+          "트러블케어",
+          "피부보호"
+        ],
+        "product_type": "크림",
+        "volume": "100ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 531,
+      "product_name": "쟈스 드라마티컬 골조크림 콜라겐 재생 크림 100ml, 1개",
+      "brand": "쟈스",
+      "price": 16000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8721782/87217825351.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9673323081",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/531.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "피부탄력",
+          "영양공급",
+          "주름케어",
+          "유수분밸런스조절",
+          "고보습"
+        ],
+        "product_type": "크림형",
+        "volume": "100ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 536,
+      "product_name": "미라클뮤즈 히알 세라크림EGF약국 멜라논멜라토닌멜라토닝 색소침착재생 5gf 스티바a 연고X",
+      "brand": "미라클뮤즈",
+      "price": 43500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8644841/86448412196.4.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/8903911873",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/536.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "아데노신",
+          "콜라겐",
+          "티트리",
+          "알로에"
+        ],
+        "skin_type": "건성, 지성, 모든피부",
+        "features": [
+          "트러블케어",
+          "피부진정",
+          "피부탄력",
+          "주름개선",
+          "모공케어"
+        ],
+        "product_type": "크림",
+        "volume": "70ml(g)"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 542,
+      "product_name": "[김정문알로에] 알로에 시카 PDRN 크림 80ml, 1개",
+      "brand": "",
+      "price": 15900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8912159/89121598182.11.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11577087776",
+      "category": "스킨케어",
+      "keyword": "재생크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/542.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "유수분밸런스조절",
+          "피부진정",
+          "화이트닝",
+          "주름케어",
+          "저자극"
+        ],
+        "product_type": "크림",
+        "volume": "80ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 549,
+      "product_name": "비하다 레티날 레티놀 크림 주름개선화장품 나이트크림 미백 기미 착색 팔자주름 탄력 비타민A",
+      "brand": "",
+      "price": 37100,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9025159/90251595492.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12707084568",
+      "category": "스킨케어",
+      "keyword": "주름크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/549.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "레티날",
+          "아데노신",
+          "나이아신아마이드",
+          "스쿠알란",
+          "시어버터"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "주름케어",
+          "저자극",
+          "부드러운 발림"
+        ],
+        "product_type": "",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 552,
+      "product_name": "메디필 멜라논 고함량 73%(+기미케어)멜라케어 미백 연고 잡티 크림",
+      "brand": "메디필",
+      "price": 14000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8944066/89440667434.7.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11896156825",
+      "category": "스킨케어",
+      "keyword": "주름크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/552.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "글리세린",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "피부탄력",
+          "안티에이징",
+          "화이트닝",
+          "주름케어",
+          "유수분밸런스조절"
+        ],
+        "product_type": "로션형",
+        "volume": ""
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 553,
+      "product_name": "살림백서 제로 PDRN 105 바쿠치올 블레미쉬 크림 30ml 피부흔적 케어 연어 주름개선",
+      "brand": "살림백서",
+      "price": 7500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9010937/90109378446.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12564867593",
+      "category": "스킨케어",
+      "keyword": "주름크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/553.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "바쿠치올",
+          "세라마이드"
+        ],
+        "skin_type": "모든피부용, 민감성",
+        "features": [
+          "주름케어",
+          "피부진정",
+          "화이트닝",
+          "피부탄력",
+          "저자극"
+        ],
+        "product_type": "크림",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 565,
+      "product_name": "[4월 네이버PICK] 메디필 멜라논 엑스 크림 30ml, 1개",
+      "brand": "메디필",
+      "price": 8600,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8846830/88468308993.4.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/10923802958",
+      "category": "스킨케어",
+      "keyword": "주름크림",
+      "collected": true,
+      "ingredients": null,
+      "ingredient_image_path": "data/product_ingredient_image/565.jpg",
+      "notes": "",
+      "parsed_info": {
+        "key_ingredients": [
+          "시어버터",
+          "카프릴릭아인아미드",
+          "글리세린",
+          "아데노신"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "피부탄력",
+          "화이트닝",
+          "모공케어",
+          "보습",
+          "흡수력"
+        ],
+        "product_type": "크림형",
+        "volume": "30ml"
+      },
+      "source": "checklist"
+    },
+    {
+      "id": 1,
+      "product_name": "리포좀 100ML PDRN 펩타이드 앰플 에센스 세럼 히알루론산 수분 재생 리프팅 탄력",
+      "brand": "펠로디",
+      "price": 29900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9013151/90131511383.8.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12587000527",
+      "keyword": "세럼",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/1.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "나이아신아마이드",
+          "글리세린",
+          "세라마이드",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "안티에이징",
+          "주름케어",
+          "모공케어",
+          "피부탄력",
+          "영양공급"
+        ],
+        "product_type": "앰플",
+        "volume": "100ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 2,
+      "product_name": "리포좀 100ML 히알루론산 앰플 에센스 세럼 시카 수분 재생 보습 주름 미백 탄력 리프팅",
+      "brand": "펠로디",
+      "price": 27900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9015965/90159650317.4.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12615139461",
+      "keyword": "세럼",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/2.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "펩타이드",
+          "PHA",
+          "AHA",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "안티에이징",
+          "부드러운 발림",
+          "피부강화",
+          "화이트닝",
+          "주름케어"
+        ],
+        "product_type": "앰플",
+        "volume": "100ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 3,
+      "product_name": "살림백서 제로 나이아신아마이드 21% 세럼 30ml 비타민B3 모공세럼 화이트닝 잡티",
+      "brand": "살림백서",
+      "price": 6200,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9010950/90109506110.4.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12564995257",
+      "keyword": "세럼",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/3.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "글리세린",
+          "글라이콜",
+          "알란토인"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "피부탄력",
+          "피부투명",
+          "모공케어",
+          "브라이트닝",
+          "화이트닝"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 4,
+      "product_name": "토리든 다이브인 세럼 히알루론산 100ml+40ml 저분자 수분 앰플 코스트코",
+      "brand": "토리든",
+      "price": 31400,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8869479/88694798570.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11150288248",
+      "keyword": "세럼",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/4.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "저자극",
+          "약산성",
+          "피부탄력",
+          "촉촉함",
+          "수분공급"
+        ],
+        "product_type": "세럼",
+        "volume": "140ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 7,
+      "product_name": "살림백서 제로 세럼 30ml 트라넥사마이드 히알루론 13.5% 잡티 피부톤 개선 트라넥삼산",
+      "brand": "살림백서",
+      "price": 6700,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9019075/90190756841.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12646245935",
+      "keyword": "세럼",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/7.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "세라마이드",
+          "글리세린",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "화이트닝",
+          "피부톤",
+          "브라이트닝",
+          "모공케어",
+          "촉촉함"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 10,
+      "product_name": "살림백서 제로 PDRN 105 바쿠치올 세럼 30ml 블레미쉬 잡티 흔적 케어 주름개선",
+      "brand": "살림백서",
+      "price": 8500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9012571/90125713506.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12581202650",
+      "keyword": "세럼",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/10.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "세라마이드",
+          "아데노신",
+          "바쿠치올",
+          "글리세린",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "화이트닝",
+          "피부진정",
+          "주름케어",
+          "피부탄력",
+          "안티에이징"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 11,
+      "product_name": "pdrn앰플 피디알엔 고농축 MTS앰플 pdrn세럼 연어세럼 egf재생 콜라겐에센스",
+      "brand": "퓨어멜로우",
+      "price": 21700,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8358469/83584698265.3.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/6040198777",
+      "keyword": "세럼",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/11.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론",
+          "펩타이드",
+          "아데노신"
+        ],
+        "skin_type": "모든피부, 지복합, 복합",
+        "features": [
+          "저자극",
+          "피부강화",
+          "화이트닝",
+          "주름케어",
+          "피부탄력"
+        ],
+        "product_type": "앰플",
+        "volume": "50ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 18,
+      "product_name": "네클라 수분앰플 시카 모공 판테놀 마데가 센텔라 병풀 진정 붉은기 개선 세럼",
+      "brand": "네클라",
+      "price": 12900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8799757/87997579843.18.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/10453074666",
+      "keyword": "세럼",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/18.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "티트리",
+          "마데카소사이드",
+          "판테놀",
+          "어성초"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "저자극",
+          "피부톤업",
+          "피부탄력",
+          "윤기부여",
+          "피부진정"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 20,
+      "product_name": "나이아신아마이드 20% 징크 비타민B3 판테놀 백탁 밀림없는 모공앰플 세럼",
+      "brand": "더마네이처수+",
+      "price": 6600,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9033818/90338184678.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12793673729",
+      "keyword": "세럼",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/20.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산",
+          "나이아신아마이드",
+          "판테놀",
+          "알란토인"
+        ],
+        "skin_type": "지복합, 지성",
+        "features": [
+          "모공케어",
+          "유수분밸런스조절",
+          "피부진정",
+          "피지조절",
+          "저자극"
+        ],
+        "product_type": "세럼",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 23,
+      "product_name": "리포좀 대용량 300ML 수분 크림 재생 글루타치온 보습 레티놀 탄력 영양 미백 화이트닝",
+      "brand": "펠로디",
+      "price": 34900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9014686/90146863656.12.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12602352800",
+      "keyword": "크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/23.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "나이아신아마이드",
+          "글루타치온",
+          "레티놀",
+          "세라마이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "유수분밸런스조절",
+          "피부탄력",
+          "윤기부여",
+          "영양공급",
+          "고보습"
+        ],
+        "product_type": "로션형",
+        "volume": "300ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 29,
+      "product_name": "동국제약 마데카크림 시즌6 50ml 센텔리안24 병풀",
+      "brand": "동국제약",
+      "price": 6390,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8790192/87901920436.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/10357415859",
+      "keyword": "크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/29.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "글리세린",
+          "나이아신아마이드",
+          "카프릴릭",
+          "세라마이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "안티에이징",
+          "주름케어",
+          "피부진정",
+          "고보습",
+          "흡수력"
+        ],
+        "product_type": "크림",
+        "volume": "50ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 37,
+      "product_name": "이지트라 EGF 재생크림 피부과 레이저 점뺀 재생 관리 후 착색 트라넥삼산 크림 50ml",
+      "brand": "",
+      "price": 36300,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9014130/90141300621.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12596789765",
+      "keyword": "크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/37.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "판테놀",
+          "세라마이드",
+          "아데노신",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "피부탄력",
+          "화이닝",
+          "피부진정",
+          "피부보호",
+          "저자극"
+        ],
+        "product_type": "크림형",
+        "volume": "50ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 39,
+      "product_name": "[더마테스트 고함량] 재생 EGF 크림 수분 진정 판테놀 시카 보습 매트릭실 테카 50g, 1개",
+      "brand": "벨로즈",
+      "price": 45900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8851341/88513415801.3.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/10968909758",
+      "keyword": "크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/39.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "판테놀",
+          "아데노신"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "주름케어",
+          "피부진정",
+          "영양공급",
+          "피부보호",
+          "안티에이징"
+        ],
+        "product_type": "크림",
+        "volume": "50g"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 42,
+      "product_name": "제주닮 히알루론산 제주 토너 약산성 수분스킨 진정 피부결개선 암반수 500ml, 1개",
+      "brand": "제주닮",
+      "price": 9900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9071570/90715701321.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13171190225",
+      "keyword": "토너",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/42.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "알란토인",
+          "판테놀",
+          "글리세린"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "피부진정",
+          "피부결정돈",
+          "유수밸런스조절",
+          "브라이트닝",
+          "저자극"
+        ],
+        "product_type": "캡슐/정",
+        "volume": "500ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 43,
+      "product_name": "더마올로지 8중 히알루론산 수분 토너 1L 대용량 스킨 수분 닦토 닥토 모공 여자 남자",
+      "brand": "",
+      "price": 11900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9078829/90788299337.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13243789005",
+      "keyword": "토너",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/43.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "아데노신",
+          "히알루론산",
+          "마데카소사이드",
+          "세라마이드"
+        ],
+        "skin_type": "모든피부용, 건성, 민감성",
+        "features": [
+          "피부결정돈",
+          "브라이트닝",
+          "안티에이징",
+          "피부진정",
+          "영양공급"
+        ],
+        "product_type": "액상형",
+        "volume": "1000ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 44,
+      "product_name": "더마엔비 히알루론산 대용량 속건조 에센스 토너 500ml, 1개",
+      "brand": "더마엔비",
+      "price": 17900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9060322/90603221129.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13058710037",
+      "keyword": "토너",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/44.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "건성, 모든피부용, 민감성",
+        "features": [
+          "피부진정",
+          "피부결정돈",
+          "유수분밸런스조절",
+          "촉촉함(수분공급)",
+          "저자극"
+        ],
+        "product_type": "액상형",
+        "volume": "500ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 50,
+      "product_name": "99.9%고함량 PDRN앰플 콜라겐 &amp; 기미 광채 듀오 SET 5ml + 30ml, 1개",
+      "brand": "아르네",
+      "price": 39500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8938386/89383869243.8.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11839358649",
+      "keyword": "앰플",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/50.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산",
+          "나이아신아마이드",
+          "아데노신",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "안티에이징",
+          "주름케어",
+          "피부강화",
+          "피부탄력",
+          "영양공급"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 51,
+      "product_name": "글로와이즈 PDRN 트라넥삼산 앰플 히알루론산 나이아신아마이드 병풀 미백 모공 보습 진정",
+      "brand": "",
+      "price": 37700,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9025872/90258725833.13.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12714214909",
+      "keyword": "앰플",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/51.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "글라이콜",
+          "알란토인"
+        ],
+        "skin_type": "모든피부, 민감성, 복합",
+        "features": [
+          "저자극",
+          "피부진정",
+          "피부탄력",
+          "수분공급",
+          "트러블케어"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 52,
+      "product_name": "웰라쥬 앰플 히알루로닉 블루 100ml+60ml 코스트코 대용량 앰플",
+      "brand": "웰라쥬",
+      "price": 25630,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8902546/89025468933.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11480958568",
+      "keyword": "앰플",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/52.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "저자극",
+          "부드러운 발림",
+          "촉촉함(수분공급)",
+          "흡수력"
+        ],
+        "product_type": "앰플",
+        "volume": "160ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 53,
+      "product_name": "PDRN 연어 앰플 탄력 보습 수분 핵폭탄 시너지 세트 300ml+300ml",
+      "brand": "뤼산드",
+      "price": 55500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8396346/83963464630.16.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/6418964297",
+      "keyword": "앰플",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/53.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용, 건성, 민감성",
+        "features": [
+          "저자극",
+          "피부탄력",
+          "윤기부여",
+          "화이트닝",
+          "주름케어"
+        ],
+        "product_type": "앰플",
+        "volume": "300ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 60,
+      "product_name": "에버셀 셀 유스 줄기세포 배양액 히알루론산 엑소좀 앰플 30ml",
+      "brand": "에버셀",
+      "price": 42000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8879610/88796106312.3.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11251595981",
+      "keyword": "앰플",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/60.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "skin_type": "모든피부, 건성, 복합",
+        "features": [
+          "저자극",
+          "영양공급",
+          "피부탄력",
+          "안티에이징",
+          "피부강화"
+        ],
+        "product_type": "앰플",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 64,
+      "product_name": "[14시 이전 주문시 오늘 출발] 멜로스킨 글루타치온 샷 앰플 4주 미백 광채 기미 브라이트닝 피부톤 잡티 15ml+15ml, 1개",
+      "brand": "",
+      "price": 28000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9041861/90418618296.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12874107304",
+      "keyword": "앰플",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/64.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "글루타치온",
+          "아데노신",
+          "히알루론",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부, 민감성, 지복합성",
+        "features": [
+          "피부톤",
+          "화이닝",
+          "피부탄력",
+          "브라이트닝",
+          "윤기부여"
+        ],
+        "product_type": "앰플",
+        "volume": "15ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 68,
+      "product_name": "나이아신아마이드 10% 100ml (기능성첨가물) 미백원료",
+      "brand": "",
+      "price": 3600,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8667498/86674980911.6.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9130480588",
+      "keyword": "에센스",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/68.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "화이트닝",
+          "모공케어",
+          "피지조절",
+          "촉촉함(수분공급)",
+          "흡수력"
+        ],
+        "product_type": "액상",
+        "volume": "100ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 72,
+      "product_name": "살림백서 제로 시카82% PDRN 블레미쉬 스팟젤 30ml 트러블 진정 판테놀",
+      "brand": "살림백서",
+      "price": 3900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9006718/90067188739.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12522677886",
+      "keyword": "에센스",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/72.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "티트리",
+          "히알루론산",
+          "글리세린",
+          "알란토인"
+        ],
+        "skin_type": "모든피부용, 민감성",
+        "features": [
+          "부드러운 발림",
+          "저자극",
+          "쿨링감",
+          "피부진정",
+          "트러블케어"
+        ],
+        "product_type": "스팟젤",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 74,
+      "product_name": "살림백서 제로 시카 70% 진정 에센스 150ml 더블 히알루론산 병풀 워터 피부 보습",
+      "brand": "살림백서",
+      "price": 9700,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9009990/90099904985.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12555394132",
+      "keyword": "에센스",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/74.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "알로에",
+          "나이아신아마이드",
+          "글리세린",
+          "세라마이드",
+          "어성초"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "저자극",
+          "모공케어",
+          "피부진정",
+          "유수분밸런스조절",
+          "윤기부여"
+        ],
+        "product_type": "에센스",
+        "volume": "150ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 78,
+      "product_name": "더마올로지 8중 히알루론산 대용량 수분크림 1L 주름개선 미백 고보습 진정 영양 남자 여자",
+      "brand": "",
+      "price": 18900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9064291/90642912765.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13098401673",
+      "keyword": "수분크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/78.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "세라마이드",
+          "아데노신",
+          "카프릴릭",
+          "히알루론산",
+          "마데카소사이드"
+        ],
+        "skin_type": "모든피부용, 건성, 민감성",
+        "features": [
+          "유수분밸런스조절",
+          "윤기부여",
+          "화이트닝",
+          "영양공급",
+          "안티에이징"
+        ],
+        "product_type": "크림형",
+        "volume": "1000ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 79,
+      "product_name": "화잘먹 속건조 수분 크림 멜라논 egf pdrn 판테놀 시카 기미미백 홍조 율무 재생관리",
+      "brand": "클래시엘리먼츠",
+      "price": 26600,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8301367/83013673473.55.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/5469178986",
+      "keyword": "수분크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/79.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산",
+          "판테놀",
+          "펩타이드",
+          "바쿠치올"
+        ],
+        "skin_type": "모든피부, 건성, 지복합",
+        "features": [
+          "트러블케어",
+          "모공케어",
+          "피부진정",
+          "주름케어",
+          "화이트닝"
+        ],
+        "product_type": "크림",
+        "volume": "100ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 80,
+      "product_name": "시카 수분 재생 크림 피부과 레이저 점빼고 점뺀후 피부 기미 미백 egf 연고 형튜브",
+      "brand": "바르시오",
+      "price": 9900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_1192777/11927773976.18.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/2079955603",
+      "keyword": "수분크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/80.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "판테놀",
+          "나이아신아마이드",
+          "마데카소사이드",
+          "아데노신",
+          "알란토인"
+        ],
+        "skin_type": "모든피부용, 건성, 지복합성",
+        "features": [
+          "화이트닝",
+          "피부탄력",
+          "피부진정",
+          "트러블케어",
+          "유수분밸런스조절"
+        ],
+        "product_type": "크림",
+        "volume": "20g"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 84,
+      "product_name": "수분 재생 크림 속건조 고보습 미백 브라이트 아쿠아셀 피부과 레이저 점뺀후 장벽 강화",
+      "brand": "",
+      "price": 28800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9063942/90639428224.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13094917132",
+      "keyword": "수분크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/84.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "글리세린"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "트러블케어",
+          "화이트닝",
+          "피부진정",
+          "영양공급",
+          "고보습"
+        ],
+        "product_type": "크림",
+        "volume": "70ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 85,
+      "product_name": "대용량 히알루론산 수분 크림 병풀 시카 재생 탄력 영양 보습 달팽이 크림 주름개선",
+      "brand": "",
+      "price": 19800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8176007/81760079907.15.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/4215558437",
+      "keyword": "수분크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/85.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "알로에",
+          "아데노신",
+          "알란토인"
+        ],
+        "skin_type": "모든피부용, 지성, 민감성",
+        "features": [
+          "피부탄력",
+          "피부진정",
+          "유수분밸런스조절",
+          "고보습",
+          "주름케어"
+        ],
+        "product_type": "크림",
+        "volume": "1kg"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 87,
+      "product_name": "메디필 멜라논 고함량 73%(+기미 케어)멜라노사 멜라케어 미백 연고 잡티 크림",
+      "brand": "메디필",
+      "price": 14000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8944066/89440667434.7.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11896156825",
+      "keyword": "수분크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/87.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "글리세린",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "피부탄력",
+          "안티에이징",
+          "화이트닝",
+          "주름케어",
+          "저자극"
+        ],
+        "product_type": "로션형",
+        "volume": ""
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 91,
+      "product_name": "살림백서 제로 시카 55% 크림 70ml 더블 히알루론산 수분 피부 장벽 개선 병풀추출물",
+      "brand": "살림백서",
+      "price": 7800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9058160/90581601179.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13037090087",
+      "keyword": "수분크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/91.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "스쿠알란",
+          "세라마이드",
+          "마데카소사이드",
+          "판테놀"
+        ],
+        "skin_type": "모든피부용, 민감성",
+        "features": [
+          "피부진정",
+          "윤기부여",
+          "피부탄력",
+          "고보습",
+          "유수분밸런스조절"
+        ],
+        "product_type": "크림형",
+        "volume": "70ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 92,
+      "product_name": "메디필 수분 크림 물광 미백 보습 탄력 캡슐 여름 판테놀 속건조 악건성 수부지 올리브영",
+      "brand": "메디필",
+      "price": 19300,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8270616/82706163869.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/5161642771",
+      "keyword": "수분크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/92.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "콜라겐",
+          "티트리"
+        ],
+        "skin_type": "모든피부, 지성",
+        "features": [
+          "피부탄력",
+          "화이닝",
+          "모공케어",
+          "주름케어",
+          "촉촉함(수분공급)"
+        ],
+        "product_type": "크림",
+        "volume": "50ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 93,
+      "product_name": "코스워커 수분크림 미백 나이아신아마이드 스쿠알란 알로에 크림 50ml, 1개",
+      "brand": "코스워커",
+      "price": 23900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_1244786/12447861315.3.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/2224387219",
+      "keyword": "수분크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/93.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "알로에",
+          "나이아신아마이드",
+          "히알루론산",
+          "스쿠알란"
+        ],
+        "skin_type": "모든피부, 민감성",
+        "features": [
+          "유수분밸런스조절",
+          "모공케어",
+          "고보습",
+          "피부진정",
+          "안티에이징"
+        ],
+        "product_type": "수분크림",
+        "volume": "50ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 94,
+      "product_name": "아르시코 EGF 시카 재생크림 120ml(g) 피부과 레이저 점뺀후 병풀 수분 보습 진정",
+      "brand": "아르시코",
+      "price": 26000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8131778/81317789219.36.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/3773271197",
+      "keyword": "수분크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/94.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "마데카소사이드",
+          "판테놀",
+          "세라마이드",
+          "스쿠알란"
+        ],
+        "skin_type": "모든피부용, 민감성, 복합",
+        "features": [
+          "피부진정",
+          "트러블케어",
+          "수분공급",
+          "저자극",
+          "피부보호"
+        ],
+        "product_type": "크림",
+        "volume": "120g"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 97,
+      "product_name": "[스킨톡] 수분크림 보습 탄력 영양 마녀 크림 ST01 100ml, 1개",
+      "brand": "스킨톡",
+      "price": 16800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8356727/83567273018.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/6022773530",
+      "keyword": "수분크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/97.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드"
+        ],
+        "skin_type": "모든피부용, 건성, 복합",
+        "features": [
+          "유수분밸런스조절",
+          "영양공급",
+          "피부진정",
+          "고보습",
+          "피부탄력"
+        ],
+        "product_type": "크림형",
+        "volume": "100ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 99,
+      "product_name": "시카크림 디판테놀 병풀크림 트러블 점뺀후 피부장벽 회복 재생 진정 관리 보습",
+      "brand": "블랑센",
+      "price": 16800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8706936/87069366821.6.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9524864551",
+      "keyword": "재생크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/99.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "판테놀",
+          "마데카소사이드",
+          "나이아신아마이드",
+          "히알루론산",
+          "알란토인"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "피부진정",
+          "영양공급",
+          "고보습",
+          "트러블케어",
+          "피부보호"
+        ],
+        "product_type": "크림",
+        "volume": "100ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 100,
+      "product_name": "EGF 재생크림 달팽이크림 이지에프 피부장벽 회복 탄력 영양 50ml, 1개",
+      "brand": "",
+      "price": 21000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8747227/87472272635.3.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9927770362",
+      "keyword": "재생크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/100.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "아데노신",
+          "펩타이드",
+          "글리세린"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "안티에이징",
+          "주름케어",
+          "영양공급",
+          "피부탄력",
+          "모공케어"
+        ],
+        "product_type": "크림형",
+        "volume": "50ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 103,
+      "product_name": "시카 재생크림 병풀 세라마이드 판테놀 트러블 진정 피부 장벽 회복 크림",
+      "brand": "",
+      "price": 17800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8730103/87301036478.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9756534205",
+      "keyword": "재생크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/103.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "판테놀",
+          "나이아신아마이드",
+          "마데카소사이드",
+          "세라마이드",
+          "아데노신"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "트러블케어",
+          "피부진정",
+          "주름케어",
+          "저자극",
+          "촉촉함"
+        ],
+        "product_type": "크림",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 105,
+      "product_name": "시카밸리 EGF 재생 크림 판테놀 이지에프 병풀 크림",
+      "brand": "",
+      "price": 29000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8721995/87219952752.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/9675450482",
+      "keyword": "재생크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/105.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "콜라겐",
+          "펩타이드",
+          "판테놀",
+          "티트리"
+        ],
+        "skin_type": "민감성, 복합, 지성",
+        "features": [
+          "피부진정",
+          "주름케어",
+          "피부보호",
+          "트러블케어",
+          "유수분밸런스조절"
+        ],
+        "product_type": "크림",
+        "volume": "50ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 106,
+      "product_name": "오듀셀 리파인 크림 피부과 재생 관리후 보습 미백 색소침착 EGF 시카 세라마이드 판테놀",
+      "brand": "오듀셀",
+      "price": 27000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8219221/82192216492.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/4647696017",
+      "keyword": "재생크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/106.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "판테놀",
+          "마데카소사이드",
+          "세라마이드",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부용, 민감성, 복합성",
+        "features": [
+          "트러블케어",
+          "유수분밸런스조절",
+          "화이트닝",
+          "피부진정",
+          "영양공급"
+        ],
+        "product_type": "크림",
+        "volume": "50ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 108,
+      "product_name": "연어 PDRN크림 재생 피디알엔 크림 저자극 환절기 에스테틱/율리 리패키징",
+      "brand": "에스떼리밋",
+      "price": 45000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8856520/88565202100.23.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11020695893",
+      "keyword": "재생크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/108.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "판테놀",
+          "아데노신",
+          "글리세린",
+          "알란토인"
+        ],
+        "skin_type": "모든피부, 민감성",
+        "features": [
+          "피부탄력",
+          "주름케어",
+          "화이트닝",
+          "유수분밸런스조절",
+          "피부보호"
+        ],
+        "product_type": "",
+        "volume": "70ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 110,
+      "product_name": "PDRN 재생크림 EGF 시카 보습 점뺀후 피부과 레이저 살렉스",
+      "brand": "",
+      "price": 28900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9059988/90599881954.3.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/13055370862",
+      "keyword": "재생크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/110.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론",
+          "나이아신아마이드",
+          "세라마이드",
+          "마데카소사이드",
+          "펩타이드"
+        ],
+        "skin_type": "건성, 복합, 민감성",
+        "features": [
+          "피부탄력",
+          "고보습",
+          "피부진정",
+          "안티에이징",
+          "화이트닝"
+        ],
+        "product_type": "크림형",
+        "volume": "50ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 111,
+      "product_name": "미라클뮤즈 히알 세라크림EGF약국 멜라논멜라토닌멜라토닝 색소침착재생 5gf 스티바a 연고X",
+      "brand": "미라클뮤즈",
+      "price": 43500,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8644841/86448412196.4.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/8903911873",
+      "keyword": "재생크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/111.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "어성초",
+          "콜라겐",
+          "티트리",
+          "알로에"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "트러블케어",
+          "피부진정",
+          "피부탄력",
+          "주름케어",
+          "모공케어"
+        ],
+        "product_type": "크림",
+        "volume": "70ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 112,
+      "product_name": "바르바라 안면 얼굴 홍조 붉은기 피부과 재생 수분 보습 판테놀 세라마이드 크림",
+      "brand": "",
+      "price": 28000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8611533/86115338710.9.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/8570838387",
+      "keyword": "재생크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/112.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "세라마이드",
+          "판테놀"
+        ],
+        "skin_type": "모든피부, 건성, 민감성",
+        "features": [
+          "고보습",
+          "브라이트닝",
+          "피부보호",
+          "피부진정",
+          "영양공급"
+        ],
+        "product_type": "크림",
+        "volume": "50ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 115,
+      "product_name": "네오메틱 EGF 리젠셀 재생크림 피부과 레이저 점뺀후 PDRN 세라마이드 크림 100ml",
+      "brand": "",
+      "price": 38000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8962555/89625556593.4.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12081045894",
+      "keyword": "재생크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/115.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "판테놀",
+          "나이아신아마이드",
+          "세라마이드",
+          "마데카소사이드"
+        ],
+        "skin_type": "모든피부, 민감성",
+        "features": [
+          "촉촉함(수분공급)",
+          "저자극",
+          "부드러운 발림",
+          "피부진정",
+          "피부보호"
+        ],
+        "product_type": "크림형",
+        "volume": ""
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 118,
+      "product_name": "리쥬랩 피토베리어 화이트닝 미백 크림 PDRN EGF 콜라겐 탄력 장벽 수분 보습 +증정품",
+      "brand": "리쥬랩",
+      "price": 39000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9054049/90540491067.14.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12995979975",
+      "keyword": "미백크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/118.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "세라마이드",
+          "콜라겐",
+          "카프릴릭"
+        ],
+        "skin_type": "모든피부, 민감성, 복합성",
+        "features": [
+          "화이트닝",
+          "트러블케어",
+          "영양공급",
+          "안티에이징",
+          "피부탄력"
+        ],
+        "product_type": "크림",
+        "volume": "70ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 120,
+      "product_name": "멜라논크림 함익병기미연고 멜라논크림 멜라노사 미백연고 함익병기미",
+      "brand": "동아제약",
+      "price": 15960,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9051786/90517866162.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12973355152",
+      "keyword": "미백크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/120.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "판테놀",
+          "레티놀",
+          "카프릴릭",
+          "시어버터"
+        ],
+        "skin_type": "건성, 지성, 민감성",
+        "features": [
+          "피부탄력",
+          "화이트닝",
+          "모공케어",
+          "주름케어",
+          "브라이트닝"
+        ],
+        "product_type": "크림",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 124,
+      "product_name": "비하다 레티날 레티놀 크림 주름개선화장품 나이트크림 미백 기미 착색 팔자주름 탄력 비타민A",
+      "brand": "",
+      "price": 37100,
+      "image_url": "https://shopping-phinf.pstatic.net/main_9025159/90251595492.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12707084568",
+      "keyword": "미백크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/124.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "레티날",
+          "아데노신",
+          "나이아신아마이드",
+          "스쿠알란",
+          "시어버터"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "주름케어",
+          "모공케어",
+          "흡수력",
+          "화이트닝",
+          "피부탄력"
+        ],
+        "product_type": "",
+        "volume": "30ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 134,
+      "product_name": "엠퍼시하얀크림 아데노신크림 히알루론산 수분크림 미백크림 2중 기능성 주름개선 보습 50ml",
+      "brand": "",
+      "price": 39000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8830457/88304578005.13.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/10760072083",
+      "keyword": "미백크림",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/134.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "아데노신",
+          "글루타치온",
+          "콜라겐",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부, 복합성, 건성",
+        "features": [
+          "고보습",
+          "화이트닝",
+          "흡수력",
+          "피부보호",
+          "피부탄력"
+        ],
+        "product_type": "크림",
+        "volume": "50ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 146,
+      "product_name": "오프온 살리실산 약산성 클렌징폼 시카 바하 아크네 여드름 딥클렌징 저자극 민감성 폼 클렌저",
+      "brand": "오프온",
+      "price": 19800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8920675/89206756537.4.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11662246070",
+      "keyword": "클렌징폼",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/146.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "AHA",
+          "BHA",
+          "히알루론산",
+          "PHA",
+          "티트리"
+        ],
+        "skin_type": "모든피부, 건성, 지성",
+        "features": [
+          "저자극",
+          "세정력",
+          "촉촉함",
+          "약산성",
+          "트러블케어"
+        ],
+        "product_type": "크림형",
+        "volume": "120g"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 149,
+      "product_name": "여드름클렌징폼 약알칼리성 폼클렌징 사춘기 청소년 수부지 지성 바하클렌저 135ml, 1개",
+      "brand": "엔카",
+      "price": 12000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8315371/83153717258.9.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/5609220757",
+      "keyword": "클렌징폼",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/149.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "티트리",
+          "세라마이드",
+          "AHA",
+          "BHA",
+          "히알루론산"
+        ],
+        "skin_type": "지성, 민감성, 복합",
+        "features": [
+          "트러블케어",
+          "각질케어",
+          "피지케어",
+          "저자극",
+          "세정력"
+        ],
+        "product_type": "클렌징 페이스 워시",
+        "volume": "135ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 198,
+      "product_name": "1일1팩 뽑아쓰는 어성초 마스크팩 임산부 남자 얼굴팩 수분진정 30매",
+      "brand": "히든올가",
+      "price": 9900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8593345/85933457051.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/8388956728",
+      "keyword": "마스크팩",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/198.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "판테놀",
+          "알란토인",
+          "콜라겐",
+          "어성초"
+        ],
+        "skin_type": "모든피부용, 민감성, 복합",
+        "features": [
+          "밀착력",
+          "저자극",
+          "피부결정돈",
+          "영양공급",
+          "피부진정"
+        ],
+        "product_type": "마스크팩",
+        "volume": "400ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 199,
+      "product_name": "메디힐 마스크팩 베스트 10매 메디힐8 프리메이1 니들1",
+      "brand": "메디힐",
+      "price": 7900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8284339/82843390023.33.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/5298897674",
+      "keyword": "마스크팩",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/199.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "티트리",
+          "어성초",
+          "나이아신아마이드",
+          "마데카소사이드"
+        ],
+        "skin_type": "모든피부, 민감성, 복합성",
+        "features": [
+          "밀착력",
+          "각질케어",
+          "저자극",
+          "화이트닝",
+          "트러블케어"
+        ],
+        "product_type": "시트형 마스크팩",
+        "volume": "24ml"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 200,
+      "product_name": "JHP 마스크팩 비타 미백 콜라겐 탄력 뽑아쓰는 수분 진정 보습 얼굴팩 30+5매",
+      "brand": "",
+      "price": 18600,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8239508/82395086412.17.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/4850563176",
+      "keyword": "마스크팩",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/200.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "티트리",
+          "히알루론산",
+          "나이아신아마이드",
+          "세라마이드"
+        ],
+        "skin_type": "모든피부용, 민감성, 건성",
+        "features": [
+          "밀착력",
+          "피부탄력",
+          "저자극",
+          "피부결정돈",
+          "영양공급"
+        ],
+        "product_type": "시트형",
+        "volume": "460ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 202,
+      "product_name": "히든올가 60매 뽑아쓰는 1일1팩 수분 얼굴 피부진정팩 미백 남자 마스크팩 효과 행사 100",
+      "brand": "히든올가",
+      "price": 29900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8224534/82245345120.10.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/4700824262",
+      "keyword": "마스크팩",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/202.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "티트리",
+          "히알루론산",
+          "나이아신아마이드",
+          "아데노신",
+          "콜라겐"
+        ],
+        "skin_type": "모든피부용, 복합, 민감성",
+        "features": [
+          "밀착력",
+          "피부탄력",
+          "저자극",
+          "영양공급",
+          "화이트닝"
+        ],
+        "product_type": "",
+        "volume": ""
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 203,
+      "product_name": "메디힐 남자 마스크팩 블랙 숯 화이트닝 팩 WHP HDP 총 10매",
+      "brand": "메디힐",
+      "price": 12700,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8384827/83848270291.2.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/6303767802",
+      "keyword": "마스크팩",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/203.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "티트리",
+          "히알루론산",
+          "나이아신아마이드",
+          "마데카소사이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "영양공급",
+          "화이트닝",
+          "피부탄력",
+          "촉촉함(수분공급)"
+        ],
+        "product_type": "시트형",
+        "volume": "24ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 204,
+      "product_name": "기미패치 검버섯 주근깨 잡티 흑자 제거 마이크로 니들 패치",
+      "brand": "올리브영",
+      "price": 10000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8642470/86424708237.10.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/8880207914",
+      "keyword": "마스크팩",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/204.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "글리세린"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "밀착력",
+          "영양공급",
+          "피부탄력",
+          "화이트닝",
+          "피부결정돈"
+        ],
+        "product_type": "패치형",
+        "volume": "42mg"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 209,
+      "product_name": "메디힐 에센셜 마스크팩 6종 60매 (티트리 콜라겐 히알루론산 PDRN 비타민 세라마이드)",
+      "brand": "메디힐",
+      "price": 58900,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8981515/89815150894.5.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12270640178",
+      "keyword": "마스크팩",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/209.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "티트리",
+          "히알루론산",
+          "세라마이드",
+          "나이아신아마이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "밀착력",
+          "저자극",
+          "피부결정돈",
+          "피부탄력",
+          "영양공급"
+        ],
+        "product_type": "마스크팩",
+        "volume": "24ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 214,
+      "product_name": "[미백 기능성] 그레이스데이 알부틴 마스크팩 속부터 맑고 깨끗한 피부 50매, 1개",
+      "brand": "그레이스데이",
+      "price": 12540,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8982160/89821608714.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/12277097998",
+      "keyword": "마스크팩",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/214.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "알란토인",
+          "펩타이드"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "화이트닝",
+          "밀착력",
+          "영양공급",
+          "저자극",
+          "피부탄력"
+        ],
+        "product_type": "",
+        "volume": ""
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 216,
+      "product_name": "[아로셀] 슈퍼 콜라겐 마스크 2.0 ECM ACTIVE 20매",
+      "brand": "아로셀",
+      "price": 101000,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8776286/87762863905.44.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/10218360378",
+      "keyword": "마스크팩",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/216.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "콜라겐",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "피부탄력",
+          "밀착력",
+          "영양공급",
+          "저자극",
+          "화이트닝"
+        ],
+        "product_type": "시트형",
+        "volume": "42ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 217,
+      "product_name": "바노바기 마스크팩 비타제닉 젤리마스크 미백 주름 팩",
+      "brand": "바노바기",
+      "price": 10700,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8793403/87934031491.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/10389526632",
+      "keyword": "마스크팩",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/217.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "히알루론산",
+          "어성초",
+          "티트리",
+          "콜라겐"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "영양공급",
+          "화이트닝",
+          "피부탄력",
+          "저자극",
+          "촉촉함(수분공급)"
+        ],
+        "product_type": "마스크팩",
+        "volume": "24ml(g)"
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 230,
+      "product_name": "한가닉 히알루론산 앰플 알로에 마스크팩 25매, 1개",
+      "brand": "한가닉",
+      "price": 14250,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8889053/88890537286.1.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/11346026955",
+      "keyword": "시트마스크",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/230.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "알로에",
+          "히알루론산"
+        ],
+        "skin_type": "모든피부",
+        "features": [
+          "밀착력",
+          "피부탄력",
+          "저자극",
+          "화이트닝",
+          "영양공급"
+        ],
+        "product_type": "",
+        "volume": ""
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 232,
+      "product_name": "아비브 약산성 pH 시트 마스크 어성초 핏 30ml 1매, 1개",
+      "brand": "아비브",
+      "price": 2800,
+      "image_url": "https://shopping-phinf.pstatic.net/main_8161470/81614700324.12.jpg",
+      "product_link": "https://smartstore.naver.com/main/products/4070179724",
+      "keyword": "시트마스크",
+      "category": "스킨케어",
+      "collected": true,
+      "ingredient_image_path": "data/new-cature/232.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "어성초"
+        ],
+        "skin_type": "모든피부용",
+        "features": [
+          "촉촉함(수분공급)",
+          "트러블케어",
+          "피부진정"
+        ],
+        "product_type": "시트 마스크",
+        "volume": ""
+      },
+      "source": "collection_targets"
+    },
+    {
+      "id": 289,
+      "product_name": "넘버즈인 5번 글루타치온C 흔적 앰플 30ml",
+      "brand": "",
+      "price": 0,
+      "image_url": "data/1111/넘버즈인 5번 글루타치온C 흔적 앰플 30ml.jpg",
+      "product_link": "",
+      "category": "스킨케어",
+      "keyword": "",
+      "collected": true,
+      "source": "1111_manual",
+      "ingredient_image_path": "data/1111-cature/넘버즈인 5번 글루타치온C 흔적 앰플 30ml.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "판테놀",
+          "트라넥사믹애씨드",
+          "글루타티온",
+          "아스코빅애씨드",
+          "아스코빌글루코사이드",
+          "알란토인",
+          "비사보롤",
+          "세라마이드엔피",
+          "베타-글루칸"
+        ],
+        "skin_type": "모든 피부",
+        "features": [],
+        "product_type": "",
+        "volume": "30ml+30ml"
+      }
+    },
+    {
+      "id": 290,
+      "product_name": "더마팩토리 나이아신아마이드 20% 세럼 30ml",
+      "brand": "",
+      "price": 0,
+      "image_url": "data/1111/더마팩토리 나이아신아마이드 20% 세럼 30ml.jpg",
+      "product_link": "",
+      "category": "스킨케어",
+      "keyword": "",
+      "collected": true,
+      "source": "1111_manual",
+      "ingredient_image_path": "data/1111-cature/더마팩토리 나이아신아마이드 20% 세럼 30ml.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "다마스크장미꽃수",
+          "나이아신아마이드",
+          "글리세린",
+          "부틸렌글라이콜",
+          "1,2-헥산다이올",
+          "아크릴레이트/C10-30알킬아크릴레이트크로스폴리머",
+          "에틸헥실글리세린",
+          "트로메타민",
+          "잔탄검",
+          "다이소듐이디티에이"
+        ],
+        "skin_type": "모든 피부",
+        "features": [],
+        "product_type": "",
+        "volume": "30ml"
+      }
+    },
+    {
+      "id": 291,
+      "product_name": "디오디너리 글리코릭 애시드 7% 엑스폴리에이팅 토너 240ml",
+      "brand": "",
+      "price": 0,
+      "image_url": "data/1111/디오디너리 글리코릭 애시드 7% 엑스폴리에이팅 토너 240ml.jpg",
+      "product_link": "",
+      "category": "스킨케어",
+      "keyword": "AHA 각질제거제",
+      "collected": true,
+      "source": "1111_manual",
+      "ingredient_image_path": "data/1111-cature/디오디너리 글리코릭 애시드 7% 엑스폴리에이팅 토너 240ml.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "정제수",
+          "글라이콜릭애씨드",
+          "다마스크장미꽃수",
+          "알로에베라잎추출물",
+          "프로판다이올",
+          "글리세린",
+          "트라이에탄올아민",
+          "아미노프로판올",
+          "인삼추출물",
+          "다마스크장미추출물"
+        ],
+        "skin_type": "모든 피부 타입",
+        "features": [
+          "톤과 색소 흔적 케어",
+          "고강도 AHA 각질제거"
+        ],
+        "product_type": "AHA 각질제거제",
+        "volume": "240ml"
+      }
+    },
+    {
+      "id": 292,
+      "product_name": "라포슈포제 시카플라스트 로션 B5 판테놀 시카에센스 토너 200ml",
+      "brand": "",
+      "price": 0,
+      "image_url": "data/1111/라포슈포제 시카플라스트 로션 B5 판테놀 시카에센스 토너 200ml.jpg",
+      "product_link": "",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "source": "1111_manual",
+      "ingredient_image_path": "data/1111-cature/라포슈포제 시카플라스트 로션 B5 판테놀 시카에센스 토너 200ml.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "정제수",
+          "글리세린",
+          "프로판다이올",
+          "판테놀",
+          "펜틸렌글라이콜",
+          "소듐시트레이트",
+          "만노오스",
+          "마데카소사이드",
+          "망가니즈글루코네이트",
+          "소듐클로라이드"
+        ],
+        "skin_type": "민감성 및 모든 피부",
+        "features": [
+          "민감성 피부 사용 적합"
+        ],
+        "product_type": "토너",
+        "volume": "200ml"
+      }
+    },
+    {
+      "id": 293,
+      "product_name": "로벡틴 히알루론산 에센스 180ml",
+      "brand": "",
+      "price": 0,
+      "image_url": "data/1111/로벡틴 히알루론산 에센스 180ml.jpg",
+      "product_link": "",
+      "category": "스킨케어",
+      "keyword": "에센스",
+      "collected": true,
+      "source": "1111_manual",
+      "ingredient_image_path": "data/1111-cature/로벡틴 히알루론산 에센스 180ml.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "정제수",
+          "글리세린",
+          "메틸글루코스-20",
+          "펜틸렌글라이콜",
+          "부틸렌글라이콜",
+          "나이아신아마이드",
+          "솔비톨",
+          "아데노신",
+          "카페인",
+          "소듐하이알루로네이트"
+        ],
+        "skin_type": "모든 피부 타입",
+        "features": [
+          "각질 정돈"
+        ],
+        "product_type": "에센스",
+        "volume": "180ml"
+      }
+    },
+    {
+      "id": 294,
+      "product_name": "메디힐 마데카소사이드 흔적 리페어 세럼 40ml ",
+      "brand": "",
+      "price": 0,
+      "image_url": "data/1111/메디힐 마데카소사이드 흔적 리페어 세럼 40ml .jpg",
+      "product_link": "",
+      "category": "스킨케어",
+      "keyword": "",
+      "collected": true,
+      "source": "1111_manual",
+      "ingredient_image_path": "data/1111-cature/메디힐 마데카소사이드 흔적 리페어 세럼 40ml .jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "정제수",
+          "글리세린",
+          "부틸렌글라이콜",
+          "프로판다이올",
+          "1,2-헥산다이올",
+          "나이아신아마이드",
+          "글리세릴메타크릴레이트",
+          "판테놀",
+          "베타인",
+          "폴리글리세릴-10라우레테"
+        ],
+        "skin_type": "모든피부",
+        "features": [],
+        "product_type": "",
+        "volume": "40ml + 40ml"
+      }
+    },
+    {
+      "id": 295,
+      "product_name": "바이오더마 하이드라비오 토너 500ml",
+      "brand": "",
+      "price": 0,
+      "image_url": "data/1111/바이오더마 하이드라비오 토너 500ml.jpg",
+      "product_link": "",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "source": "1111_manual",
+      "ingredient_image_path": "data/1111-cature/바이오더마 하이드라비오 토너 500ml.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "정제수",
+          "글리세린",
+          "폴리소르베이트20",
+          "디소듐EDTA",
+          "세라마이드",
+          "나이아신아마이드",
+          "자일리톨",
+          "알란토인",
+          "프로크톨리고사이드",
+          "만니톨"
+        ],
+        "skin_type": "건성 피부 및 모든 피부",
+        "features": [
+          "수분 부족"
+        ],
+        "product_type": "토너",
+        "volume": "500ml"
+      }
+    },
+    {
+      "id": 296,
+      "product_name": "에스트라 에이시카365 수분토너 pH4.5 200ml",
+      "brand": "",
+      "price": 0,
+      "image_url": "data/1111/에스트라 에이시카365 수분토너 pH4.5 200ml.jpg",
+      "product_link": "",
+      "category": "스킨케어",
+      "keyword": "",
+      "collected": true,
+      "source": "1111_manual",
+      "ingredient_image_path": "data/1111-cature/에스트라 에이시카365 수분토너 pH4.5 200ml.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "나이아신아마이드",
+          "글루코노락톤",
+          "소듐하이알루로네이트",
+          "3-O-에틸아스코빅애씨드",
+          "징크피씨에이",
+          "아시아티코사이드",
+          "마데카씨애씨드",
+          "아시아틱애씨드",
+          "마데카소사이드",
+          "부틸렌글라이콜"
+        ],
+        "skin_type": "모든 피부",
+        "features": [],
+        "product_type": "",
+        "volume": "200ML"
+      }
+    },
+    {
+      "id": 297,
+      "product_name": "토리든 다이브인 저분자 히알루론산 토너 500ml",
+      "brand": "",
+      "price": 0,
+      "image_url": "data/1111/토리든 다이브인 저분자 히알루론산 토너 500ml.jpg",
+      "product_link": "",
+      "category": "스킨케어",
+      "keyword": "토너",
+      "collected": true,
+      "source": "1111_manual",
+      "ingredient_image_path": "data/1111-cature/토리든 다이브인 저분자 히알루론산 토너 500ml.jpg",
+      "parsed_info": {
+        "key_ingredients": [
+          "정제수",
+          "부틸렌글라이콜",
+          "1,2-헥산다이올",
+          "글리세린",
+          "베타인",
+          "알란토인",
+          "판테놀",
+          "씨베리추출물",
+          "트레할로스",
+          "소듐하이알루로네이트"
+        ],
+        "skin_type": "모든 피부 타입",
+        "features": [],
+        "product_type": "토너",
+        "volume": "500ml"
+      }
+    }
+  ]
+}

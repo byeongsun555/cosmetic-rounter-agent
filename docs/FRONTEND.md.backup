@@ -1,0 +1,694 @@
+# 프론트엔드 아키텍처
+
+## 기술 스택
+
+- **React**: 18.3.1
+- **TypeScript**: 5.7.2
+- **Build Tool**: Vite 6.0.3
+- **UI Library**: Shadcn/ui v4 (@base-ui/react)
+- **Styling**: TailwindCSS 4.1.0
+- **State Management**: React hooks (useState, useEffect, useCallback)
+- **HTTP Client**: Fetch API (네이티브)
+- **Storage**: localStorage (세션 관리)
+
+## 프로젝트 구조
+
+```
+frontend/
+├── src/
+│   ├── api/
+│   │   ├── client.ts         # API 클라이언트 (fetch, SSE)
+│   │   ├── types.ts          # TypeScript 타입 정의
+│   │   └── errors.ts         # 에러 처리
+│   ├── components/
+│   │   ├── ui/               # Shadcn/ui 컴포넌트
+│   │   │   ├── button.tsx
+│   │   │   ├── input.tsx
+│   │   │   ├── select.tsx
+│   │   │   └── ...
+│   │   ├── chat/
+│   │   │   ├── ChatContainer.tsx       # 메인 채팅 UI
+│   │   │   ├── MessageList.tsx         # 메시지 목록
+│   │   │   ├── MessageInput.tsx        # 입력 폼
+│   │   │   ├── RecommendationCard.tsx  # 추천 카드
+│   │   │   ├── SkinAnalysisDisplay.tsx # 피부 분석 결과
+│   │   │   └── ...
+│   │   └── layout/
+│   │       ├── Sidebar.tsx   # 세션 목록 사이드바
+│   │       └── Header.tsx
+│   ├── hooks/
+│   │   ├── use-chat.ts       # 채팅 로직 (핵심)
+│   │   └── use-sessions.ts   # 세션 관리
+│   ├── stores/
+│   │   └── session-store.ts  # localStorage 래퍼
+│   ├── lib/
+│   │   └── utils.ts          # cn() 헬퍼 (clsx + tailwind-merge)
+│   ├── App.tsx               # 루트 컴포넌트
+│   ├── main.tsx              # Entry point
+│   └── index.css             # TailwindCSS import
+├── public/
+├── index.html
+├── vite.config.ts
+├── tailwind.config.ts
+├── tsconfig.json
+└── package.json
+```
+
+## 핵심 컴포넌트
+
+### 1. ChatContainer
+
+**역할**: 채팅 UI 메인 컨테이너
+
+**상태**:
+```typescript
+const { messages, isLoading, sendMessage, lastAnalysis } = useChat(sessionId)
+```
+
+**레이아웃**:
+```tsx
+<div className="flex flex-col h-screen">
+  <Header />
+  <MessageList messages={messages} isLoading={isLoading} />
+  <MessageInput onSend={sendMessage} disabled={isLoading} />
+</div>
+```
+
+### 2. MessageList
+
+**역할**: 메시지 목록 렌더링 (자동 스크롤)
+
+**메시지 타입별 렌더링**:
+```tsx
+{messages.map(msg => {
+  if (msg.role === "user") {
+    return <UserMessage content={msg.content} image={msg.image_data_url} />
+  } else {
+    return (
+      <>
+        <AssistantMessage content={msg.content} isStreaming={msg.isStreaming} />
+        {msg.recommendations && <RecommendationCards items={msg.recommendations} />}
+        {msg.skin_analysis && <SkinAnalysisDisplay data={msg.skin_analysis} />}
+        {msg.product_analysis && <ProductAnalysisDisplay data={msg.product_analysis} />}
+      </>
+    )
+  }
+})}
+```
+
+**자동 스크롤**:
+```typescript
+useEffect(() => {
+  messagesEndRef.current?.scrollIntoView({ behavior: "smooth" })
+}, [messages])
+```
+
+### 3. MessageInput
+
+**역할**: 텍스트 입력 + 이미지 업로드
+
+**상태**:
+```typescript
+const [text, setText] = useState("")
+const [image, setImage] = useState<File | null>(null)
+const [skinType, setSkinType] = useState("")
+const [sensitivity, setSensitivity] = useState("")
+```
+
+**제출**:
+```typescript
+const handleSubmit = () => {
+  sendMessage(text, { image, skinType, sensitivity })
+  setText("")
+  setImage(null)
+}
+```
+
+### 4. RecommendationCard
+
+**역할**: 제품 추천 카드
+
+**데이터**:
+```typescript
+interface Recommendation {
+  rank: number
+  product: string
+  brand: string
+  score: number
+  category: string
+  reason: string
+  key_ingredients: string[]
+  matched_effects: string[]
+  cautions: string[]
+}
+```
+
+**UI**:
+```tsx
+<Card>
+  <CardHeader>
+    <Badge>{rank}위</Badge>
+    <CardTitle>{product}</CardTitle>
+    <CardDescription>{brand} · {category}</CardDescription>
+  </CardHeader>
+  <CardContent>
+    <p className="text-sm">{reason}</p>
+    <div>
+      <h4>핵심 성분</h4>
+      <ul>{key_ingredients.map(ing => <li>{ing}</li>)}</ul>
+    </div>
+    <div>
+      <h4>매칭된 효능</h4>
+      <ul>{matched_effects.map(eff => <li>{eff}</li>)}</ul>
+    </div>
+    {cautions.length > 0 && (
+      <Alert variant="warning">
+        <AlertTitle>주의사항</AlertTitle>
+        <AlertDescription>{cautions.join(", ")}</AlertDescription>
+      </Alert>
+    )}
+  </CardContent>
+</Card>
+```
+
+### 5. SkinAnalysisDisplay
+
+**역할**: VLM 피부 분석 결과 표시
+
+**데이터**:
+```typescript
+interface SkinAnalysis {
+  conditions_en: string[]
+  severity: string
+  recommended_ingredients_en: string[]
+  condition_details?: ConditionDetail[]  // 조건별 심각도
+}
+
+interface ConditionDetail {
+  condition: string
+  severity: "Mild" | "Moderate" | "Severe"
+}
+```
+
+**UI**:
+```tsx
+<Card>
+  <CardHeader>
+    <CardTitle>피부 분석 결과</CardTitle>
+  </CardHeader>
+  <CardContent>
+    <div>
+      <h4>진단된 상태</h4>
+      {condition_details?.map(cd => (
+        <Badge variant={getSeverityVariant(cd.severity)}>
+          {cd.condition} ({cd.severity})
+        </Badge>
+      ))}
+    </div>
+    <div>
+      <h4>추천 성분</h4>
+      <ul>{recommended_ingredients_en.map(ing => <li>{ing}</li>)}</ul>
+    </div>
+  </CardContent>
+</Card>
+```
+
+### 6. Sidebar
+
+**역할**: 세션 목록 + 새 채팅 버튼
+
+**상태**:
+```typescript
+const { sessions, currentSession, createSession, switchSession, deleteSession } = useSessions()
+```
+
+**UI**:
+```tsx
+<aside className="w-64 border-r">
+  <Button onClick={createSession}>새 채팅</Button>
+  <ul>
+    {sessions.map(session => (
+      <li onClick={() => switchSession(session.session_id)} className={currentSession === session.session_id ? "active" : ""}>
+        <span>{session.title}</span>
+        <span>{formatDate(session.updated_at)}</span>
+        <Button onClick={() => deleteSession(session.session_id)}>삭제</Button>
+      </li>
+    ))}
+  </ul>
+</aside>
+```
+
+## 핵심 Hook: useChat
+
+**파일**: `src/hooks/use-chat.ts`
+
+**역할**: 채팅 로직 캡슐화 (API 호출, 메시지 관리, 스트리밍)
+
+**API**:
+```typescript
+interface UseChatReturn {
+  messages: ChatMessage[]
+  isLoading: boolean
+  lastAnalysis: SkinAnalysis | null
+  lastVlmInput: VlmInput | null
+  consultationActive: boolean
+  sendMessage: (text: string, options?: SendOptions) => Promise<void>
+}
+
+interface SendOptions {
+  image?: File
+  skinType?: string
+  sensitivity?: string
+}
+
+function useChat(sessionId: string): UseChatReturn
+```
+
+**구현 핵심**:
+
+### 1. 세션 초기화
+```typescript
+useEffect(() => {
+  abortRef.current?.abort()  // 이전 요청 취소
+  abortRef.current = null
+
+  const session = getSession(sessionId)
+  if (session) {
+    setMessages(session.messages)
+    setLastAnalysis(session.last_analysis ?? null)
+    setLastVlmInput(session.last_vlm_input ?? null)
+  } else {
+    setMessages([])
+    setLastAnalysis(null)
+    setLastVlmInput(null)
+  }
+}, [sessionId])
+```
+
+### 2. 메시지 전송 (스트리밍)
+```typescript
+const sendMessage = useCallback(async (text: string, options?: SendOptions) => {
+  // 요청 취소 컨트롤러
+  abortRef.current?.abort()
+  const controller = new AbortController()
+  abortRef.current = controller
+
+  // 세션 생성 (없으면)
+  let session = getSession(sessionId)
+  if (!session) {
+    session = createNewSession()
+    session.session_id = sessionId
+    saveSession(session)
+  }
+
+  // 사용자 메시지 추가
+  const userMsg: ChatMessage = {
+    role: "user",
+    content: text,
+    timestamp: new Date().toISOString(),
+  }
+  if (options?.image) {
+    const dataUrl = await fileToDataUrl(options.image)
+    userMsg.image_data_url = dataUrl
+  }
+  setMessages(prev => [...prev, userMsg])
+  addMessageToSession(sessionId, userMsg)
+  setIsLoading(true)
+
+  try {
+    // 이미지 업로드는 스트리밍 미지원
+    if (options?.image || !ENABLE_STREAMING) {
+      const result = options?.image
+        ? await sendImageMessage(...)
+        : await sendChatMessage(...)
+
+      const assistantMsg: ChatMessage = {
+        role: "assistant",
+        content: result.response,
+        timestamp: new Date().toISOString(),
+        recommendations: result.recommendations,
+        skin_analysis: result.skin_analysis,
+        ...
+      }
+      setMessages(prev => [...prev, assistantMsg])
+      addMessageToSession(sessionId, assistantMsg, result.skin_analysis, result.vlm_input)
+    } else {
+      // 스트리밍 모드
+      let streamingContent = ""
+      let assistantMsgIndex = -1
+
+      // 빈 메시지 추가 (플레이스홀더)
+      const placeholderMsg: ChatMessage = {
+        role: "assistant",
+        content: "",
+        timestamp: new Date().toISOString(),
+        isStreaming: true,
+      }
+      setMessages(prev => {
+        assistantMsgIndex = prev.length
+        return [...prev, placeholderMsg]
+      })
+
+      let completeData: SSEEvent & { type: "complete" } | null = null
+
+      // SSE 스트림 처리
+      for await (const event of sendChatMessageStream(...)) {
+        if (event.type === "token") {
+          // 토큰 추가 (실시간)
+          streamingContent += event.content
+          setMessages(prev => {
+            const updated = [...prev]
+            if (assistantMsgIndex >= 0) {
+              updated[assistantMsgIndex] = {
+                ...updated[assistantMsgIndex],
+                content: streamingContent,
+              }
+            }
+            return updated
+          })
+        } else if (event.type === "complete") {
+          completeData = event
+        } else if (event.type === "error") {
+          throw new Error(event.message)
+        }
+      }
+
+      // 최종 메시지 업데이트
+      const finalMsg: ChatMessage = {
+        role: "assistant",
+        content: streamingContent || "응답이 비어있습니다.",
+        timestamp: new Date().toISOString(),
+        recommendations: completeData?.recommendations,
+        skin_analysis: completeData?.skin_analysis,
+        ...
+        isStreaming: false,
+      }
+      setMessages(prev => {
+        const updated = [...prev]
+        if (assistantMsgIndex >= 0) {
+          updated[assistantMsgIndex] = finalMsg
+        }
+        return updated
+      })
+      addMessageToSession(sessionId, finalMsg, completeData?.skin_analysis, completeData?.vlm_input)
+    }
+  } catch (err) {
+    // AbortError는 무시
+    if (err instanceof DOMException && err.name === "AbortError") return
+
+    // 에러 메시지 표시
+    const errorMsg: ChatMessage = {
+      role: "assistant",
+      content: getErrorMessage(err),
+      timestamp: new Date().toISOString(),
+    }
+    setMessages(prev => [...prev, errorMsg])
+  } finally {
+    if (abortRef.current === controller) {
+      setIsLoading(false)
+    }
+  }
+}, [sessionId])
+```
+
+### 3. AbortController 패턴
+- 세션 전환 시 이전 요청 자동 취소
+- 메모리 누수 방지
+- 사용자 경험 개선 (빠른 세션 전환)
+
+## API 클라이언트
+
+**파일**: `src/api/client.ts`
+
+### 타입 정의
+```typescript
+export type SSEEvent =
+  | { type: "node_start"; node: string }
+  | { type: "token"; content: string }
+  | { type: "node_end"; node: string }
+  | { type: "error"; message: string }
+  | {
+      type: "complete"
+      session_id: string
+      agent_used: string
+      recommendations?: Recommendation[]
+      skin_analysis?: SkinAnalysis
+      vlm_input?: VlmInput
+      product_analysis?: ProductAnalysis
+      consultation_active: boolean
+    }
+```
+
+### 비스트리밍 채팅
+```typescript
+export async function sendChatMessage(
+  request: ChatRequest,
+  signal?: AbortSignal
+): Promise<ChatResponse> {
+  const res = await fetch(`${API_BASE}/api/v1/agent/chat`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(request),
+    signal: withTimeout(TIMEOUT_MS.chat, signal),
+  })
+  if (!res.ok) throw classifyError(res.status)
+  return res.json()
+}
+```
+
+### 스트리밍 채팅 (SSE)
+```typescript
+export async function* sendChatMessageStream(
+  request: ChatRequest,
+  signal?: AbortSignal
+): AsyncGenerator<SSEEvent> {
+  const res = await fetch(`${API_BASE}/api/v1/agent/chat/stream`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(request),
+    signal: signal,
+  })
+
+  if (!res.ok) throw classifyError(res.status)
+  if (!res.body) throw new Error("응답 스트림이 없습니다")
+
+  const reader = res.body.getReader()
+  const decoder = new TextDecoder()
+  let buffer = ""
+
+  try {
+    while (true) {
+      const { done, value } = await reader.read()
+      if (done) break
+
+      buffer += decoder.decode(value, { stream: true })
+      const lines = buffer.split("\n\n")
+      buffer = lines.pop() || ""
+
+      for (const line of lines) {
+        if (line.startsWith("data: ")) {
+          const data = line.slice(6)
+          try {
+            const event = JSON.parse(data) as SSEEvent
+            yield event
+          } catch (e) {
+            console.warn("SSE 파싱 오류:", e, data)
+          }
+        }
+      }
+    }
+  } finally {
+    reader.releaseLock()
+  }
+}
+```
+
+### 이미지 업로드
+```typescript
+export async function sendImageMessage(
+  message: string,
+  image: File,
+  sessionId?: string,
+  skinType?: string,
+  concerns?: string,
+  sensitivity?: string,
+  signal?: AbortSignal
+): Promise<ChatResponse> {
+  const form = new FormData()
+  form.append("message", message)
+  form.append("image", image)
+  if (sessionId) form.append("session_id", sessionId)
+  if (skinType) form.append("skin_type", skinType)
+  if (concerns) form.append("concerns", concerns)
+  if (sensitivity) form.append("sensitivity", sensitivity)
+
+  const res = await fetch(`${API_BASE}/api/v1/agent/chat/image`, {
+    method: "POST",
+    body: form,
+    signal: withTimeout(TIMEOUT_MS.image, signal),
+  })
+  if (!res.ok) throw classifyError(res.status)
+  return res.json()
+}
+```
+
+## 세션 관리
+
+**파일**: `src/stores/session-store.ts`
+
+**localStorage 구조**:
+```typescript
+interface SessionRecord {
+  session_id: string
+  title: string
+  created_at: string
+  updated_at: string
+  messages: ChatMessage[]
+  last_analysis?: SkinAnalysis
+  last_vlm_input?: VlmInput
+}
+
+// localStorage key: "chat_sessions"
+// value: SessionRecord[]
+```
+
+**API**:
+```typescript
+export function getSessions(): SessionRecord[]
+export function getSession(sessionId: string): SessionRecord | null
+export function saveSession(session: SessionRecord): void
+export function deleteSession(sessionId: string): void
+export function createNewSession(): SessionRecord
+export function addMessageToSession(
+  sessionId: string,
+  message: ChatMessage,
+  skinAnalysis?: SkinAnalysis,
+  vlmInput?: VlmInput
+): void
+```
+
+## Shadcn/ui v4 주의사항
+
+### @base-ui/react 사용
+Shadcn v4는 Radix UI 대신 @base-ui/react를 사용합니다.
+
+**차이점**:
+```tsx
+// ❌ Radix (v3) - asChild prop
+<Button asChild>
+  <Link to="/">홈</Link>
+</Button>
+
+// ✅ @base-ui/react (v4) - render prop
+<Button render={(props) => <Link {...props} to="/">홈</Link>} />
+```
+
+### Select 컴포넌트
+```tsx
+// onValueChange 시그니처 변경
+<Select
+  value={value}
+  onValueChange={(value: string | null, eventDetails) => {
+    setValue(value ?? "")
+  }}
+>
+  <SelectTrigger>
+    <SelectValue placeholder="선택하세요" />
+  </SelectTrigger>
+  <SelectContent>
+    <SelectItem value="option1">옵션 1</SelectItem>
+    <SelectItem value="option2">옵션 2</SelectItem>
+  </SelectContent>
+</Select>
+```
+
+## 환경 변수
+
+**파일**: `.env` (프로덕션 시 필요)
+
+```env
+# API 베이스 URL (기본: "" - 같은 호스트)
+VITE_API_URL=
+
+# 스트리밍 활성화 (기본: true)
+VITE_ENABLE_STREAMING=true
+```
+
+## 빌드 & 배포
+
+### 개발
+```bash
+npm run dev
+# http://localhost:5173
+```
+
+### 프로덕션 빌드
+```bash
+npm run build
+# dist/ 폴더 생성
+```
+
+### Docker
+```dockerfile
+FROM node:20-alpine AS build
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci
+COPY . .
+RUN npm run build
+
+FROM nginx:alpine
+COPY --from=build /app/dist /usr/share/nginx/html
+COPY nginx.conf /etc/nginx/conf.d/default.conf
+EXPOSE 80
+```
+
+### Nginx 설정
+```nginx
+server {
+  listen 80;
+  root /usr/share/nginx/html;
+  index index.html;
+
+  # React Router (SPA)
+  location / {
+    try_files $uri $uri/ /index.html;
+  }
+
+  # API 프록시
+  location /api/ {
+    proxy_pass http://api:8000;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection 'upgrade';
+    proxy_set_header Host $host;
+    proxy_cache_bypass $http_upgrade;
+
+    # SSE 지원
+    proxy_buffering off;
+    proxy_read_timeout 3600s;
+  }
+}
+```
+
+## 성능 고려사항
+
+### 스트리밍 최적화
+- React 18 concurrent mode 활용 (자동)
+- 메시지 업데이트 시 전체 리스트 리렌더링 최소화 (React.memo)
+- 자동 스크롤 debounce (선택사항)
+
+### 이미지 최적화
+- 이미지 업로드 전 DataURL 변환 (미리보기)
+- 파일 크기 제한 (10MB)
+- 압축 (선택사항)
+
+### localStorage 관리
+- 세션 수 제한 (100개)
+- 오래된 세션 자동 삭제 (30일)
+- 용량 초과 시 경고
+
+## 참고 문서
+
+- [ARCHITECTURE.md](./ARCHITECTURE.md) - 전체 시스템 아키텍처
+- [docs/references/shadcn-v4-migration.md](./docs/references/shadcn-v4-migration.md) - Shadcn v4 마이그레이션 가이드

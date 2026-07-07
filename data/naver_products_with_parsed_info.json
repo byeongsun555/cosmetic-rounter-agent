@@ -1,0 +1,3552 @@
+{
+  "metadata": {
+    "total_processed": 124,
+    "successful": 124,
+    "failed": 0,
+    "processed_at": "2026-04-02 00:59:28"
+  },
+  "products": [
+    {
+      "success": true,
+      "product_id": 1,
+      "time": 6.8193464279174805,
+      "info": {
+        "brand": "",
+        "manufacturer": "",
+        "key_ingredients": [
+          "콜라건",
+          "히알루론산",
+          "나이아신아마이드",
+          "판테늘",
+          "알란토인"
+        ],
+        "functions": [],
+        "features": [
+          "모공광어",
+          "유수분-탤런스조절",
+          "피부진정 피지조절",
+          "저자극",
+          "피부진정",
+          "피지조절",
+          "속춧함",
+          "트러블레어",
+          "흡수력"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "세럼",
+        "skin_type": "지복합 , 지성",
+        "usage_time": "밤",
+        "awards": []
+      },
+      "raw_text_count": 39
+    },
+    {
+      "success": true,
+      "product_id": 2,
+      "time": 2.769148588180542,
+      "info": {
+        "brand": "필로다",
+        "manufacturer": "에이티바이오제약",
+        "key_ingredients": [
+          "용기재활용"
+        ],
+        "functions": [],
+        "features": [
+          "안티에이징",
+          "주름헤어",
+          "모공광어",
+          "피부란력",
+          "영양공급",
+          "촉촉함",
+          "트러블레어",
+          "흡수력"
+        ],
+        "volume": "1oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 43
+    },
+    {
+      "success": true,
+      "product_id": 3,
+      "time": 2.7168655395507812,
+      "info": {
+        "brand": "살림백서",
+        "manufacturer": "오가니레이코스메틱",
+        "key_ingredients": [
+          "토인"
+        ],
+        "functions": [],
+        "features": [
+          "피부탄력",
+          "피부투명",
+          "모공광어",
+          "브라이트님 화이트님",
+          "모공광어;",
+          "브라이트님",
+          "화이트님",
+          "즉주함 훔수력"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 44
+    },
+    {
+      "success": true,
+      "product_id": 4,
+      "time": 3.3497843742370605,
+      "info": {
+        "brand": "살림백서",
+        "manufacturer": "오가니레이코스데틱",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함 흙수력",
+          "저자극 부드러운 발림 피부투명 유수분탤런스조절 모공광어 피부진정 콜림감 운기부여",
+          "약산성",
+          "저자극",
+          "부드러운",
+          "피부투명",
+          "유수분탤런스조절",
+          "모공광어",
+          "피부진정",
+          "콜림감",
+          "운기부여"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용, 복합, 지복합, 지성 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 32
+    },
+    {
+      "success": true,
+      "product_id": 5,
+      "time": 3.5870773792266846,
+      "info": {
+        "brand": "필로다",
+        "manufacturer": "에이티바이오제약",
+        "key_ingredients": [
+          "나이아신아마이드",
+          "팬타이드 PHA AHA",
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "안티에이징 부드러운 발림 피부강화",
+          "화이트님",
+          "주름에어",
+          "안티에이징",
+          "부드러운",
+          "피부강화",
+          "촉촉함 트러블레어",
+          "흔수력"
+        ],
+        "volume": "1oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 45
+    },
+    {
+      "success": true,
+      "product_id": 6,
+      "time": 3.090998411178589,
+      "info": {
+        "brand": "실혼즈",
+        "manufacturer": "2025.08.26.",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "피부투명 부드러운 발림",
+          "모공광어",
+          "피부탄력",
+          "피부투명",
+          "부드러운",
+          "촉촉함",
+          "흡수력"
+        ],
+        "volume": "3ml",
+        "product_type": "",
+        "skin_type": "모든피부용, 복합, 지성",
+        "usage_time": "밤",
+        "awards": []
+      },
+      "raw_text_count": 43
+    },
+    {
+      "success": true,
+      "product_id": 7,
+      "time": 1.5046029090881348,
+      "info": {
+        "brand": "동인비",
+        "manufacturer": "한국인삼공사",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함 흙수력",
+          "저자극 주름에어",
+          "피부란력",
+          "저자극",
+          "주름에어"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 31
+    },
+    {
+      "success": true,
+      "product_id": 8,
+      "time": 2.9598240852355957,
+      "info": {
+        "brand": "살림백서",
+        "manufacturer": "오가니켜이코스데틱",
+        "key_ingredients": [],
+        "functions": [
+          "미백",
+          "주름개선"
+        ],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "흡수력",
+          "저자극 부드러운 발림 안티에이징 주름에어",
+          "피부란력",
+          "영양공급",
+          "모공케어 운기부여",
+          "약산성",
+          "저자극",
+          "부드러운",
+          "안티에이징",
+          "주름에어",
+          "모공케어",
+          "운기부여"
+        ],
+        "volume": "레티돌 3Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 33
+    },
+    {
+      "success": true,
+      "product_id": 9,
+      "time": 3.548619270324707,
+      "info": {
+        "brand": "티히히",
+        "manufacturer": "오가니브릿지",
+        "key_ingredients": [
+          "글루타치온 나이아신아마이드 바구치올"
+        ],
+        "functions": [],
+        "features": [
+          "브라이트님",
+          "화이트님 운기부여",
+          "저자극",
+          "피부탄력",
+          "화이트님",
+          "운기부여",
+          "촉촉함",
+          "흡수력",
+          "트러블레어"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 43
+    },
+    {
+      "success": true,
+      "product_id": 10,
+      "time": 1.8521568775177002,
+      "info": {
+        "brand": "코스알렉스",
+        "manufacturer": "아모레퍼시픽",
+        "key_ingredients": [],
+        "functions": [
+          "미백",
+          "주름개선"
+        ],
+        "features": [
+          "주요제품특징",
+          "속춧함 흡수력",
+          "피부투명",
+          "화이트님 주름에어",
+          "피부란력 모공광어",
+          "브라이트님",
+          "화이트님",
+          "주름에어",
+          "피부란력",
+          "모공광어"
+        ],
+        "volume": "2Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 29
+    },
+    {
+      "success": true,
+      "product_id": 11,
+      "time": 1.9440627098083496,
+      "info": {
+        "brand": "토리든",
+        "manufacturer": "세레코",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "2019 화해 부티어워드 1위 세럼",
+          "주요제품특징",
+          "촉촉함",
+          "저자극 각질케어",
+          "저자극",
+          "각질케어"
+        ],
+        "volume": "5Orllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": [
+          "2019 화해 부티어워드 1위 세럼"
+        ]
+      },
+      "raw_text_count": 33
+    },
+    {
+      "success": true,
+      "product_id": 12,
+      "time": 2.6148829460144043,
+      "info": {
+        "brand": "아이오페",
+        "manufacturer": "아모레퍼시픽",
+        "key_ingredients": [],
+        "functions": [
+          "주름개선"
+        ],
+        "features": [
+          "주요제품특징",
+          "촉촉함 흡수력",
+          "부드러운 발림",
+          "안티에이징",
+          "주름에어",
+          "피부란력",
+          "모공광어",
+          "부드러운"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 33
+    },
+    {
+      "success": true,
+      "product_id": 13,
+      "time": 0.9998667240142822,
+      "info": {
+        "brand": "더마맥토리",
+        "manufacturer": "비안비코리아",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "피부투명"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 28
+    },
+    {
+      "success": true,
+      "product_id": 14,
+      "time": 3.154242515563965,
+      "info": {
+        "brand": "살림백서",
+        "manufacturer": "오가니레이코스데틱",
+        "key_ingredients": [
+          "나이아신아마이드",
+          "세라마이드",
+          "글리세린",
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "화이트님",
+          "피부투명",
+          "브라이트님 모공광어",
+          "브라이트님",
+          "모공광어",
+          "속속함 흙수력"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 47
+    },
+    {
+      "success": true,
+      "product_id": 15,
+      "time": 1.9956958293914795,
+      "info": {
+        "brand": "프랑스와즈",
+        "manufacturer": "제이씨와이",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함 트러블레어",
+          "흡수력",
+          "제품"
+        ],
+        "volume": "1OOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 31
+    },
+    {
+      "success": true,
+      "product_id": 16,
+      "time": 1.199145793914795,
+      "info": {
+        "brand": "디오디너리",
+        "manufacturer": "데시'부티그룹",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "모공케어",
+          "브라이트님"
+        ],
+        "volume": "6Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 28
+    },
+    {
+      "success": true,
+      "product_id": 17,
+      "time": 3.3211867809295654,
+      "info": {
+        "brand": "RINAS(자체제작 상품)",
+        "manufacturer": "제이터블유피 바이오",
+        "key_ingredients": [
+          "혜택조건"
+        ],
+        "functions": [],
+        "features": [
+          "화이트님 모공광어",
+          "피부진정",
+          "주름에어",
+          "피부투명",
+          "화이트님",
+          "모공광어",
+          "촉촉함",
+          "흡수력 트러블레어"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용, 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 43
+    },
+    {
+      "success": true,
+      "product_id": 18,
+      "time": 3.0537796020507812,
+      "info": {
+        "brand": "실혼즈",
+        "manufacturer": "2025.08.26.",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "피부투명",
+          "부드러운 발림",
+          "모공광어",
+          "피부란력",
+          "부드러운",
+          "촉촉함 흡수력"
+        ],
+        "volume": "3ml",
+        "product_type": "",
+        "skin_type": "모든피부용 복합 , 지성",
+        "usage_time": "밤",
+        "awards": []
+      },
+      "raw_text_count": 41
+    },
+    {
+      "success": true,
+      "product_id": 19,
+      "time": 3.0649890899658203,
+      "info": {
+        "brand": "살림백서",
+        "manufacturer": "오가니레이코스메틱",
+        "key_ingredients": [
+          "세라마이드",
+          "아데노신",
+          "바루치올",
+          "글리세린",
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "화이트님 피부진정 주름에어",
+          "피부t력",
+          "안티에이징",
+          "화이트님",
+          "피부진정",
+          "주름에어;",
+          "즉주함",
+          "훔수력"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 45
+    },
+    {
+      "success": true,
+      "product_id": 22,
+      "time": 3.882974863052368,
+      "info": {
+        "brand": "메디설온(자체제작 상품)",
+        "manufacturer": "메디설온 협력사",
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드"
+        ],
+        "functions": [],
+        "features": [
+          "모공광어",
+          "피부탄력"
+        ],
+        "volume": "3Oml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 47
+    },
+    {
+      "success": true,
+      "product_id": 23,
+      "time": 1.2491090297698975,
+      "info": {
+        "brand": "아누아",
+        "manufacturer": "씨언에프",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "피부란력",
+          "브라이트님"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 28
+    },
+    {
+      "success": true,
+      "product_id": 24,
+      "time": 1.1489756107330322,
+      "info": {
+        "brand": "넘버즈인",
+        "manufacturer": "코스맥스",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "흡수력",
+          "저자극 부드러운 발림",
+          "저자극",
+          "부드러운"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 26
+    },
+    {
+      "success": true,
+      "product_id": 25,
+      "time": 3.7097156047821045,
+      "info": {
+        "brand": "토리든",
+        "manufacturer": "정코스",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "저자극",
+          "약산성",
+          "피부탄력",
+          "부드러운 발림 피부진정",
+          "부드러운",
+          "피부진정",
+          "촉촉함 흡수력"
+        ],
+        "volume": "14Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 42
+    },
+    {
+      "success": true,
+      "product_id": 26,
+      "time": 3.243852376937866,
+      "info": {
+        "brand": "실혼즈",
+        "manufacturer": "2025.08.26.",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "피부투명",
+          "부드러운 발림",
+          "모공광어",
+          "피부란력",
+          "부드러운",
+          "촉촉함 흡수력"
+        ],
+        "volume": "3ml",
+        "product_type": "",
+        "skin_type": "모든피부용 복합 , 지성",
+        "usage_time": "밤",
+        "awards": []
+      },
+      "raw_text_count": 43
+    },
+    {
+      "success": true,
+      "product_id": 29,
+      "time": 2.8388829231262207,
+      "info": {
+        "brand": "코스알렉스",
+        "manufacturer": "ANCORS",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "저자극 부드러운 발림",
+          "주름에어",
+          "각질헤어",
+          "피부란력 모공광어",
+          "피지조절",
+          "저자극",
+          "부드러운",
+          "주름에어;",
+          "각질헤어;",
+          "피부란력",
+          "모공광어;"
+        ],
+        "volume": "15Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 28
+    },
+    {
+      "success": true,
+      "product_id": 32,
+      "time": 2.1090846061706543,
+      "info": {
+        "brand": "아누아",
+        "manufacturer": "씨엔에프",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "주름에어",
+          "촉촉함",
+          "흡수력"
+        ],
+        "volume": "",
+        "product_type": "세럼",
+        "skin_type": "모든피부용 건성 중건성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 29
+    },
+    {
+      "success": true,
+      "product_id": 39,
+      "time": 2.2267343997955322,
+      "info": {
+        "brand": "메디퓨리",
+        "manufacturer": "",
+        "key_ingredients": [
+          "알로에",
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함 트러블레어",
+          "흡수력",
+          "저자극 유수분탤런스조절",
+          "피부탄력 피부진정 불림감",
+          "저자극",
+          "유수분탤런스조절",
+          "피부탄력",
+          "피부진정",
+          "불림감"
+        ],
+        "volume": "2Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 30
+    },
+    {
+      "success": true,
+      "product_id": 45,
+      "time": 2.7328476905822754,
+      "info": {
+        "brand": "AHC",
+        "manufacturer": "코스맥스",
+        "key_ingredients": [
+          "콜라",
+          "아데노신 판계늘 알란토인",
+          "글리세린 스크알란",
+          "시어버터"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "흙수력",
+          "부드러운 발림",
+          "피부투명 안티에이징 주름에어",
+          "피부란력",
+          "모공광어",
+          "부드러운",
+          "피부투명",
+          "안티에이징",
+          "주름에어"
+        ],
+        "volume": "4Omllg)",
+        "product_type": "세럼",
+        "skin_type": "",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 25
+    },
+    {
+      "success": true,
+      "product_id": 48,
+      "time": 1.7792105674743652,
+      "info": {
+        "brand": "센텔리안24",
+        "manufacturer": "동국제약",
+        "key_ingredients": [
+          "콜라건"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징   촉촉함",
+          "흡수력",
+          "세부제품특징",
+          "안티에이징 피부탄력",
+          "안티에이징",
+          "피부탄력"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 50,
+      "time": 5.278193950653076,
+      "info": {
+        "brand": "네플라(자체제작 상품)",
+        "manufacturer": "(주)네플라코스데틱",
+        "key_ingredients": [
+          "주요제품특징"
+        ],
+        "functions": [],
+        "features": [
+          "저자극",
+          "피부투명",
+          "피부탄력",
+          "운기부여",
+          "피부진정",
+          "트러블레어",
+          "속속함",
+          "훔수력"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 39
+    },
+    {
+      "success": true,
+      "product_id": 60,
+      "time": 3.696686267852783,
+      "info": {
+        "brand": "(주)슬안개코리아",
+        "manufacturer": "(주)피코바이오",
+        "key_ingredients": [
+          "나이아신아마이드",
+          "아데노신"
+        ],
+        "functions": [],
+        "features": [
+          "주름에어",
+          "화이트님"
+        ],
+        "volume": "",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 31
+    },
+    {
+      "success": true,
+      "product_id": 65,
+      "time": 1.1546907424926758,
+      "info": {
+        "brand": "브이티코스데틱",
+        "manufacturer": "이언씨",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함 트러블레어",
+          "흡수력",
+          "주름에어",
+          "각질헤어",
+          "모공케어",
+          "각질헤어;"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 25
+    },
+    {
+      "success": true,
+      "product_id": 70,
+      "time": 3.062459945678711,
+      "info": {
+        "brand": "아이오페",
+        "manufacturer": "아모레퍼시픽",
+        "key_ingredients": [
+          "콜라건 히알루론산"
+        ],
+        "functions": [
+          "주름개선"
+        ],
+        "features": [
+          "주요제품특징",
+          "속속함 흙수력",
+          "저자극 부드러운 발림 피부강화 안티에이징",
+          "주름에어",
+          "피부탄력",
+          "영양공급",
+          "모공케어",
+          "저자극",
+          "부드러운",
+          "피부강화",
+          "안티에이징",
+          "주름에어;"
+        ],
+        "volume": "3Omnllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 32
+    },
+    {
+      "success": true,
+      "product_id": 71,
+      "time": 1.649672508239746,
+      "info": {
+        "brand": "에스티로더",
+        "manufacturer": "에스티로더",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "주름에어",
+          "피부탄력",
+          "모공케어"
+        ],
+        "volume": "5Orllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 25
+    },
+    {
+      "success": true,
+      "product_id": 76,
+      "time": 2.3174304962158203,
+      "info": {
+        "brand": "이니스프리",
+        "manufacturer": "코스비전",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "트러블레어",
+          "흡수력",
+          "저자극 유수분탤런스조절 피부탄력 피부진정 운기부여",
+          "저자극",
+          "유수분탤런스조절",
+          "피부탄력",
+          "피부진정",
+          "운기부여"
+        ],
+        "volume": "13Omllg)",
+        "product_type": "세럼",
+        "skin_type": "",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 85,
+      "time": 2.7448246479034424,
+      "info": {
+        "brand": "이니스프리",
+        "manufacturer": "코스비전",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "흡수력",
+          "저자극 피부강화 유수분탤런스조절 피부단력",
+          "저자극",
+          "피부강화",
+          "유수분탤런스조절",
+          "피부단력"
+        ],
+        "volume": "8Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 35
+    },
+    {
+      "success": true,
+      "product_id": 87,
+      "time": 3.4802610874176025,
+      "info": {
+        "brand": "아이오페",
+        "manufacturer": "아모레퍼시픽",
+        "key_ingredients": [
+          "레티늘"
+        ],
+        "functions": [],
+        "features": [
+          "저자극",
+          "모공광어",
+          "운기부여",
+          "주름케어",
+          "피부탄력",
+          "속주함 훔수력"
+        ],
+        "volume": "5Oml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 37
+    },
+    {
+      "success": true,
+      "product_id": 99,
+      "time": 3.133469820022583,
+      "info": {
+        "brand": "더마팩토리",
+        "manufacturer": "비안비코리아",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함 흙수력",
+          "저자극 부드러운 발림",
+          "피부강화",
+          "유수분탤런스조절",
+          "각질테어 피부란력",
+          "영양공급",
+          "모공케어 피부진정 피지조절 브라이",
+          "저자극",
+          "부드러운",
+          "피부강화;",
+          "각질테어",
+          "피부란력",
+          "모공케어",
+          "피부진정",
+          "피지조절",
+          "브라이"
+        ],
+        "volume": "8Omllg)",
+        "product_type": "세럼",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 33
+    },
+    {
+      "success": true,
+      "product_id": 102,
+      "time": 5.128836154937744,
+      "info": {
+        "brand": "상품상세참조(자체제작 상품)",
+        "manufacturer": "상품상제참조",
+        "key_ingredients": [
+          "혜택조건"
+        ],
+        "functions": [],
+        "features": [
+          "용기형태",
+          "촉촉함",
+          "저자극",
+          "부드러운 발림"
+        ],
+        "volume": "120g",
+        "product_type": "",
+        "skin_type": "모든피부용, 민감성 , 복합",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 42
+    },
+    {
+      "success": true,
+      "product_id": 112,
+      "time": 3.117619752883911,
+      "info": {
+        "brand": "필로다",
+        "manufacturer": "에이티바이오제약",
+        "key_ingredients": [
+          "콜라건",
+          "나이아신아마이드",
+          "글리세린",
+          "팬타이드"
+        ],
+        "functions": [],
+        "features": [
+          "급",
+          "촉촉함 부드러운 발림",
+          "저자극"
+        ],
+        "volume": "3oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 44
+    },
+    {
+      "success": true,
+      "product_id": 115,
+      "time": 4.451757192611694,
+      "info": {
+        "brand": "필로다",
+        "manufacturer": "에이티바이오제약",
+        "key_ingredients": [
+          "용기재활용"
+        ],
+        "functions": [],
+        "features": [
+          "유수분-탤런스조절",
+          "피부탄력",
+          "운기부여",
+          "영양공급 고보습",
+          "영양공급",
+          "고보습",
+          "촉촉함 부드러운 발림"
+        ],
+        "volume": "3oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 43
+    },
+    {
+      "success": true,
+      "product_id": 121,
+      "time": 5.6405603885650635,
+      "info": {
+        "brand": "코스위커(자체제작 상품)",
+        "manufacturer": "동일제약",
+        "key_ingredients": [
+          "알로에",
+          "나이아신아마이드",
+          "히알루론산 스구알란"
+        ],
+        "functions": [],
+        "features": [
+          "징",
+          "속속함",
+          "저자극 부드러운 발림"
+        ],
+        "volume": "5Oml",
+        "product_type": "",
+        "skin_type": "모든피부용, 민감성",
+        "usage_time": "밤 낮",
+        "awards": []
+      },
+      "raw_text_count": 48
+    },
+    {
+      "success": true,
+      "product_id": 130,
+      "time": 4.285369873046875,
+      "info": {
+        "brand": "사늘(자체제작 상품)",
+        "manufacturer": "코스메카코리아",
+        "key_ingredients": [
+          "스구알란",
+          "히알루론산",
+          "판테놀",
+          "마데카소사이드 글리세린"
+        ],
+        "functions": [],
+        "features": [
+          "용기형태",
+          "부드러운 발림",
+          "저자극",
+          "촉촉함"
+        ],
+        "volume": "15Oml",
+        "product_type": "",
+        "skin_type": "지복합 , 모든피부용, 건성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 39
+    },
+    {
+      "success": true,
+      "product_id": 143,
+      "time": 4.187411785125732,
+      "info": {
+        "brand": "바르시오(자체제작 상품)",
+        "manufacturer": "비와이에이치",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "조절",
+          "촉촉함 부드러운 발림",
+          "저자극"
+        ],
+        "volume": "2omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용 건성, 지복합",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 47
+    },
+    {
+      "success": true,
+      "product_id": 145,
+      "time": 4.832907438278198,
+      "info": {
+        "brand": "미라큼유즈",
+        "manufacturer": "테이지미라큼",
+        "key_ingredients": [
+          "히알루론산",
+          "어성초",
+          "콜라건",
+          "티트리",
+          "알로에"
+        ],
+        "functions": [],
+        "features": [
+          "트러블레어 피부탄력",
+          "모공케어",
+          "화이트님",
+          "주름에어",
+          "트러블레어",
+          "피부탄력",
+          "저자극 부드러운 발림",
+          "속주함"
+        ],
+        "volume": "35ml",
+        "product_type": "",
+        "skin_type": "모든피부용 건성, 지성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 49
+    },
+    {
+      "success": true,
+      "product_id": 153,
+      "time": 3.6648457050323486,
+      "info": {
+        "brand": "엔)로라",
+        "manufacturer": "2024.05.21",
+        "key_ingredients": [
+          "모델명",
+          "나이아신아마이드",
+          "세라마이드 판테늘",
+          "마데카소사이드"
+        ],
+        "functions": [],
+        "features": [
+          "트러블레어",
+          "피부진정",
+          "주름에어",
+          "화이트님 고보습",
+          "화이트님",
+          "고보습",
+          "촉촉함 저자극 부드러운 발림"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "건성, 민감성, 복합",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 47
+    },
+    {
+      "success": true,
+      "product_id": 157,
+      "time": 2.478139877319336,
+      "info": {
+        "brand": "EYELAB",
+        "manufacturer": "포설",
+        "key_ingredients": [
+          "아데노신 판테늘 글리세린 글루다치온 시어버터"
+        ],
+        "functions": [
+          "미백",
+          "주름개선"
+        ],
+        "features": [
+          "기미 주근깨 잡티 개선에 도움",
+          "주요제품특징",
+          "속속함 저자극 부드러운 발림",
+          "흡수력 피부탄력 운기부여",
+          "화이트님 주름헤어",
+          "흡수력",
+          "피부탄력",
+          "운기부여;",
+          "화이트님",
+          "주름헤어"
+        ],
+        "volume": "5Ornllg)",
+        "product_type": "",
+        "skin_type": "모든피부용 복합, 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 39
+    },
+    {
+      "success": true,
+      "product_id": 185,
+      "time": 2.1806929111480713,
+      "info": {
+        "brand": "더하르나이",
+        "manufacturer": "YEGREENA",
+        "key_ingredients": [
+          "티트리",
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "저자극 부드러운 발림",
+          "트러블레어 흡수력 피부진정",
+          "피부보호 고보습",
+          "트러블레어",
+          "흡수력",
+          "피부진정",
+          "피부보호",
+          "고보습"
+        ],
+        "volume": "1OOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 31
+    },
+    {
+      "success": true,
+      "product_id": 188,
+      "time": 1.9011733531951904,
+      "info": {
+        "brand": "한율",
+        "manufacturer": "아모레퍼시픽",
+        "key_ingredients": [
+          "콜라건"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "부드러운 발림",
+          "흡수력 피부란력 화이트님",
+          "주름테어",
+          "흡수력",
+          "피부란력",
+          "화이트님"
+        ],
+        "volume": "55ml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 29
+    },
+    {
+      "success": true,
+      "product_id": 194,
+      "time": 3.392888307571411,
+      "info": {
+        "brand": "더마올로지",
+        "manufacturer": "베어문드 주식회사 협력업체",
+        "key_ingredients": [
+          "혜택조건"
+        ],
+        "functions": [],
+        "features": [
+          "이장",
+          "촉촉함",
+          "저자극 부드러운 발림"
+        ],
+        "volume": "1ooOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용, 건성, 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 42
+    },
+    {
+      "success": true,
+      "product_id": 197,
+      "time": 1.9782061576843262,
+      "info": {
+        "brand": "유세린",
+        "manufacturer": "유세린",
+        "key_ingredients": [
+          "콜라건"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함 저자극",
+          "흙수력 피부란력 주름에어",
+          "안티에이징",
+          "흙수력",
+          "피부란력",
+          "주름에어"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "밤",
+        "awards": []
+      },
+      "raw_text_count": 29
+    },
+    {
+      "success": true,
+      "product_id": 199,
+      "time": 2.4816830158233643,
+      "info": {
+        "brand": "이니스프리",
+        "manufacturer": "코스비전",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "저자극 부드러운 발림",
+          "유수분탤런스조절",
+          "흙수력",
+          "피부진정"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 34
+    },
+    {
+      "success": true,
+      "product_id": 208,
+      "time": 2.0061259269714355,
+      "info": {
+        "brand": "아누아",
+        "manufacturer": "메가코스",
+        "key_ingredients": [
+          "어성초"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함 트러블레어",
+          "저자극",
+          "각질케어",
+          "피부진정",
+          "유수분탤런스조절"
+        ],
+        "volume": "25Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 214,
+      "time": 3.1294291019439697,
+      "info": {
+        "brand": "월라주",
+        "manufacturer": "",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [
+          "미백",
+          "주름개선"
+        ],
+        "features": [
+          "주요제품특징",
+          "속춧함 저자극",
+          "각질테어",
+          "상쾌함 흡수력 피지케어 피부탄력",
+          "모공광어",
+          "피부진정 유수분탤런스조절 브라이트님 안티에이징",
+          "상쾌함",
+          "흡수력",
+          "피지케어",
+          "피부탄력",
+          "피부진정",
+          "유수분탤런스조절",
+          "브라이트님",
+          "안티에이징"
+        ],
+        "volume": "2OOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 30
+    },
+    {
+      "success": true,
+      "product_id": 224,
+      "time": 1.2606618404388428,
+      "info": {
+        "brand": "피지오길",
+        "manufacturer": "엘지생활건강",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "저자극",
+          "피부결정돈"
+        ],
+        "volume": "2oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 228,
+      "time": 0.7075228691101074,
+      "info": {
+        "brand": "김정문알로에",
+        "manufacturer": "나우코스",
+        "key_ingredients": [
+          "알로에"
+        ],
+        "functions": [],
+        "features": [
+          "촉촉함",
+          "저자극",
+          "각질케어",
+          "흡수력"
+        ],
+        "volume": "",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 15
+    },
+    {
+      "success": true,
+      "product_id": 233,
+      "time": 1.1624174118041992,
+      "info": {
+        "brand": "아비브",
+        "manufacturer": "코스맥스",
+        "key_ingredients": [
+          "어성초"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함 저자극",
+          "상쾌함",
+          "흡수력",
+          "피부진정",
+          "피부결정돈"
+        ],
+        "volume": "2OOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 235,
+      "time": 0.8846628665924072,
+      "info": {
+        "brand": "더럽바이블렉두",
+        "manufacturer": "코스맥스",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함 저자극",
+          "흙수력"
+        ],
+        "volume": "5OOmllg)",
+        "product_type": "",
+        "skin_type": "",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 22
+    },
+    {
+      "success": true,
+      "product_id": 239,
+      "time": 2.9051074981689453,
+      "info": {
+        "brand": "제주닭",
+        "manufacturer": "디자이너스램",
+        "key_ingredients": [
+          "주요제품특징"
+        ],
+        "functions": [],
+        "features": [
+          "산성",
+          "속춧속함",
+          "트러블레어",
+          "저자극"
+        ],
+        "volume": "50Oml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "밤, 낮",
+        "awards": []
+      },
+      "raw_text_count": 38
+    },
+    {
+      "success": true,
+      "product_id": 240,
+      "time": 2.415590763092041,
+      "info": {
+        "brand": "이니스프리",
+        "manufacturer": "코스비전",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "저자극",
+          "각질헤어",
+          "흙수력 모공광어",
+          "피부결정돈 유수분탤런스조절",
+          "흙수력",
+          "모공광어",
+          "피부결정돈",
+          "유수분탤런스조절"
+        ],
+        "volume": "17Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 34
+    },
+    {
+      "success": true,
+      "product_id": 249,
+      "time": 2.9986300468444824,
+      "info": {
+        "brand": "마용드",
+        "manufacturer": "아모레퍼시픽",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속속함",
+          "각질케어",
+          "흙수력 피부진정 피부결정돈",
+          "흙수력",
+          "피부진정",
+          "피부결정돈"
+        ],
+        "volume": "5OOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 33
+    },
+    {
+      "success": true,
+      "product_id": 258,
+      "time": 1.6277272701263428,
+      "info": {
+        "brand": "더o바이블항두",
+        "manufacturer": "코스맥스",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "저자극",
+          "각질케어",
+          "흙수력 피부진정 피부결정돈",
+          "흙수력",
+          "피부진정",
+          "피부결정돈"
+        ],
+        "volume": "2oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 260,
+      "time": 1.8343849182128906,
+      "info": {
+        "brand": "유리아주",
+        "manufacturer": "유리아주",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함",
+          "피부진정"
+        ],
+        "volume": "5OOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용 건성",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 271,
+      "time": 3.1885085105895996,
+      "info": {
+        "brand": "살림백서",
+        "manufacturer": "오가니테이코스메틱",
+        "key_ingredients": [
+          "혜택조건"
+        ],
+        "functions": [],
+        "features": [
+          "상쾌함",
+          "흙수력 피부진정 피부결정돈",
+          "약산성",
+          "흙수력",
+          "피부진정",
+          "피부결정돈",
+          "즉족함 트러블레어",
+          "저자극"
+        ],
+        "volume": "2oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용 지성 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 44
+    },
+    {
+      "success": true,
+      "product_id": 274,
+      "time": 3.2863030433654785,
+      "info": {
+        "brand": "참존",
+        "manufacturer": "참존",
+        "key_ingredients": [
+          "콜라건"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함 저자극",
+          "각질헤어",
+          "흙수력 피부란력 피부결정돈 안티에이징 운기부여",
+          "흙수력",
+          "피부란력",
+          "피부결정돈",
+          "안티에이징",
+          "운기부여"
+        ],
+        "volume": "12Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 29
+    },
+    {
+      "success": true,
+      "product_id": 276,
+      "time": 2.127711296081543,
+      "info": {
+        "brand": "썩바이미",
+        "manufacturer": "폐련볕",
+        "key_ingredients": [
+          "티트리",
+          "어성초"
+        ],
+        "functions": [
+          "미백",
+          "주름개선"
+        ],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "트러블레어",
+          "저자극",
+          "각질케어",
+          "피지케어",
+          "피부진정 피부결정돈 유수분탤런스조절",
+          "피부진정",
+          "피부결정돈",
+          "유수분탤런스조절"
+        ],
+        "volume": "15Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 34
+    },
+    {
+      "success": true,
+      "product_id": 277,
+      "time": 1.3848724365234375,
+      "info": {
+        "brand": "제로이드",
+        "manufacturer": "네오,",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "트러블레어",
+          "저자극",
+          "각질헤어",
+          "피부진정 약산성",
+          "피부진정",
+          "약산성"
+        ],
+        "volume": "2OOmllg)",
+        "product_type": "",
+        "skin_type": "지성",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 20
+    },
+    {
+      "success": true,
+      "product_id": 278,
+      "time": 1.2536118030548096,
+      "info": {
+        "brand": "프리메라",
+        "manufacturer": "아모레퍼시픽",
+        "key_ingredients": [
+          "어성초"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "피부진정",
+          "피부결정돈"
+        ],
+        "volume": "18Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 28
+    },
+    {
+      "success": true,
+      "product_id": 284,
+      "time": 1.5006752014160156,
+      "info": {
+        "brand": "아브카",
+        "manufacturer": "씨언에프",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함",
+          "각질에어",
+          "흡수력",
+          "모공광어",
+          "피부결정돈 약산성",
+          "흡수력;",
+          "피부결정돈",
+          "약산성"
+        ],
+        "volume": "1OOOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 293,
+      "time": 1.292454481124878,
+      "info": {
+        "brand": "설화수",
+        "manufacturer": "아모레퍼시픽",
+        "key_ingredients": [
+          "콜라건"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "피부단력",
+          "안티에이징"
+        ],
+        "volume": "15Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 295,
+      "time": 2.4441022872924805,
+      "info": {
+        "brand": "비온드",
+        "manufacturer": "",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [
+          "미백"
+        ],
+        "features": [
+          "주요제품특징",
+          "촉촉함 저자극",
+          "각질케어",
+          "홍수력 피부탄력",
+          "피부진정 피부결정돈 유수분탤런스조절",
+          "홍수력",
+          "피부탄력",
+          "피부진정",
+          "피부결정돈",
+          "유수분탤런스조절"
+        ],
+        "volume": "",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 25
+    },
+    {
+      "success": true,
+      "product_id": 297,
+      "time": 1.9672775268554688,
+      "info": {
+        "brand": "브랑그린",
+        "manufacturer": "코스맥스",
+        "key_ingredients": [
+          "티트리"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함 저자극",
+          "각질케어",
+          "상쾌함 흡수력 피지케어",
+          "모공광어",
+          "피부진정 피부결정돈 유수분탤런스조절",
+          "상쾌함",
+          "흡수력",
+          "피지케어",
+          "모공광어;",
+          "피부진정",
+          "피부결정돈",
+          "유수분탤런스조절"
+        ],
+        "volume": "25Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 301,
+      "time": 4.448646306991577,
+      "info": {
+        "brand": "RX:SKINDERMA",
+        "manufacturer": "",
+        "key_ingredients": [
+          "주요제품특징"
+        ],
+        "functions": [],
+        "features": [
+          "피부투명",
+          "피부탄력",
+          "운기부여",
+          "모공광어",
+          "부드러운 발림",
+          "부드러운",
+          "촉촉함 흡수력"
+        ],
+        "volume": "30ml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 38
+    },
+    {
+      "success": true,
+      "product_id": 303,
+      "time": 3.711008071899414,
+      "info": {
+        "brand": "GLOWISE(자체제작 상품)",
+        "manufacturer": "2025.11.12",
+        "key_ingredients": [
+          "히알루론산",
+          "나이아신아마이드",
+          "글라이블",
+          "알란토인"
+        ],
+        "functions": [],
+        "features": [
+          "저자극 피부진정 피부t력",
+          "피부강화",
+          "모공광어",
+          "저자극",
+          "피부진정",
+          "피부t력",
+          "촉촉함  훔수력",
+          "트러블레어"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용 민감성 , 복합",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 47
+    },
+    {
+      "success": true,
+      "product_id": 312,
+      "time": 2.731642246246338,
+      "info": {
+        "brand": "티어캠스(자체제작 상품)",
+        "manufacturer": "티어캠스 협력사",
+        "key_ingredients": [
+          "콜라건",
+          "팬타이드 레티돌",
+          "아데노신",
+          "나이아신아마이드"
+        ],
+        "functions": [],
+        "features": [
+          "저자극",
+          "모공광어",
+          "주름에어",
+          "피부진정",
+          "피부탄력",
+          "축축함 트러블레어",
+          "훔수력"
+        ],
+        "volume": "3Oml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 39
+    },
+    {
+      "success": true,
+      "product_id": 315,
+      "time": 3.0261311531066895,
+      "info": {
+        "brand": "취산드",
+        "manufacturer": "취산드자체협력사",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "저자극",
+          "피부탄력",
+          "피부투명",
+          "피부강화",
+          "운기부여",
+          "속속함",
+          "흡수력 트러블레어"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 42
+    },
+    {
+      "success": true,
+      "product_id": 316,
+      "time": 1.4245316982269287,
+      "info": {
+        "brand": "에스트라",
+        "manufacturer": "코스비전",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함"
+        ],
+        "volume": "3Omnllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 28
+    },
+    {
+      "success": true,
+      "product_id": 323,
+      "time": 3.3377349376678467,
+      "info": {
+        "brand": "LUCINDE",
+        "manufacturer": "LUCINDE(자체협력사)",
+        "key_ingredients": [
+          "콜라건",
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "저자극 피부란력",
+          "운기부여",
+          "화이트님",
+          "주름에어",
+          "저자극",
+          "피부란력",
+          "촉촉함 트러블레어",
+          "훔수력"
+        ],
+        "volume": "3oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용, 건성, 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 41
+    },
+    {
+      "success": true,
+      "product_id": 339,
+      "time": 1.407841682434082,
+      "info": {
+        "brand": "성분에디터",
+        "manufacturer": "",
+        "key_ingredients": [
+          "성분",
+          "콜라건",
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징   촉촉함",
+          "흡수력",
+          "세부제품특징",
+          "저자극 주름에어",
+          "피부탄력",
+          "저자극",
+          "주름에어"
+        ],
+        "volume": "6Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 25
+    },
+    {
+      "success": true,
+      "product_id": 360,
+      "time": 3.595801591873169,
+      "info": {
+        "brand": "흘레어스",
+        "manufacturer": "이스터너생명과학",
+        "key_ingredients": [
+          "아데노신"
+        ],
+        "functions": [
+          "주름개선"
+        ],
+        "features": [
+          "주요제품특징",
+          "속춧함 흙수력",
+          "저자극 안티에이징 주름에어",
+          "피부란력 피부진정",
+          "저자극",
+          "안티에이징",
+          "주름에어",
+          "피부란력",
+          "피부진정"
+        ],
+        "volume": "2Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용, 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 39
+    },
+    {
+      "success": true,
+      "product_id": 362,
+      "time": 2.0804290771484375,
+      "info": {
+        "brand": "디오디너리",
+        "manufacturer": "데시'부티그룹",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함 흡수력",
+          "피부강화 피부탄력",
+          "피부강화",
+          "피부탄력"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 32
+    },
+    {
+      "success": true,
+      "product_id": 366,
+      "time": 3.052896499633789,
+      "info": {
+        "brand": "사블",
+        "manufacturer": "코스메카코리아",
+        "key_ingredients": [
+          "나이아신아마이드",
+          "히알루론산",
+          "아데노신"
+        ],
+        "functions": [],
+        "features": [
+          "안티에이징 화이트님",
+          "피부탄력",
+          "안티에이징",
+          "화이트님",
+          "축축함 트러블레어",
+          "훔수력"
+        ],
+        "volume": "3Oml",
+        "product_type": "",
+        "skin_type": "모든피부용, 건성, 지성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 38
+    },
+    {
+      "success": true,
+      "product_id": 367,
+      "time": 1.5551962852478027,
+      "info": {
+        "brand": "묶이트리",
+        "manufacturer": "ANCORS",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함 흡수력",
+          "저자극 피부강화",
+          "피부탄력 영양공급",
+          "피부진정 약산성",
+          "저자극",
+          "피부강화;",
+          "피부탄력",
+          "영양공급",
+          "피부진정",
+          "약산성"
+        ],
+        "volume": "6Orllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 28
+    },
+    {
+      "success": true,
+      "product_id": 370,
+      "time": 3.0520553588867188,
+      "info": {
+        "brand": "올데이앗(자제제작 상품)",
+        "manufacturer": "올데이앗",
+        "key_ingredients": [
+          "콜라건",
+          "히알루론산",
+          "아데노신",
+          "레티돌",
+          "마데카소사이드"
+        ],
+        "functions": [],
+        "features": [
+          "저자극",
+          "주름에어",
+          "피부탄력",
+          "모공광어",
+          "피부진정",
+          "촉촉함 흡수력"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 39
+    },
+    {
+      "success": true,
+      "product_id": 393,
+      "time": 1.7793607711791992,
+      "info": {
+        "brand": "한율",
+        "manufacturer": "아모레퍼시픽",
+        "key_ingredients": [
+          "콜라건"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함",
+          "흡수력",
+          "피부강화",
+          "화이트님 주름에어",
+          "피부란력",
+          "영양공급",
+          "피부강화;",
+          "화이트님",
+          "주름에어;"
+        ],
+        "volume": "15Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 398,
+      "time": 3.5021755695343018,
+      "info": {
+        "brand": "에코문",
+        "manufacturer": "에코문 협력사",
+        "key_ingredients": [
+          "나이아신아마이드"
+        ],
+        "functions": [],
+        "features": [
+          "화이트님 모공광어",
+          "피지조절",
+          "화이트님",
+          "모공광어",
+          "촉촉함 흡수력"
+        ],
+        "volume": "1oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 43
+    },
+    {
+      "success": true,
+      "product_id": 414,
+      "time": 1.303025484085083,
+      "info": {
+        "brand": "닥터자르트",
+        "manufacturer": "한국콜마",
+        "key_ingredients": [
+          "티트리"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "트러블레어",
+          "유수분탤런스조절",
+          "피부진정"
+        ],
+        "volume": "15ml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 32
+    },
+    {
+      "success": true,
+      "product_id": 416,
+      "time": 2.543257474899292,
+      "info": {
+        "brand": "메디필",
+        "manufacturer": "뉴안뉴",
+        "key_ingredients": [
+          "콜라건"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함 흡수력",
+          "안티에이징 화이트님 주름에어",
+          "피부란력",
+          "영양공급",
+          "피부진정 운기부여",
+          "안티에이징",
+          "화이트님",
+          "주름에어",
+          "피부진정",
+          "운기부여"
+        ],
+        "volume": "1OOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 25
+    },
+    {
+      "success": true,
+      "product_id": 425,
+      "time": 1.3075542449951172,
+      "info": {
+        "brand": "플라초이스",
+        "manufacturer": "플라소이스",
+        "key_ingredients": [
+          "나이아신아마이드"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함 흡수력",
+          "저자극 피부탄력 모공광어",
+          "저자극",
+          "피부탄력",
+          "모공광어"
+        ],
+        "volume": "2Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 33
+    },
+    {
+      "success": true,
+      "product_id": 426,
+      "time": 1.4173963069915771,
+      "info": {
+        "brand": "나노레시피",
+        "manufacturer": "",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "촉촉함 흡수력",
+          "주름에어",
+          "피부탄력"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 28
+    },
+    {
+      "success": true,
+      "product_id": 445,
+      "time": 3.2527384757995605,
+      "info": {
+        "brand": "플래시엘리먼츠",
+        "manufacturer": "불루화",
+        "key_ingredients": [
+          "콜라건",
+          "히알루론산",
+          "판데늘",
+          "팬타이드 바구치올"
+        ],
+        "functions": [],
+        "features": [
+          "트러블레어",
+          "모공광어",
+          "피부진정",
+          "주름에어",
+          "화이트님",
+          "촉촉함 저자극 부드러운 발림"
+        ],
+        "volume": "1oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용 건성, 지복합",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 41
+    },
+    {
+      "success": true,
+      "product_id": 448,
+      "time": 3.8008806705474854,
+      "info": {
+        "brand": "살림백서",
+        "manufacturer": "오가니테이코스메틱",
+        "key_ingredients": [
+          "혜택조건"
+        ],
+        "functions": [],
+        "features": [
+          "피부진정 운기부여",
+          "피부탄력",
+          "고보습",
+          "유수분탤런스조절",
+          "피부진정",
+          "운기부여",
+          "촉촉함 저자극 부드러운 발림"
+        ],
+        "volume": "7Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 39
+    },
+    {
+      "success": true,
+      "product_id": 450,
+      "time": 1.3974552154541016,
+      "info": {
+        "brand": "토니모리",
+        "manufacturer": "제이언제이코스틱",
+        "key_ingredients": [
+          "어성초"
+        ],
+        "functions": [],
+        "features": [
+          "주요제품특징",
+          "속춧함 저자극",
+          "제품"
+        ],
+        "volume": "1OOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용, 건성 복합",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 28
+    },
+    {
+      "success": true,
+      "product_id": 451,
+      "time": 2.6392691135406494,
+      "info": {
+        "brand": "3W클리님(자체제작 상품)",
+        "manufacturer": "리얼코스",
+        "key_ingredients": [
+          "혜택조건"
+        ],
+        "functions": [],
+        "features": [
+          "피부탄력",
+          "화이트님",
+          "피부진정",
+          "주름에어",
+          "피부보호",
+          "촉촉함",
+          "저자극 부드러운 발림"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 37
+    },
+    {
+      "success": true,
+      "product_id": 456,
+      "time": 3.326504707336426,
+      "info": {
+        "brand": "메디필",
+        "manufacturer": "2025.71.21.",
+        "key_ingredients": [
+          "히알루론산",
+          "콜라건",
+          "티트리"
+        ],
+        "functions": [],
+        "features": [
+          "피부탄력",
+          "화이트님",
+          "모공광어",
+          "피부진정",
+          "주름에어",
+          "촉촉함",
+          "저자극",
+          "부드러운 발림"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용 건성, 지성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 45
+    },
+    {
+      "success": true,
+      "product_id": 457,
+      "time": 2.5612263679504395,
+      "info": {
+        "brand": "스권독",
+        "manufacturer": "그런코스",
+        "key_ingredients": [
+          "나이아신아마이드"
+        ],
+        "functions": [],
+        "features": [
+          "유수분탤런스조절",
+          "영양공급",
+          "피부진정",
+          "고보습",
+          "피부란력",
+          "촉촉함",
+          "저자극 부드러운 발림"
+        ],
+        "volume": "1oOml",
+        "product_type": "",
+        "skin_type": "모든피부용 건성, 복합",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 37
+    },
+    {
+      "success": true,
+      "product_id": 461,
+      "time": 3.235023260116577,
+      "info": {
+        "brand": "살림백서",
+        "manufacturer": "오가니레이코스메틱",
+        "key_ingredients": [
+          "나이아신아마이드 세라마이드 글루타치온 아데노신"
+        ],
+        "functions": [],
+        "features": [
+          "화이트님 안티에이징 브라이트님",
+          "화이트님",
+          "안티에이징",
+          "브라이트님",
+          "즉즉함 저자극 부드러운 발림"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 39
+    },
+    {
+      "success": true,
+      "product_id": 464,
+      "time": 2.8905558586120605,
+      "info": {
+        "brand": "오아님",
+        "manufacturer": "임엔코스",
+        "key_ingredients": [
+          "주요제품특징"
+        ],
+        "functions": [],
+        "features": [
+          "안티에이징 고보습",
+          "각질에어",
+          "피부진정 주름에어",
+          "안티에이징",
+          "고보습",
+          "피부진정",
+          "주름에어",
+          "촉촉함",
+          "저자극 부드러운 발림"
+        ],
+        "volume": "7Oml",
+        "product_type": "",
+        "skin_type": "건성 중건성, 복합",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 34
+    },
+    {
+      "success": true,
+      "product_id": 466,
+      "time": 4.301677465438843,
+      "info": {
+        "brand": "트리니영",
+        "manufacturer": "2025.12.24",
+        "key_ingredients": [
+          "나이아신아마이드",
+          "글리세린"
+        ],
+        "functions": [],
+        "features": [
+          "트러늘레어",
+          "화이트님",
+          "피부진정 영양공급",
+          "고보습",
+          "피부진정",
+          "영양공급",
+          "속속함",
+          "부드러운 발림",
+          "저자극"
+        ],
+        "volume": "7Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 39
+    },
+    {
+      "success": true,
+      "product_id": 469,
+      "time": 4.893911838531494,
+      "info": {
+        "brand": "코써즐",
+        "manufacturer": "꽃데",
+        "key_ingredients": [
+          "주요제품특징"
+        ],
+        "functions": [],
+        "features": [
+          "영양공급",
+          "유수분탤런스조절",
+          "고보습",
+          "피부보호 흡수력",
+          "피부보호",
+          "흡수력",
+          "속속함",
+          "저자극",
+          "부드러운 발림"
+        ],
+        "volume": "75ml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 32
+    },
+    {
+      "success": true,
+      "product_id": 474,
+      "time": 3.111531972885132,
+      "info": {
+        "brand": "동국제약",
+        "manufacturer": "한국콜마",
+        "key_ingredients": [
+          "글리세린",
+          "나이아신아마이드",
+          "카프길렉",
+          "세라마이드"
+        ],
+        "functions": [],
+        "features": [
+          "안티에이징",
+          "주름에어",
+          "피부진정",
+          "고보습",
+          "흡수력",
+          "속속함 저자극 부드러운 발림"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 37
+    },
+    {
+      "success": true,
+      "product_id": 476,
+      "time": 2.591400623321533,
+      "info": {
+        "brand": "에스데리덧(자체제작 상품)",
+        "manufacturer": "2025.12.24",
+        "key_ingredients": [
+          "나이아신아마이드",
+          "판테놀",
+          "아데노신",
+          "글리세린 알란토인"
+        ],
+        "functions": [],
+        "features": [
+          "용기형태",
+          "저자극 부드러운 발림",
+          "속속함"
+        ],
+        "volume": "7Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용, 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 41
+    },
+    {
+      "success": true,
+      "product_id": 481,
+      "time": 2.438349485397339,
+      "info": {
+        "brand": "Acaci",
+        "manufacturer": "제품내별도표기",
+        "key_ingredients": [
+          "기알루론산",
+          "아데노신",
+          "팬타이드",
+          "글리세린"
+        ],
+        "functions": [],
+        "features": [
+          "안티에이징",
+          "주름에어",
+          "영양공급",
+          "피부란력",
+          "모공광어",
+          "촉촉함",
+          "저자극"
+        ],
+        "volume": "5Oml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "밤 낮",
+        "awards": []
+      },
+      "raw_text_count": 33
+    },
+    {
+      "success": true,
+      "product_id": 486,
+      "time": 2.276855945587158,
+      "info": {
+        "brand": "ACACI",
+        "manufacturer": "제품내별도포기",
+        "key_ingredients": [
+          "주요제품특징"
+        ],
+        "functions": [],
+        "features": [
+          "트러블레어",
+          "피부진정 주름에어",
+          "각질케어",
+          "피부보호",
+          "피부진정",
+          "주름에어",
+          "저자극",
+          "촉촉함"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "",
+        "awards": []
+      },
+      "raw_text_count": 32
+    },
+    {
+      "success": true,
+      "product_id": 487,
+      "time": 3.1042139530181885,
+      "info": {
+        "brand": "취산드",
+        "manufacturer": "취산드 자체협력사",
+        "key_ingredients": [
+          "용기재활용"
+        ],
+        "functions": [],
+        "features": [
+          "영양공급",
+          "화이트님",
+          "안티에이징",
+          "주름테어",
+          "피부탄력",
+          "촉촉함",
+          "저자극 부드러운 발림"
+        ],
+        "volume": "3oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "밤, 낮",
+        "awards": []
+      },
+      "raw_text_count": 42
+    },
+    {
+      "success": true,
+      "product_id": 489,
+      "time": 3.823060989379883,
+      "info": {
+        "brand": "미라큼유즈",
+        "manufacturer": "테이지미라큼",
+        "key_ingredients": [
+          "히알루론산",
+          "어성초",
+          "콜라건",
+          "티트리",
+          "알로에"
+        ],
+        "functions": [],
+        "features": [
+          "트러블레어",
+          "피부탄력",
+          "모공광어",
+          "화이트님",
+          "주름에어",
+          "저자극 부드러운 발림",
+          "속속함"
+        ],
+        "volume": "35ml",
+        "product_type": "",
+        "skin_type": "모든피부용, 건성, 지성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 48
+    },
+    {
+      "success": true,
+      "product_id": 490,
+      "time": 3.148777723312378,
+      "info": {
+        "brand": "살렉스(자체제작 상품)",
+        "manufacturer": "(주)나투전",
+        "key_ingredients": [
+          "주요제품특징"
+        ],
+        "functions": [],
+        "features": [
+          "피부탄력",
+          "고보습",
+          "피부진정 안티에이징",
+          "화이트님",
+          "피부진정",
+          "안티에이징",
+          "속속함 저자극 부드러운 발림"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "건성, 복합 , 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 39
+    },
+    {
+      "success": true,
+      "product_id": 493,
+      "time": 1.8041682243347168,
+      "info": {
+        "brand": "",
+        "manufacturer": "",
+        "key_ingredients": [
+          "어성초",
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "트러블레어",
+          "유수분탤런스조절",
+          "흡수력 피부진정 고보습",
+          "흡수력",
+          "피부진정",
+          "고보습",
+          "촉촉함 저자극 부드러운 발림"
+        ],
+        "volume": "8Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 495,
+      "time": 2.902421236038208,
+      "info": {
+        "brand": "다니비",
+        "manufacturer": "다니비협력사",
+        "key_ingredients": [
+          "판테늘",
+          "스구알란"
+        ],
+        "functions": [],
+        "features": [
+          "트러블레어",
+          "화이트님 주름귀어",
+          "화이트님",
+          "주름귀어",
+          "저자극",
+          "촉촉함"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용, 건성, 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 35
+    },
+    {
+      "success": true,
+      "product_id": 496,
+      "time": 2.7772810459136963,
+      "info": {
+        "brand": "더마 슬루선 DERMA SOLUTION(자체제작 상품)",
+        "manufacturer": "네오데틱",
+        "key_ingredients": [
+          "카소사이드"
+        ],
+        "functions": [],
+        "features": [
+          "흡수력",
+          "피부진정 피부보호 고보습",
+          "트러블레어",
+          "피부진정",
+          "피부보호",
+          "고보습",
+          "속속함 저자극 부드러운 발림"
+        ],
+        "volume": "",
+        "product_type": "",
+        "skin_type": "모든피부용, 민감성",
+        "usage_time": "밤 낮",
+        "awards": []
+      },
+      "raw_text_count": 32
+    },
+    {
+      "success": true,
+      "product_id": 497,
+      "time": 3.160147190093994,
+      "info": {
+        "brand": "불루미크(자체제작 상품)",
+        "manufacturer": "나담코스",
+        "key_ingredients": [],
+        "functions": [],
+        "features": [
+          "피부탄력",
+          "안티에이징",
+          "고보습",
+          "피부진정",
+          "피부보호",
+          "속춧함",
+          "부드러운 발림"
+        ],
+        "volume": "5Oml",
+        "product_type": "",
+        "skin_type": "중건성, 건성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 38
+    },
+    {
+      "success": true,
+      "product_id": 501,
+      "time": 2.935086727142334,
+      "info": {
+        "brand": "바르바라",
+        "manufacturer": "(주)이음코스데틱",
+        "key_ingredients": [
+          "히알루론산",
+          "세라마이드 판데놀"
+        ],
+        "functions": [],
+        "features": [
+          "고보습",
+          "브라이트님 피부보호",
+          "피부진정",
+          "영양공급",
+          "브라이트님",
+          "피부보호",
+          "촉촉함",
+          "저자극",
+          "부드러운 발림"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용 건성 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 41
+    },
+    {
+      "success": true,
+      "product_id": 507,
+      "time": 3.074636220932007,
+      "info": {
+        "brand": "어금리리무브",
+        "manufacturer": "2025.10.13.",
+        "key_ingredients": [
+          "히알루론산",
+          "콜라건",
+          "팬타이드 판데늘",
+          "티트리"
+        ],
+        "functions": [],
+        "features": [
+          "조절",
+          "저자극 부드러운 발림",
+          "속속함"
+        ],
+        "volume": "5Omnllg)",
+        "product_type": "",
+        "skin_type": "민감성, 복합 , 지성",
+        "usage_time": "밤, 낮",
+        "awards": []
+      },
+      "raw_text_count": 48
+    },
+    {
+      "success": true,
+      "product_id": 508,
+      "time": 3.94218373298645,
+      "info": {
+        "brand": "오두실",
+        "manufacturer": "2025.07.09.",
+        "key_ingredients": [
+          "주요제품특징"
+        ],
+        "functions": [],
+        "features": [
+          "공급",
+          "저자극",
+          "부드러운 발림 속속함"
+        ],
+        "volume": "5Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용, 민감성 , 복합",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 44
+    },
+    {
+      "success": true,
+      "product_id": 510,
+      "time": 3.3359293937683105,
+      "info": {
+        "brand": "정터스터치(자체제작 상품)",
+        "manufacturer": "리베코스",
+        "key_ingredients": [
+          "나이아신아마이드",
+          "팬타이드 아데노신"
+        ],
+        "functions": [],
+        "features": [
+          "안티에이징",
+          "각질헤어",
+          "브라이트님 운기부여",
+          "모공광어",
+          "브라이트님",
+          "운기부여",
+          "촉촉함 저자극",
+          "부드러운 발림"
+        ],
+        "volume": "5Oml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 36
+    },
+    {
+      "success": true,
+      "product_id": 511,
+      "time": 1.8924643993377686,
+      "info": {
+        "brand": "디온세라",
+        "manufacturer": "바이온설",
+        "key_ingredients": [
+          "주요제품특징"
+        ],
+        "functions": [],
+        "features": [
+          "피부탄력",
+          "피부보호",
+          "영양공급",
+          "브라이트님 흡수력",
+          "브라이트님",
+          "흡수력",
+          "속속함",
+          "저자극 부드러운 발림"
+        ],
+        "volume": "7Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용, 건성, 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 36
+    },
+    {
+      "success": true,
+      "product_id": 526,
+      "time": 3.0091254711151123,
+      "info": {
+        "brand": "Blansen",
+        "manufacturer": "제품내별도포기",
+        "key_ingredients": [
+          "주요제품특징"
+        ],
+        "functions": [],
+        "features": [
+          "피부진정",
+          "영양공급",
+          "고보습",
+          "트러블레어",
+          "피부보호",
+          "속속함 저자극"
+        ],
+        "volume": "1oOmllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 38
+    },
+    {
+      "success": true,
+      "product_id": 531,
+      "time": 2.3228299617767334,
+      "info": {
+        "brand": "자스",
+        "manufacturer": "정코스",
+        "key_ingredients": [
+          "콜라건",
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "피부탄력",
+          "영양공급",
+          "주름에어",
+          "유수분뱉런스조절",
+          "고보습",
+          "저자극",
+          "촉촉함",
+          "부드러운 발림"
+        ],
+        "volume": "1oOml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 35
+    },
+    {
+      "success": true,
+      "product_id": 536,
+      "time": 3.8861474990844727,
+      "info": {
+        "brand": "미라큼유즈",
+        "manufacturer": "테이지미라큼",
+        "key_ingredients": [
+          "히알루론산",
+          "어성초",
+          "콜라건",
+          "티트리",
+          "알로에"
+        ],
+        "functions": [],
+        "features": [
+          "트러블레어",
+          "피부진정",
+          "피부탄력",
+          "주름케어",
+          "모공광어",
+          "저자극 부드러운 발림",
+          "속주함"
+        ],
+        "volume": "7Omllg)",
+        "product_type": "",
+        "skin_type": "건성 지성, 모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 49
+    },
+    {
+      "success": true,
+      "product_id": 542,
+      "time": 2.2104270458221436,
+      "info": {
+        "brand": "[김정문알로에]",
+        "manufacturer": "(주한국화장품제조",
+        "key_ingredients": [
+          "히알루론산"
+        ],
+        "functions": [],
+        "features": [
+          "유수분뱉런스조절",
+          "흙수력 피부진정 화이트님",
+          "주름웨어",
+          "흙수력",
+          "피부진정",
+          "화이트님",
+          "즉주함 저자극 부드러운 발림"
+        ],
+        "volume": "8Oml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 35
+    },
+    {
+      "success": true,
+      "product_id": 549,
+      "time": 3.060558795928955,
+      "info": {
+        "brand": "비하다",
+        "manufacturer": "테이임제약",
+        "key_ingredients": [
+          "레티날",
+          "아데노신",
+          "나이아신아마이드",
+          "스구알란",
+          "시어버터"
+        ],
+        "functions": [],
+        "features": [
+          "주름에어",
+          "저자극 부드러운 발림"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "밤",
+        "awards": []
+      },
+      "raw_text_count": 27
+    },
+    {
+      "success": true,
+      "product_id": 552,
+      "time": 2.662179470062256,
+      "info": {
+        "brand": "메디필",
+        "manufacturer": "스a이데아",
+        "key_ingredients": [
+          "나이아신아마이드",
+          "글리세린 팬타이드"
+        ],
+        "functions": [],
+        "features": [
+          "조절",
+          "촉촉함",
+          "저자극"
+        ],
+        "volume": "함악병 도미나 동아제약 아님니다mllg)",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 34
+    },
+    {
+      "success": true,
+      "product_id": 553,
+      "time": 2.625950574874878,
+      "info": {
+        "brand": "살림백서",
+        "manufacturer": "오가니레이코스데틱",
+        "key_ingredients": [
+          "혜택조건"
+        ],
+        "functions": [],
+        "features": [
+          "주름에어",
+          "피부진정",
+          "화이트님 운기부여 피부탕력",
+          "주름에어;",
+          "화이트님",
+          "운기부여",
+          "피부탕력",
+          "축주함 저자극 부드러운 발림"
+        ],
+        "volume": "3Omllg)",
+        "product_type": "",
+        "skin_type": "모든피부용 민감성",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 40
+    },
+    {
+      "success": true,
+      "product_id": 565,
+      "time": 2.625563383102417,
+      "info": {
+        "brand": "메디필",
+        "manufacturer": "아주화장품",
+        "key_ingredients": [
+          "주요제품특징"
+        ],
+        "functions": [],
+        "features": [
+          "피부탄력",
+          "화이트님",
+          "모공광어",
+          "고보습",
+          "훔수력",
+          "즉주함 부드러운 발림",
+          "저자극"
+        ],
+        "volume": "3Oml",
+        "product_type": "",
+        "skin_type": "모든피부용",
+        "usage_time": "낮 밤",
+        "awards": []
+      },
+      "raw_text_count": 33
+    }
+  ]
+}

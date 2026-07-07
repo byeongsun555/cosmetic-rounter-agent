@@ -1,0 +1,517 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# Cosmetic Multi-Agent Docker Compose
+# LangGraph Supervisor + VLM + Graph RAG + Ollama
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+services:
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  # FastAPI 백엔드 (멀티 에이전트 API)
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cosmetic-multi-agent-api
+    restart: unless-stopped
+    command: uvicorn api.main:app --host 0.0.0.0 --port 8000
+
+    # API 서버는 GPU 불필요 (VLM=celery-worker, LLM=ollama/vllm 서비스에서 처리)
+    shm_size: '16g'
+    deploy:
+      resources:
+        limits:
+          memory: 8g
+
+    ports:
+      - "8014:8000"
+
+    environment:
+      # LLM 백엔드 선택
+      LLM_BACKEND: ${LLM_BACKEND:-ollama}
+
+      # Ollama (LLM_BACKEND=ollama 시 사용)
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://ollama:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-gemma4:26b}
+
+      # vLLM (LLM_BACKEND=vllm 시 사용)
+      VLLM_HOST: ${VLLM_HOST:-http://vllm:8000}
+      VLLM_MODEL: ${VLLM_MODEL:-gemma4}
+
+      # VLM 백엔드
+      VLM_BACKEND: ${VLM_BACKEND:-sglang}
+      VLM_SGLang_HOST: ${VLM_SGLang_HOST:-http://vlm-sglang:30000}
+      VLM_SGLang_MODEL: ${VLM_SGLang_MODEL:-qwen3-vl-skin}
+      VLM_TIMEOUT: ${VLM_TIMEOUT:-180}
+
+      # VLM 모델 경로 (볼륨 마운트)
+      VLM_MODEL_PATH: /models/qwen3_vl_skin_finetune_v10.2
+
+      # Graph RAG 데이터 경로
+      GRAPH_RAG_PATH: /app/data/graph_rag_unified_cleaned.json
+
+      # 보안
+      ADMIN_API_KEY: ${ADMIN_API_KEY:-}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173,http://localhost:3000}
+      MAX_UPLOAD_SIZE_MB: ${MAX_UPLOAD_SIZE_MB:-10}
+
+      # 세션
+      SESSION_TTL_MINUTES: ${SESSION_TTL_MINUTES:-60}
+      MAX_SESSIONS: ${MAX_SESSIONS:-1000}
+
+      # Langfuse (Observability — LangSmith 대체)
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+      LANGFUSE_HOST: ${LANGFUSE_HOST:-https://cloud.langfuse.com}
+
+      # Celery (이미지 분석 비동기 큐)
+      CELERY_BROKER_URL: ${CELERY_BROKER_URL:-redis://redis:6379/0}
+      CELERY_RESULT_BACKEND: ${CELERY_RESULT_BACKEND:-redis://redis:6379/0}
+
+      # Python
+      PYTHONUNBUFFERED: "1"
+      TZ: Asia/Seoul
+
+    volumes:
+      # 프로젝트 코드 (개발 시 핫 리로드)
+      - .:/app
+
+      # VLM 모델 (기존 학습 결과 마운트, 읽기 전용)
+      - ${VLM_MODEL_DIR:-/mnt/volume3/cosmetic-agent/training}:/models:ro
+
+      # HuggingFace 캐시
+      - hf-cache:/root/.cache/huggingface
+
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+    depends_on:
+      ollama:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+    networks:
+      - cosmetic-network
+
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  # Redis (Celery 브로커 & 결과 백엔드)
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  redis:
+    image: redis:7-alpine
+    container_name: cosmetic-redis
+    restart: unless-stopped
+
+    ports:
+      - "6380:6379"  # 호스트 6380 (기존 Redis 충돌 방지)
+
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+    networks:
+      - cosmetic-network
+
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  # Celery Worker (VLM 이미지 분석 비동기 큐)
+  # GPU를 공유하므로 동일한 device_ids 사용
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  celery-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cosmetic-celery-worker
+    restart: unless-stopped
+    command: celery -A api.celery_app worker --loglevel=info -Q image_analysis --concurrency=1 --pool=solo
+
+    # GPU 5,6,7 전용 (VLM Qwen3-VL 30B 상주, ~60GB)
+    # Ollama/vLLM(GPU 4)와 분리하여 VRAM 쟁탈 없음
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ['5', '6', '7']
+              capabilities: [gpu]
+        limits:
+          memory: 80g
+    shm_size: '16g'
+
+    healthcheck:
+      test: ["CMD-SHELL", "celery -A api.celery_app inspect ping -d celery@$$HOSTNAME --timeout 5 2>/dev/null | grep -q 'pong' || exit 1"]
+      interval: 60s
+      timeout: 15s
+      retries: 3
+      start_period: 60s
+
+    environment:
+      # VLM 백엔드 선택 (sglang=SGLang HTTP tp=3, local=transformers 직접 로딩)
+      VLM_BACKEND: ${VLM_BACKEND:-sglang}
+      VLM_SGLang_HOST: ${VLM_SGLang_HOST:-http://vlm-sglang:30000}
+      VLM_SGLang_MODEL: ${VLM_SGLang_MODEL:-qwen3-vl-skin}
+      VLM_TIMEOUT: ${VLM_TIMEOUT:-180}
+
+      # LLM 백엔드 (api 서비스와 동일)
+      LLM_BACKEND: ${LLM_BACKEND:-ollama}
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://ollama:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-gemma4:26b}
+
+      # vLLM (LLM_BACKEND=vllm 시 사용)
+      VLLM_HOST: ${VLLM_HOST:-http://vllm:8000}
+      VLLM_MODEL: ${VLLM_MODEL:-gemma4}
+
+      # VLM 모델 경로 (로컬 모드 전용)
+      VLM_MODEL_PATH: /models/qwen3_vl_skin_finetune_v10.2
+
+      # Graph RAG
+      GRAPH_RAG_PATH: /app/data/graph_rag_unified_cleaned.json
+
+      # 보안
+      ADMIN_API_KEY: ${ADMIN_API_KEY:-}
+
+      # 세션
+      SESSION_TTL_MINUTES: ${SESSION_TTL_MINUTES:-60}
+      MAX_SESSIONS: ${MAX_SESSIONS:-1000}
+
+      # Celery
+      CELERY_BROKER_URL: ${CELERY_BROKER_URL:-redis://redis:6379/0}
+      CELERY_RESULT_BACKEND: ${CELERY_RESULT_BACKEND:-redis://redis:6379/0}
+
+      # Langfuse (Observability)
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+      LANGFUSE_HOST: ${LANGFUSE_HOST:-https://cloud.langfuse.com}
+
+      # Python
+      PYTHONUNBUFFERED: "1"
+      PYTHONPATH: /app
+      TZ: Asia/Seoul
+
+    volumes:
+      - .:/app
+      - ${VLM_MODEL_DIR:-/mnt/volume3/cosmetic-agent/training}:/models:ro
+      - hf-cache:/root/.cache/huggingface
+
+    depends_on:
+      redis:
+        condition: service_healthy
+      ollama:
+        condition: service_healthy
+
+    networks:
+      - cosmetic-network
+
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  # SGLang VLM 서버 — Qwen3-VL-32B (tp=3, GPU 5,6,7)
+  # 활성화: docker compose --profile sglang-vlm up
+  # 전환: .env에서 VLM_BACKEND=sglang 설정 (기본값)
+  #
+  # 모델: Qwen3-VL-32B LoRA 병합 모델 (merge_vlm_lora.py 실행 후 생성)
+  # - GPU 5,6,7 tensor parallel (tp=3) → 단일 GPU 대비 ~3배 빠름
+  # - RadixAttention: 동일 시스템 프롬프트 prefix KV 캐시 재사용
+  # - Celery worker: GPU 불필요 (HTTP 요청만 전송)
+  #
+  # 사전 작업: python scripts/merge_vlm_lora.py (LoRA 병합, 약 20분)
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  vlm-sglang:
+    image: lmsysorg/sglang:latest
+    container_name: cosmetic-vlm-sglang
+    restart: unless-stopped
+    ipc: host  # 텐서 병렬 NCCL 통신
+
+    # tp=2 (GPU 6,7) — Qwen3-VL-32B 병합 모델. SGLang v0.5.12에서
+    # --disable-log-requests / --enable-multimodal 는 미지원이라 제거(자동 인식)
+    command: [
+      "python3", "-m", "sglang.launch_server",
+      "--model-path", "/models/qwen3_vl_merged",
+      "--served-model-name", "qwen3-vl-skin",
+      "--tp-size", "2",
+      "--dtype", "bfloat16",
+      "--mem-fraction-static", "0.88",
+      "--context-length", "4096",
+      "--host", "0.0.0.0",
+      "--port", "30000",
+      "--nccl-port", "29700",
+      "--disable-cuda-graph",
+    ]
+
+    ports:
+      - "30010:30000"  # 호스트 30010 (기존 SGLang 포트와 충돌 방지)
+
+    environment:
+      # device_ids로 GPU 6,7을 할당하면 컨테이너 내부에서는 0,1로 보임
+      CUDA_VISIBLE_DEVICES: "0,1"
+      NCCL_P2P_DISABLE: "0"
+      TZ: Asia/Seoul
+
+    volumes:
+      - /mnt/volume3/cosmetic-agent/models:/models:ro
+      - hf-cache:/root/.cache/huggingface:ro
+      - sglang-kernel-cache:/root/.cache/flashinfer  # triton 커널 캐시 (cold start 최초 1회만 ~15분)
+      - sglang-triton-cache:/root/.triton  # torch/triton 컴파일 캐시 (down 후에도 유지)
+
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ['6', '7']
+              capabilities: [gpu]
+        limits:
+          memory: 90g
+
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:30000/v1/models | grep -q 'qwen3-vl-skin'"]
+      interval: 30s
+      timeout: 15s
+      retries: 5
+      start_period: 1800s  # cold start(커널 재컴파일) 최대 30분, warm start ~3분
+
+    networks:
+      - cosmetic-network
+
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  # vLLM LLM 서버 (LLM_BACKEND=vllm 시 Ollama 대신 사용)
+  # 활성화: docker compose --profile vllm up
+  # 전환: .env에서 LLM_BACKEND=vllm, VLLM_HOST=http://vllm:8000 설정
+  #
+  # 모델: gemma4-26b HuggingFace safetensors (bitsandbytes int4 양자화)
+  # - 모델 크기: ~49GB (bf16) → ~14GB (int4) — Ollama Q4_K_M과 동등
+  # - GPU: 4번 단독 (Ollama와 동일 GPU, 동시 실행 불가)
+  # - prefix caching: 반복 시스템 프롬프트 KV 캐시 재사용 → 첫 토큰 지연 감소
+  # - PagedAttention: 동시 요청 처리 2-4배 처리량 향상
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  vllm:
+    image: vllm/vllm-openai:latest
+    container_name: cosmetic-vllm
+    restart: unless-stopped
+    ipc: host  # vLLM tensor parallel 통신 (단일 GPU도 권장)
+
+    command: [
+      "--model", "/models/gemma4",
+      "--served-model-name", "gemma4",
+      "--dtype", "float16",
+      "--quantization", "bitsandbytes",
+      "--load-format", "bitsandbytes",
+      "--max-model-len", "16384",
+      "--gpu-memory-utilization", "0.88",
+      "--enable-prefix-caching",        # 반복 시스템 프롬프트 KV 재사용
+      "--max-num-seqs", "8",             # 최대 동시 시퀀스 (메모리 제한 내)
+      "--tensor-parallel-size", "1",
+      "--disable-log-requests",
+      "--host", "0.0.0.0",
+      "--port", "8000",
+    ]
+
+    ports:
+      - "11115:8000"  # 호스트 11115 (Ollama 11113과 충돌 방지)
+
+    environment:
+      HUGGING_FACE_HUB_TOKEN: ${HF_TOKEN:-}
+      VLLM_WORKER_MULTIPROC_METHOD: spawn
+      CUDA_VISIBLE_DEVICES: "4"
+      TZ: Asia/Seoul
+
+    volumes:
+      - /mnt/volume3/cosmetic-agent/models/gemma4-26b:/models/gemma4:ro
+      - hf-cache:/root/.cache/huggingface
+
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ['4']
+              capabilities: [gpu]
+        limits:
+          memory: 40g
+
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8000/health | grep -q 'ok\\|healthy' || curl -sf http://localhost:8000/v1/models | grep -q 'gemma4'"]
+      interval: 30s
+      timeout: 15s
+      retries: 5
+      start_period: 180s  # 모델 로딩 최대 3분
+
+    networks:
+      - cosmetic-network
+
+    profiles:
+      - vllm
+
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  # Ollama LLM 서버 (기본값, LLM_BACKEND=ollama)
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ollama:
+    image: ollama/ollama:latest
+    container_name: cosmetic-multi-agent-ollama
+    restart: unless-stopped
+
+    # GPU 4 전용 (Gemma4 26B Q4_K_M: 모델 ~14.5GB + KV 캐시 ~12GB = ~26GB)
+    # num_ctx=16384로 KV 캐시를 262144(234GB) → 12GB로 축소
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ['4']
+              capabilities: [gpu]
+
+    ports:
+      - "11113:11434"
+
+    volumes:
+      # Ollama 모델 저장소
+      - ollama-models:/root/.ollama
+
+    environment:
+      OLLAMA_HOST: 0.0.0.0
+      TZ: Asia/Seoul
+      OLLAMA_NUM_CTX: 16384  # KV 캐시 축소: 262144(234GB) → 16384(12GB)
+      OLLAMA_KEEP_ALIVE: 24h         # idle 시 모델 언로드 방지 → 첫 요청 cold reload(~10초+) 제거
+      OLLAMA_FLASH_ATTENTION: "1"     # flash attention → 어텐션 연산 가속 + KV 메모리 절감
+      OLLAMA_KV_CACHE_TYPE: q8_0      # KV 캐시 q8_0 양자화 → 메모리 절반 (num_ctx 여유 확보)
+
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+    networks:
+      - cosmetic-network
+
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  # Langfuse v2 — LangGraph 트레이싱 (자체 호스팅)
+  # 초기 셋업: http://localhost:3001 접속 → 계정/프로젝트 생성 → API 키 발급
+  # 발급한 키를 .env에 추가 후 api, celery-worker만 재시작 (재빌드 불필요)
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  langfuse-db:
+    image: postgres:16-alpine
+    container_name: langfuse-db
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: langfuse
+      POSTGRES_PASSWORD: ${LANGFUSE_DB_PASSWORD:-langfuse}
+      POSTGRES_DB: langfuse
+
+    volumes:
+      - langfuse-db-data:/var/lib/postgresql/data
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U langfuse"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+    networks:
+      - cosmetic-network
+
+  langfuse:
+    image: langfuse/langfuse:2.95.11
+    container_name: langfuse
+    restart: unless-stopped
+
+    ports:
+      - "3001:3000"
+
+    environment:
+      DATABASE_URL: postgresql://langfuse:${LANGFUSE_DB_PASSWORD:-langfuse}@langfuse-db:5432/langfuse
+      NEXTAUTH_URL: ${LANGFUSE_NEXTAUTH_URL:-http://localhost:3001}
+      NEXTAUTH_SECRET: ${LANGFUSE_NEXTAUTH_SECRET:-change-me-to-a-random-secret}
+      SALT: ${LANGFUSE_SALT:-change-me-to-a-random-salt}
+      LANGFUSE_ENABLE_EXPERIMENTAL_FEATURES: "true"
+      TELEMETRY_ENABLED: "false"  # Langfuse 사용량 통계 전송 비활성화
+
+    depends_on:
+      langfuse-db:
+        condition: service_healthy
+
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:3000/api/public/health | grep -q '\"status\":\"ok\"'"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+    networks:
+      - cosmetic-network
+
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  # React 프론트엔드 (Nginx + SPA)
+  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ui:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: cosmetic-multi-agent-ui
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 512m
+
+    ports:
+      - "8503:80"
+
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost/health 2>/dev/null | grep -q 'ok' || curl -sf http://localhost/ > /dev/null"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+    depends_on:
+      api:
+        condition: service_healthy
+
+    networks:
+      - cosmetic-network
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# Volumes
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+volumes:
+  hf-cache:
+    driver: local
+
+  ollama-models:
+    driver: local
+
+  langfuse-db-data:
+    driver: local
+
+  sglang-kernel-cache:
+    driver: local  # flashinfer triton 커널 캐시 (down 후에도 유지)
+
+  sglang-triton-cache:
+    driver: local  # torch/triton 컴파일 캐시 (down 후에도 유지)
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# Profiles
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 기본 (Ollama):    docker compose up
+# vLLM 모드:        LLM_BACKEND=vllm docker compose --profile vllm up
+#
+# vLLM 전환 후 .env 변경 필요:
+#   LLM_BACKEND=vllm
+#   VLLM_HOST=http://vllm:8000
+#   VLLM_MODEL=gemma4
+#
+# 주의: vLLM과 Ollama는 동일 GPU(4번)를 사용하므로 동시 실행 불가
+#       vLLM 사용 시 ollama 서비스 중지: docker compose stop ollama
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# Networks
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+networks:
+  # 내부 네트워크 (api ↔ ollama ↔ ui)
+  cosmetic-network:
+    driver: bridge
